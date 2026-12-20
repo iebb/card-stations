@@ -533,6 +533,8 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 290000510037,浦东1号2号航站楼,Pudong Airport Terminal 1&2,,,,29000051,,31.1522997,121.8012679,node/12042988431,cardbal-legacy
 290000900001,浦东1号2号航站楼,Pudong Airport Terminal 1&2,,,,29000090,磁浮线,31.1522997,121.8012679,node/12042988431,cardbal-legacy
 290000900002,龙阳路,Longyang Road,,,,29000090,磁浮线,31.2046984,121.5535315,node/9008134438,tripreader-public
+2900050500000119,公平路渡口,,,,,,泰公线,31.2510478,121.503063,node/1773236378,tripreader-fork
+2900050600000119,泰同栈渡口,,,,,,泰公线,31.2463372,121.50116,node/530696600,tripreader-fork
 2900260101,南桥汽车站,Nanqiao Bus Station,,,,29002601,BRT奉浦快线,30.9179644,121.4750851,node/618439653,tripreader-public
 2900260102,望园路,Wangyuan Road,,,望園路,29002601,BRT奉浦快线,30.9344565,121.4792452,node/6174743750,tripreader-public
 2900260103,金海公路,,,,,29002601,BRT奉浦快线,30.9213755,121.4917074,node/10926401274,tripreader-public

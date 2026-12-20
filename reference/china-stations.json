@@ -3499,6 +3499,82 @@
       ]
     },
     {
+      "code": "2900050500000119",
+      "name": "公平路渡口",
+      "line": "泰公线",
+      "line_code": "",
+      "name_en": "",
+      "osm_ref": "node/1773236378",
+      "latitude": "31.2510478",
+      "longitude": "121.503063",
+      "city_code": "2900",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/1773236378",
+            "osm_version": 5
+          },
+          "reason": "Trip Reader publishes the ferry key. Both directions of the Taigong ferry route include this named landing.",
+          "route_relations": [
+            18785746,
+            18785747
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/1773236378/5.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/1773236378/5.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/1773236378/5.json"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/1773236378/5.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+            "https://www.openstreetmap.org/relation/18785746",
+            "https://www.openstreetmap.org/relation/18785747"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2900050600000119",
+      "name": "泰同栈渡口",
+      "line": "泰公线",
+      "line_code": "",
+      "name_en": "",
+      "osm_ref": "node/530696600",
+      "latitude": "31.2463372",
+      "longitude": "121.50116",
+      "city_code": "2900",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/530696600",
+            "osm_version": 4
+          },
+          "reason": "Trip Reader publishes the ferry key. Both directions of the Taigong ferry route include this named landing.",
+          "route_relations": [
+            18785746,
+            18785747
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/530696600/4.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/530696600/4.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/530696600/4.json"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/530696600/4.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/ferry-tu.csv",
+            "https://www.openstreetmap.org/relation/18785746",
+            "https://www.openstreetmap.org/relation/18785747"
+          ]
+        }
+      ]
+    },
+    {
       "code": "2900260101",
       "city_code": "2900",
       "name": "南桥汽车站",
@@ -11336,6 +11412,216 @@
           "route_relations": [
             13540932,
             13540933
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040027",
+      "name": "瑞景道",
+      "line": "4号线",
+      "line_code": "30200400",
+      "name_en": "Ruijing Road",
+      "osm_ref": "node/14488264863",
+      "latitude": "31.4819348",
+      "longitude": "120.3326511",
+      "city_code": "3020",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/14488264863",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Ruijing Road",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14488264863/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/14488264863",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/14488264863/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/14488264863/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/14488264863/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14488264863/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14488264863/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040028",
+      "name": "华庄",
+      "line": "4号线",
+      "line_code": "30200400",
+      "name_en": "Huazhuang",
+      "osm_ref": "node/14488264868",
+      "latitude": "31.4839239",
+      "longitude": "120.342916",
+      "city_code": "3020",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/14488264868",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Huazhuang",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14488264868/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/14488264868",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/14488264868/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/14488264868/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/14488264868/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14488264868/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14488264868/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3020040029",
+      "name": "交响音乐厅",
+      "line": "4号线",
+      "line_code": "30200400",
+      "name_en": "Symphony Hall",
+      "osm_ref": "node/14488264879",
+      "latitude": "31.4867728",
+      "longitude": "120.3585234",
+      "city_code": "3020",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/14488264879",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Symphony Hall",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14488264879/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/14488264879",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/14488264879/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/14488264879/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/14488264879/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14488264879/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14488264879/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "302004002A",
+      "name": "新安",
+      "line": "4号线",
+      "line_code": "30200400",
+      "name_en": "Xin'an",
+      "osm_ref": "node/14488264884",
+      "latitude": "31.4899782",
+      "longitude": "120.3706627",
+      "city_code": "3020",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/14488264884",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Xin'an",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14488264884/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/14488264884",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/14488264884/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/14488264884/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/14488264884/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14488264884/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14488264884/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "302004002C",
+      "name": "锡士路",
+      "line": "4号线",
+      "line_code": "30200400",
+      "name_en": "Xishi Road",
+      "osm_ref": "node/14488264898",
+      "latitude": "31.5098752",
+      "longitude": "120.3964169",
+      "city_code": "3020",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/14488264898",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Xishi Road",
+            "url": "https://api.openstreetmap.org/api/0.6/node/14488264898/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/14488264898",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/14488264898/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/14488264898/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/14488264898/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/14488264898/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/14488264898/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Wuxi/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuxi/stations"
           ]
         }
       ]
@@ -20603,6 +20889,45 @@
       ]
     },
     {
+      "code": "361000080327",
+      "name": "金梅路",
+      "line": "8号线",
+      "line_code": "36100008",
+      "name_en": "Jinmei Lu",
+      "osm_ref": "node/11163093653",
+      "latitude": "31.9778419",
+      "longitude": "117.2493729",
+      "city_code": "3610",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Anhui/Hefei/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/11163093653",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Jinmei Lu",
+            "url": "https://www.metroman.cn/en/cities/hefei/stations"
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Anhui/Hefei/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Anhui/Hefei/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11163093653/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11163093653/3.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11163093653/3.json",
+            "name_en": "https://www.metroman.cn/en/cities/hefei/stations",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Anhui/Hefei/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11163093653/3.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Anhui/Hefei/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/hefei/stations"
+          ]
+        }
+      ]
+    },
+    {
       "code": "3750000E00C5",
       "city_code": "3750",
       "name": "滁州高铁站",
@@ -21600,6 +21925,114 @@
             "sha256": "917c750b25bb7e41548de971bef67092b10151ef4a874ca0b2956f0462629376",
             "url": "https://api.openstreetmap.org/api/0.6/way/664622589/full.json"
           }
+        }
+      ]
+    },
+    {
+      "code": "4510060018",
+      "name": "七里河路南口",
+      "line": "6号线",
+      "line_code": "451006",
+      "name_en": "Qilihelu South",
+      "osm_ref": "way/1461891296",
+      "latitude": "36.6720365",
+      "longitude": "117.0750868",
+      "city_code": "4510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "way/1461891296",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Qilihelu South",
+            "url": "https://api.openstreetmap.org/api/0.6/way/1461891296/2.json",
+            "tag": "name:en",
+            "osm_ref": "way/1461891296",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 20009431,
+          "route_relations": [
+            20009444
+          ],
+          "coordinate_source": {
+            "method": "Station way bounding-box centre",
+            "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "sha256": "6784bd4fff34504f28dc59f8a8008e1a7cf71cd0912f9d9b3b30dcc0133ec7fe"
+          },
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+            "latitude": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "longitude": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/way/1461891296/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/1461891296/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/1461891296/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "https://www.metroman.cn/en/cities/jinan/stations",
+            "https://www.openstreetmap.org/relation/20009431",
+            "https://www.openstreetmap.org/relation/20009444"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4510080012",
+      "name": "山大龙山",
+      "line": "8号线",
+      "line_code": "451008",
+      "name_en": "Shandong University Longshan",
+      "osm_ref": "way/1461891320",
+      "latitude": "36.6692375",
+      "longitude": "117.44644",
+      "city_code": "4510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "way/1461891320",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Shandong University Longshan",
+            "url": "https://api.openstreetmap.org/api/0.6/way/1461891320/2.json",
+            "tag": "name:en",
+            "osm_ref": "way/1461891320",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 20009455,
+          "route_relations": [
+            20009459
+          ],
+          "coordinate_source": {
+            "method": "Station way bounding-box centre",
+            "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "sha256": "6784bd4fff34504f28dc59f8a8008e1a7cf71cd0912f9d9b3b30dcc0133ec7fe"
+          },
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+            "latitude": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "longitude": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/way/1461891320/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/way/1461891320/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/way/1461891320/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shandong/Jinan/metro-tu.csv",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+            "https://www.metroman.cn/en/cities/jinan/stations",
+            "https://www.openstreetmap.org/relation/20009455",
+            "https://www.openstreetmap.org/relation/20009459"
+          ]
         }
       ]
     },
@@ -27181,6 +27614,48 @@
       ]
     },
     {
+      "code": "521000010115",
+      "name": "利济北路",
+      "line": "1号线",
+      "line_code": "52100001",
+      "name_en": "Liji North Road",
+      "osm_ref": "node/1703084215",
+      "latitude": "30.5798727",
+      "longitude": "114.2647228",
+      "city_code": "5210",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/1703084215",
+            "osm_version": 9
+          },
+          "english_label": {
+            "value": "Liji North Road",
+            "url": "https://api.openstreetmap.org/api/0.6/node/1703084215/9.json",
+            "tag": "name:en",
+            "osm_ref": "node/1703084215",
+            "osm_version": 9
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/1703084215/9.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/1703084215/9.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/1703084215/9.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/1703084215/9.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/1703084215/9.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuhan/stations"
+          ]
+        }
+      ]
+    },
+    {
       "code": "521000020231",
       "city_code": "5210",
       "name": "金银潭",
@@ -28445,6 +28920,48 @@
       ]
     },
     {
+      "code": "521000040443",
+      "name": "首义路",
+      "line": "4号线",
+      "line_code": "52100004",
+      "name_en": "Shouyi Road",
+      "osm_ref": "node/3541570129",
+      "latitude": "30.5358824",
+      "longitude": "114.3048743",
+      "city_code": "5210",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/3541570129",
+            "osm_version": 6
+          },
+          "english_label": {
+            "value": "Shouyi Road",
+            "url": "https://api.openstreetmap.org/api/0.6/node/3541570129/6.json",
+            "tag": "name:en",
+            "osm_ref": "node/3541570129",
+            "osm_version": 6
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/3541570129/6.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/3541570129/6.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/3541570129/6.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/3541570129/6.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/3541570129/6.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuhan/stations"
+          ]
+        }
+      ]
+    },
+    {
       "name": "工业四路",
       "name_en": "Gongye 4th Road",
       "latitude": "30.6101911",
@@ -28470,6 +28987,138 @@
           ],
           "route_relations": [
             9633081
+          ]
+        }
+      ]
+    },
+    {
+      "code": "521000070742",
+      "name": "螃蟹岬",
+      "line": "7号线",
+      "line_code": "52100007",
+      "name_en": "Pangxiejia",
+      "osm_ref": "node/6467042661",
+      "latitude": "30.5562114",
+      "longitude": "114.3119365",
+      "city_code": "5210",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/6467042661",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Pangxiejia",
+            "url": "https://api.openstreetmap.org/api/0.6/node/6467042661/3.json",
+            "tag": "name:en",
+            "osm_ref": "node/6467042661",
+            "osm_version": 3
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 9581138,
+          "route_relations": [
+            6768164
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/6467042661/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/6467042661/3.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/6467042661/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/6467042661/3.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/6467042661/3.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuhan/stations",
+            "https://www.openstreetmap.org/relation/6768164",
+            "https://www.openstreetmap.org/relation/9581138"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "521000070744",
+      "name": "武昌火车站",
+      "line": "7号线",
+      "line_code": "52100007",
+      "name_en": "Wuchang Railway Station",
+      "osm_ref": "node/2134350580",
+      "latitude": "30.5332017",
+      "longitude": "114.3110822",
+      "city_code": "5210",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/2134350580",
+            "osm_version": 7
+          },
+          "english_label": {
+            "value": "Wuchang Railway Station",
+            "url": "https://api.openstreetmap.org/api/0.6/node/2134350580/7.json",
+            "tag": "name:en",
+            "osm_ref": "node/2134350580",
+            "osm_version": 7
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/2134350580/7.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/2134350580/7.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/2134350580/7.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/2134350580/7.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/2134350580/7.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuhan/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "521000070746",
+      "name": "建安街",
+      "line": "7号线",
+      "line_code": "52100007",
+      "name_en": "Jian'an Street",
+      "osm_ref": "node/11329228459",
+      "latitude": "30.5061068",
+      "longitude": "114.3083189",
+      "city_code": "5210",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/11329228459",
+            "osm_version": 1
+          },
+          "english_label": {
+            "value": "Jian'an Street",
+            "url": "https://api.openstreetmap.org/api/0.6/node/11329228459/1.json",
+            "tag": "name:en",
+            "osm_ref": "node/11329228459",
+            "osm_version": 1
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/11329228459/1.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/11329228459/1.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/11329228459/1.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/11329228459/1.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/11329228459/1.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Hubei/Wuhan/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/wuhan/stations"
           ]
         }
       ]
@@ -47792,6 +48441,147 @@
       ]
     },
     {
+      "code": "6510101018",
+      "name": "武侯祠",
+      "line": "10号线",
+      "line_code": "65101010",
+      "name_en": "Wuhou Shrine",
+      "osm_ref": "node/13149311157",
+      "latitude": "30.6475766",
+      "longitude": "104.0489307",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/13149311157",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Wuhou Shrine",
+            "url": "https://www.metroman.cn/en/cities/chengdu/stations"
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 19611847,
+          "route_relations": [
+            7913594
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/13149311157/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/13149311157/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/13149311157/2.json",
+            "name_en": "https://www.metroman.cn/en/cities/chengdu/stations",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13149311157/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations",
+            "https://www.openstreetmap.org/relation/19611847",
+            "https://www.openstreetmap.org/relation/7913594"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510101019",
+      "name": "高升桥",
+      "line": "10号线",
+      "line_code": "65101010",
+      "name_en": "Gaoshengqiao",
+      "osm_ref": "node/13159564485",
+      "latitude": "30.6445944",
+      "longitude": "104.0394439",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/13159564485",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Gaoshengqiao",
+            "url": "https://api.openstreetmap.org/api/0.6/node/13159564485/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/13159564485",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 19628946,
+          "route_relations": [
+            11807052
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/13159564485/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/13159564485/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/13159564485/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/13159564485/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13159564485/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations",
+            "https://www.openstreetmap.org/relation/11807052",
+            "https://www.openstreetmap.org/relation/19628946"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510101020",
+      "name": "红牌楼",
+      "line": "10号线",
+      "line_code": "65101010",
+      "name_en": "Hongpailou",
+      "osm_ref": "node/13146678239",
+      "latitude": "30.6373596",
+      "longitude": "104.0278509",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/13146678239",
+            "osm_version": 1
+          },
+          "english_label": {
+            "value": "Hongpailou",
+            "url": "https://api.openstreetmap.org/api/0.6/node/13146678239/1.json",
+            "tag": "name:en",
+            "osm_ref": "node/13146678239",
+            "osm_version": 1
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 19611848,
+          "route_relations": [
+            8298253
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/13146678239/1.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/13146678239/1.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/13146678239/1.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/13146678239/1.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/13146678239/1.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations",
+            "https://www.openstreetmap.org/relation/19611848",
+            "https://www.openstreetmap.org/relation/8298253"
+          ]
+        }
+      ]
+    },
+    {
       "code": "6510101021",
       "city_code": "6510",
       "name": "太平园",
@@ -49524,6 +50314,774 @@
             "https://www.openstreetmap.org/node/8260978344",
             "https://www.openstreetmap.org/relation/12095437",
             "https://www.openstreetmap.org/relation/9851799"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171730",
+      "name": "阳公桥",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Yanggongqiao",
+      "osm_ref": "node/12883578484",
+      "latitude": "30.651857",
+      "longitude": "103.9938053",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578484",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Yanggongqiao",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578484/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578484",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578484/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578484/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578484/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578484/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578484/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171731",
+      "name": "龙爪堰",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Longzhuayan",
+      "osm_ref": "node/4079187136",
+      "latitude": "30.6544668",
+      "longitude": "104.0060088",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/4079187136",
+            "osm_version": 10
+          },
+          "english_label": {
+            "value": "Longzhuayan",
+            "url": "https://api.openstreetmap.org/api/0.6/node/4079187136/10.json",
+            "tag": "name:en",
+            "osm_ref": "node/4079187136",
+            "osm_version": 10
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/4079187136/10.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/4079187136/10.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/4079187136/10.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/4079187136/10.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/4079187136/10.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171732",
+      "name": "清水河大桥",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Qingshuihe Bridge",
+      "osm_ref": "node/12883578469",
+      "latitude": "30.6542899",
+      "longitude": "104.0181245",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578469",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Qingshuihe Bridge",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578469/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578469",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578469/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578469/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578469/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578469/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578469/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171733",
+      "name": "浣花里",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Huanhua Lane",
+      "osm_ref": "node/12883578466",
+      "latitude": "30.6533257",
+      "longitude": "104.0295839",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578466",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Huanhua Lane",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578466/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578466",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578466/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578466/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578466/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578466/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578466/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171734",
+      "name": "省骨科医院",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Provincial Orthopaedics Hospital",
+      "osm_ref": "node/7089244017",
+      "latitude": "30.6542319",
+      "longitude": "104.0386158",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/7089244017",
+            "osm_version": 8
+          },
+          "english_label": {
+            "value": "Provincial Orthopaedics Hospital",
+            "url": "https://api.openstreetmap.org/api/0.6/node/7089244017/8.json",
+            "tag": "name:en",
+            "osm_ref": "node/7089244017",
+            "osm_version": 8
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/7089244017/8.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/7089244017/8.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/7089244017/8.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/7089244017/8.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/7089244017/8.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171735",
+      "name": "小南街",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Xiaonan Street",
+      "osm_ref": "node/12883578453",
+      "latitude": "30.6552916",
+      "longitude": "104.0497421",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578453",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Xiaonan Street",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578453/3.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578453",
+            "osm_version": 3
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578453/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578453/3.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578453/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578453/3.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578453/3.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171736",
+      "name": "人民公园",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "People's Park",
+      "osm_ref": "node/12883578450",
+      "latitude": "30.6610569",
+      "longitude": "104.0531263",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578450",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "People's Park",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578450/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578450",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 19207750,
+          "route_relations": [
+            12095437
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578450/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578450/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578450/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578450/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578450/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations",
+            "https://www.openstreetmap.org/relation/12095437",
+            "https://www.openstreetmap.org/relation/19207750"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171737",
+      "name": "西大街",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Xidajie Street",
+      "osm_ref": "node/12883578449",
+      "latitude": "30.6766387",
+      "longitude": "104.0563946",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578449",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Xidajie Street",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578449/3.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578449",
+            "osm_version": 3
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578449/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578449/3.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578449/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578449/3.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578449/3.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171738",
+      "name": "城隍庙",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Chenghuangmiao",
+      "osm_ref": "node/12883578440",
+      "latitude": "30.6816687",
+      "longitude": "104.0773762",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578440",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Chenghuangmiao",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578440/3.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578440",
+            "osm_version": 3
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578440/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578440/3.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578440/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578440/3.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578440/3.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171739",
+      "name": "红星桥",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Hongxing Bridge",
+      "osm_ref": "node/12883578437",
+      "latitude": "30.676276",
+      "longitude": "104.0881848",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578437",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Hongxing Bridge",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578437/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578437",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "stop_area_id": 19207747,
+          "route_relations": [
+            9851799
+          ],
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578437/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578437/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578437/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578437/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578437/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations",
+            "https://www.openstreetmap.org/relation/19207747",
+            "https://www.openstreetmap.org/relation/9851799"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171740",
+      "name": "建设北路",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Jianshe North Road",
+      "osm_ref": "node/8242507070",
+      "latitude": "30.6746928",
+      "longitude": "104.0958328",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/8242507070",
+            "osm_version": 6
+          },
+          "english_label": {
+            "value": "Jianshe North Road",
+            "url": "https://api.openstreetmap.org/api/0.6/node/8242507070/6.json",
+            "tag": "name:en",
+            "osm_ref": "node/8242507070",
+            "osm_version": 6
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/8242507070/6.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/8242507070/6.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/8242507070/6.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/8242507070/6.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/8242507070/6.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171741",
+      "name": "踏水桥",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Tashui Bridge",
+      "osm_ref": "node/12883578424",
+      "latitude": "30.6775759",
+      "longitude": "104.1057191",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578424",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Tashui Bridge",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578424/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578424",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578424/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578424/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578424/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578424/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578424/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171742",
+      "name": "二仙桥",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Erxianqiao",
+      "osm_ref": "node/10771129666",
+      "latitude": "30.6833636",
+      "longitude": "104.1233942",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/10771129666",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Erxianqiao",
+            "url": "https://api.openstreetmap.org/api/0.6/node/10771129666/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/10771129666",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/10771129666/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/10771129666/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/10771129666/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/10771129666/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/10771129666/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171743",
+      "name": "机车厂",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Jichechang",
+      "osm_ref": "node/12883578419",
+      "latitude": "30.6902371",
+      "longitude": "104.1309194",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578419",
+            "osm_version": 3
+          },
+          "english_label": {
+            "value": "Jichechang",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578419/3.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578419",
+            "osm_version": 3
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578419/3.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578419/3.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578419/3.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578419/3.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578419/3.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171744",
+      "name": "人民塘",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Renmintang",
+      "osm_ref": "node/12883578416",
+      "latitude": "30.6930155",
+      "longitude": "104.1484293",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578416",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Renmintang",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578416/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578416",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578416/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578416/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578416/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578416/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578416/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171745",
+      "name": "航天路",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Hangtian Road",
+      "osm_ref": "node/12883578413",
+      "latitude": "30.6910901",
+      "longitude": "104.1630942",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578413",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Hangtian Road",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578413/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578413",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578413/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578413/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578413/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578413/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578413/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171746",
+      "name": "威灵",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Weiling",
+      "osm_ref": "node/12883578412",
+      "latitude": "30.6917697",
+      "longitude": "104.1771809",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578412",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Weiling",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578412/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578412",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578412/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578412/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578412/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578412/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578412/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6510171747",
+      "name": "高洪",
+      "line": "17号线",
+      "line_code": "65101717",
+      "name_en": "Gaohong",
+      "osm_ref": "node/12883578411",
+      "latitude": "30.6925894",
+      "longitude": "104.1924001",
+      "city_code": "6510",
+      "evidence": [
+        {
+          "code_source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+          "station_identity": {
+            "osm_ref": "node/12883578411",
+            "osm_version": 2
+          },
+          "english_label": {
+            "value": "Gaohong",
+            "url": "https://api.openstreetmap.org/api/0.6/node/12883578411/2.json",
+            "tag": "name:en",
+            "osm_ref": "node/12883578411",
+            "osm_version": 2
+          },
+          "reason": "Trip Reader publishes the station key. The bilingual metro directory confirms the exact name and line, and the OSM subway station matches the locality.",
+          "field_sources": {
+            "name": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "line": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "latitude": "https://api.openstreetmap.org/api/0.6/node/12883578411/2.json",
+            "longitude": "https://api.openstreetmap.org/api/0.6/node/12883578411/2.json",
+            "osm_ref": "https://api.openstreetmap.org/api/0.6/node/12883578411/2.json",
+            "name_en": "https://api.openstreetmap.org/api/0.6/node/12883578411/2.json",
+            "line_code": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv"
+          },
+          "sources": [
+            "https://api.openstreetmap.org/api/0.6/node/12883578411/2.json",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Sichuan/Chengdu/metro-tu.csv",
+            "https://www.metroman.cn/en/cities/chengdu/stations"
           ]
         }
       ]

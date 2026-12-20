@@ -73,6 +73,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 016006000078,서울대벤처타운역.삼성동시장,,,,,,,,korean-stations
 400156300078,프레스센터,,,,,37.5673960903,126.977339075,,korean-stations
 700002300078,청량리역환승센터,,,,,37.5802508767,127.0460771387,,molit-observations
+700016700078,중앙대학교,,,,,,,,molit-observations
 710015700078,성덕정길입구,,,,,,,,molit-observations
 800021300078,이대역6번출구,Ewha Womans Univ. Station (Exit 6),イデ駅6番出口,梨花女子大学站6号出口,梨花女子大學站6號出口,37.5564896634,126.9447874756,,molit-observations
 800026100078,세브란스병원,Severance hospital,セブランス病院,延世大学医院,延世大學醫院,37.5598680153,126.9378406593,node/357845333,molit-observations
@@ -92,11 +93,13 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 800150900078,광진광장,Gwangjin Plaza,クァンジン広場,广津广场,廣津廣場,37.5477151717,127.0715209148,,molit-observations
 800168500078,단대부고.대치아이파크아파트,"Dankook Univ. high school, Daechi I Park Apt.",タングク大学校附属高等学校、テチ・アイパークアパート,檀国大学附属高中·大峙IPark公寓,檀國大學附屬高中·大峙IPark公寓,37.4946749575,127.0537770662,node/357888880,molit-observations
 800187000078,서울역버스환승센터,Seoul station bus transfer center,ソウル駅・バス乗換センター,首尔站公交换乘中心,首爾站公交換乘中心,37.555146,126.972257,,korean-stations
+800214300078,서울성심병원,,,,,,,,molit-observations
 800214400078,고속터미널,Express bus terminal,高速ターミナル,高速巴士客运站,高速巴士客運站,37.506290048,127.0051290446,,molit-observations
 800214600078,서울영림초등학교,,,,,,,,molit-observations
 800215500078,마포역,Mapo station,マポ駅,麻浦站,麻浦站,37.540277175,126.9467854312,node/357920176,korean-stations
 800216600078,삼성광나루아파트,Samsung Gwangnaru Apt.,サムスン(三星)・クァンナルアパート,三星广渡口公寓,三星廣渡口公寓,37.55338,127.128557,,molit-observations
 800217900078,반포역,Banpo station,パンポ駅,盘浦站,盤浦站,37.5084114275,127.0118927078,node/9322052155,molit-observations
+800219700078,청구빌라.연촌초등학교,,,,,,,,molit-observations
 800238300078,상왕십리역.센트라스아파트,,,,,,,,molit-observations
 800261600078,신도림중학교,,,,,,,,korean-stations
 800263100078,합정역,Hapjeong station,ハプチョン駅,合井站,合井站,37.5489993779,126.9129885095,,korean-stations
@@ -104,6 +107,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 800263600078,홍대입구역,Hongik Univ. station,ホンデイック駅,弘益大学入口站,弘益大學入口站,37.5573256439,126.9243162516,,korean-stations
 800263800078,신촌오거리.현대백화점,,,,,,,,korean-stations
 800264000078,신촌오거리.2호선신촌역,,,,,,,,korean-stations
+800264600078,연대앞,,,,,,,,molit-observations
 800265400078,건설환경종합연구소앞,Institute of Construction and Environmental Engineering front,建設環境総合研究所前,建设环境综合研究所前,建設環境綜合研究所前,37.4472002497,126.9496963827,,molit-observations
 800265500078,노량진역2번출구,Noryangjin Station (Exit 2),ノリャンジン駅2番出口,鹭梁津站2号出口,鷺梁津站2號出口,37.5139058884,126.9434701519,,molit-observations
 800266100078,대림역9번출구,,,,,37.49288,126.896585,,korean-stations
@@ -128,6 +132,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 850162600078,언주역6번출구.창병원,,,,,,,,molit-observations
 850162700078,코스모타워.서울신용보증재단성동지점,"KOSMO Tower, Seoul Credit Guarantee Foundation Seongdong Branch",コスモタワー、ソウル信用保証財団・ソンドン支店,KOSMO大厦、首尔信用保证财团城东分公司,KOSMO大廈、首爾信用保證財團城東分公司,37.5629822568,127.032902865,node/357869002,molit-observations
 850162900078,여의도순복음교회,,,,,,,,molit-observations
+850163400078,총지사,,,,,,,,molit-observations
 850172200078,시청앞.덕수궁,"City hall front, Deoksugung",市庁前、トッスグン(徳寿宮),市厅前·德寿宫,市廳前·德壽宮,37.5662122834,126.9768355729,,korean-stations
 850174600078,금천패션아울렛사거리.마리오,"Geumcheon fashion outlet Sageori, Mario",クムチョンファッションアウトレット十字路、マリオアウトレット,衿川时装奥特莱斯十字路口·马里奥,衿川時裝奧特萊斯十字路口·馬里奧,37.4782633716,126.8883365872,,molit-observations
 850176100078,아현역,Ahyeon station,アヒョン駅,阿岘站,阿峴站,37.5573893313,126.9568854911,,molit-observations
@@ -200,6 +205,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900156800078,신길1동새마을금고,Singil 1-dong KFCC (Bank),シンギル1洞セマウル金庫,新吉1洞新社区信用合作社,新吉1洞新社區信用合作社,37.5140830291,126.9195131812,,molit-observations
 900195200078,상수역,Sangsu station,サンス駅,上水站,上水站,37.5476829367,126.9216470319,,molit-observations
 900195300078,상수역,,,,,,,,molit-observations
+900195400078,성산중학교,,,,,,,,molit-observations
 900196100078,성산초등학교입구,Seongsan elementary school entrance,ソンサン小学校入口,城山小学入口,城山小學入口,37.5531302266,126.9118676593,,molit-observations
 900196200078,기업은행서교동지점(최규하대통령가옥),Industrial bank of Korea Seogyo-dong branch (President Choi Kyuhah's house),IBK企業銀行・ソギョドン支店(チェ・ギュハ大統領家屋),企业银行西桥洞分行(崔圭夏总统旧居),企業銀行西橋洞分行(崔圭夏總統舊居),37.5547915422,126.9114638988,,molit-observations
 900196800078,성산2교,Seongsan 2(i)-gyo,ソンサン2ギョ,城山2桥,城山2橋,37.564277,126.912473,,molit-observations
@@ -220,11 +226,13 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900225100078,극동방송,Far East Broadcasting Co.,ククトン放送,极东广播电视台,極東廣播電視臺,37.5494237,126.9231511,,korean-stations
 900225300078,합정한강아파트,,,,,37.5510938111,126.9072376566,,molit-observations
 900225600078,망원1동주민센터,Mangwon 1(il)-dong community service center,マンウォン1ドン住民センター,望远1洞居民中心,望遠1洞居民中心,37.5554407976,126.9051055187,,molit-observations
+900225700078,망원1동주민센터,,,,,,,,molit-observations
 900225800078,동교초등학교,Donggyo elementary school,トンギョ小学校,东桥小学,東橋小學,37.557946251,126.90421537,,molit-observations
 900235700078,동원시장,Dongwon market,トンウォン市場,东远市场,東遠市場,37.5904581513,127.0937068936,,molit-observations
 900237800078,금호사거리,Geumho Sageori,クムホ十字路,金湖十字路口,金湖十字路口,37.5494639682,127.0259773298,,molit-observations
 900238200078,금옥초등학교앞,Geumok elementary school,クモク小学校前,金玉小学前,金玉小學前,37.5462572048,127.0182356475,,molit-observations
 900255300078,서초그랑자이아파트,Seocho Gran Xi Apt.,ソチョ(瑞草)グランジャイアパート,瑞草Gran Xi公寓,瑞草Gran Xi公寓,37.4880013621,127.0260375466,node/9316613500,molit-observations
+900259600078,송파구민회관구의회,,,,,,,,molit-observations
 900263300078,수서역1번출구,Suseo station (Exit 1),スソ駅1番出口,水西站1号出口,水西站1號出口,37.4871885183,127.1007358421,node/5909995039,molit-observations
 900268400078,언북중학교입구,,,,,,,,molit-observations
 900285200078,신사역6번출구,Sinsa station exit 6,シンサ駅6番出口,新沙站6号出口,新沙站6號出口,37.517422,127.019435,,molit-observations
@@ -239,6 +247,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900336000078,구로도서관.대성스카이렉스,"Guro Public Library, Daesung Skyrex Apt.",クロ図書館、テソンスカイレックス,九老图书馆、Daesung Skyrex,九老圖書館、Daesung Skyrex,37.4995635433,126.8910758305,,korean-stations
 900336900078,구로119안전센터,Guro 119 fire safety center,クロ119安全センター,九老119安全中心,九老119安全中心,37.4937842571,126.8832312859,,korean-stations
 900349100078,김안과병원,,,,,,,,molit-observations
+900349200078,김안과병원,,,,,,,,molit-observations
 900355800078,관악푸르지오아파트,Gwanak Prugio Apt.,クァナク・プルジオアパート,冠岳Prugio公寓,冠嶽Prugio公寓,37.4877034434,126.9581660971,,molit-observations
 900362000078,블루나인비지니스센터,Blue 9 Business Center,ブルーナインビジネスセンター,BLUE 9商务中心,BLUE 9商務中心,37.5565070571,126.8639188939,,korean-stations
 900369100078,염창역.서울도시가스,,,,,,,,molit-observations
@@ -255,6 +264,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900493800078,신촌역8번출구,,,,,37.555637521,126.9347610004,,molit-observations
 900517500078,개화역1번출구.개화검문소,"Gaehwa Station (Exit 1), Gaehwa Checkpoint",ケファ駅1番出口、ケファ検問所,开花站1号出口、开花检查站,開花站1號出口、開花檢查站,37.5784942626,126.7997884498,,korean-stations
 900526500078,신내지하차도,,,,,,,,molit-observations
+900535100078,무역센터,,,,,,,,molit-observations
 900554500078,몽촌토성역.한성백제역,"Mongchontoseong Station, Hanseong Baekje Station",モンチョントソン駅、ハンソンベクチェ駅,梦村土城站、汉城百济站,夢村土城站、漢城百濟站,37.5170403874,127.1136027575,node/357834713,molit-observations
 900634000078,래미안아파트.파이낸셜뉴스(중),"Raemian Apartments, Financial News",,,,37.4916983,127.0305927,node/357960686,molit-observations
 900643500078,한티역3번출구.서울강남고용노동지청,"Hanti station exit 3, Ministry of Employment and Labor (Gangnam branch)",ハンティ駅3番出口、ソウル地方雇用労働庁・カンナム支庁,汉提站3号出口·首尔地方雇佣劳动厅江南分厅,漢提站3號出口·首爾地方僱傭勞動廳江南分廳,37.4964463596,127.0541425059,node/357890894,molit-observations
@@ -266,6 +276,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900982600078,구로보건소,Guro community health center,クロ保健所,九老保健所,九老保健所,37.50023,126.889167,,korean-stations
 901335500078,안국역5번출구,,,,,37.5763329308,126.9855365486,,molit-observations
 903005200078,망원2동주민센터,Mangwon 2(i)-dong community service center,マンウォン2ドン住民センター,望远2洞居民中心,望遠2洞居民中心,37.5600059068,126.9030950972,,molit-observations
+903357700078,홍익대학교,,,,,,,,molit-observations
 903421700078,종로5가역6번출구,Jongno 5(o)-ga Station Exit 6,チョンノオガ駅6番出口,钟路5街站6号出口,鍾路5街站6號出口,37.5705596025,127.0021826522,,molit-observations
 903422300078,순천향대학병원.한남오거리,"Soonchunhyang Univ hospital, Hannam Ogeori",スンチョンヒャン大学病院、ハンナム五叉路,顺天乡大学医院·汉南五岔路口,順天鄉大學醫院·漢南五岔路口,37.5354906847,127.0057290409,node/9796331105,molit-observations
 903431500078,남부지방법원등기국.구로세무서(에이스하이테크시티),"Seoul Southern District Court Registration Office, Guro District Tax Office (ACE High Tech City)",南部地方法院登記局、クロ税務署(エースハイテックシティ),南部地方法院登记局、九老税务署（Ace高科技城）,南部地方法院登記局、九老稅務署（Ace高科技城）,37.5144838858,126.9011873627,,korean-stations

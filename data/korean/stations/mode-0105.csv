@@ -9,10 +9,13 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 505033800069,성수역2번출구,,,,,37.544268,127.057638,,korean-stations
 505043500069,성균관대정문,,,,,,,,molit-observations
 505043600069,600주년기념관,,,,,,,,molit-observations
+505043700069,성균관대운동장,,,,,,,,molit-observations
+505048100069,성균관대운동장,,,,,,,,molit-observations
 505049800069,잠실역2번출구,,,,,37.512089,127.101458,,korean-stations
 900009800069,광진경찰서.건국사대부중,,,,,37.5415336614,127.0836883111,,molit-observations
 900046700069,서대문보건소별관.홍제폭포,Seodaemun Community Health Center Annex. Hongjepokpo,ソデムン保健所別館、ホンジェ滝ﾎｹﾝｼﾞｮﾍﾞｯｶﾝ,西大门保健所副楼.弘济瀑布,西大門保健所副樓.弘濟瀑布,37.5826619393,126.9362856888,,molit-observations
 900135200069,서대문자연사박물관입구,Seodaemun museum of natural history,ソデムン自然史博物館,西大门自然历史博物馆入口,西大門自然歷史博物館入口,37.5751696986,126.935409088,,molit-observations
+900164000069,대광고등학교앞,,,,,,,,molit-observations
 900164900069,북부수도사업소,,,,,,,,molit-observations
 900188400069,아리랑고개.아리랑시네미디어센터,"Ariranggogae, Arirang Cine-media center",アリランゴゲ、アリランシネメディアセンター,阿里郎岭·阿里郎电影媒体中心,阿里郎嶺·阿里郎電影媒體中心,37.6004661719,127.0137361959,,korean-stations
 900197300069,손기정체육공원,Songijeong Sports Park,,,,37.5542153265,126.9664230215,node/357849814,molit-observations
@@ -48,14 +51,17 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900741100069,인사동들머리.3.1독립선언터,,,,,,,,molit-observations
 900743800069,종각역YMCA,,,,,,,,molit-observations
 900744400069,동대문역.2번출구,,,,,37.5720494465,127.0117218002,,molit-observations
+900744900069,까치산역1번출구,,,,,,,,molit-observations
 900745500069,종로2가.탑골공원,,,,,37.571455,126.98744,,korean-stations
 900747300069,재동초등학교,,,,,,,,molit-observations
+900754000069,에이엔케슬,,,,,,,,molit-observations
 900754700069,로미오이발클럽,,,,,37.536154,126.853115,,korean-stations
 900757800069,북촌한옥마을입구.정세권활동터,,,,,37.5812807738,126.9851687446,,korean-stations
 900759200069,해방촌오거리,,解放村オゴリ,,,37.5457299,126.9851474,node/9796362721,korean-stations
 900759700069,우리들가정의원,,,,,37.5432315144,126.9877949646,node/9796362753,molit-observations
 900759900069,용암한신아파트,,,,,37.542602,126.987563,node/9796362724,korean-stations
 900761700069,시청역1호선.서울시청,,,,,37.5673960903,126.977339075,,molit-observations
+900762300069,숭례문앞,,,,,,,,molit-observations
 900764200069,새마을금고,,,,,,,,molit-observations
 900765400069,숙대역5번출구,,,,,37.5440381,126.9725114,node/3403175960,korean-stations
 900765500069,용산우체국,Yongsan post office,,,,37.531376286,126.9703153999,node/9796362741,molit-observations
@@ -71,6 +77,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900774800069,후암동종점,,,,,,,,molit-observations
 900775100069,용산고,,,,,,,,molit-observations
 900776300069,녹사평역.용산구청,"Noksapyeong station, Yongsan-gu office",,,,37.5351395786,126.9871837649,node/9796331078,molit-observations
+900776700069,동자경로당,,,,,,,,molit-observations
 900777600069,삼각지역,Samgakji station,三角地駅,,,37.5345065492,126.9732731006,node/9796362762,molit-observations
 900782600069,화양사거리.SKV1센터,,,,,37.546257958,127.0664104572,,molit-observations
 900783700069,한국켄트외국인학교,,,,,37.5477299911,127.0880988204,,molit-observations
@@ -89,7 +96,13 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900874500069,양평역,,,,,37.5253329419,126.8862550017,,molit-observations
 901005500069,BK국제관,,,,,37.4654239013,126.9578693178,,molit-observations
 901022400069,충정로역8번출구,,,,,37.5609058,126.9630694,,korean-stations
+901023100069,중앙여고,,,,,,,,molit-observations
+901025700069,중앙여고,,,,,,,,molit-observations
+901027400069,새마을금고,,,,,,,,molit-observations
+901030100069,추계초등학교,,,,,,,,molit-observations
+901039400069,추계초등학교,,,,,,,,molit-observations
 901044100069,낙성대역,,,,,37.4770791769,126.9619751956,,molit-observations
+901045700069,북아현로입구,,,,,,,,molit-observations
 901048000069,뜨란채아파트101동,,,,,37.5657891,126.9586262,,korean-stations
 901048300069,낙성대현대아파트,,,,,37.4744250546,126.9590657284,,molit-observations
 901051600069,홍대입구역,,,,,37.5573254742,126.9236679158,,molit-observations
@@ -150,6 +163,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 901194700069,강남역.서초초교앞,"Gangnam Station, in front of Seocho Elementary School",,,,37.4998269766,127.0264996641,node/9311286022,molit-observations
 901197000069,도봉구보건소앞,,,,,37.6571578082,127.0376989713,,molit-observations
 901212600069,연신내역.물빛공원,,,,,37.6179484142,126.9196188444,,korean-stations
+901217200069,북아현로입구,,,,,,,,molit-observations
 901218000069,이대입구,,,,,37.5568998934,126.9452863295,,molit-observations
 901221300069,홍제역3번출구,,,,,37.5884321956,126.9442328155,,molit-observations
 901226200069,공덕전철역,,,,,37.5432839,126.9526849,,korean-stations

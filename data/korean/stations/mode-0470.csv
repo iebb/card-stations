@@ -12,7 +12,9 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 2800676001D6,석남고가사거리,,,,,,molit-observations
 2800691001D6,거북시장,,,,,,molit-observations
 2800695001D6,거북시장,,,,,,molit-observations
+2801189001D6,나누리병원,,,,,,molit-observations
 2801324001D6,아이즈빌(부평CGV),,,37.5216604,126.7045619,node/4989300988,molit-observations
+2801400001D6,굴포천역(부평농협),,,,,,molit-observations
 2801690001D6,근로복지공단인천병원,,,,,,molit-observations
 2801932001D6,인천대공원,,,,,,molit-observations
 2802074001D6,롯데캐슬.모래내시장.구월시장,,,,,,molit-observations
@@ -89,3 +91,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 2807965001D6,송도달빛축제공원역,,,37.406991,126.6252726,node/9115522738,korean-stations
 2808064001D6,영종선착장입구,,,37.492291,126.577913,node/11379635535,korean-stations
 2808694001D6,월미도기점,,,37.474984,126.599812,node/12690273253,korean-stations
+2911500001D6,박석,,,,,,molit-observations
+2913430001D6,내추,,,,,,molit-observations
+2913730001D6,덕음,,,,,,molit-observations
+2914830001D6,송광사,,,,,,molit-observations

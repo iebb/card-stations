@@ -1,4 +1,5 @@
 code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
+521000010115,利济北路,Liji North Road,52100001,1号线,30.5798727,114.2647228,node/1703084215,tripreader-fork
 521000020231,金银潭,Jinyintan,52100002,2号线,30.6523024,114.2376503,node/6476426631,tripreader-fork
 521000020232,常青花园,Changqinghuayuan,52100002,2号线,30.6434321,114.2370603,node/5216576665,tripreader-fork
 521000020233,长港路,Changgang Road,52100002,2号线,30.6299937,114.2403648,node/9465353073,tripreader-fork
@@ -30,7 +31,11 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 521000020259,秀湖,Xiuhu,52100002,2号线,30.4500439,114.4154616,node/6604928156,tripreader-fork
 521000020260,藏龙东街,Canglong East Street,52100002,2号线,30.4394704,114.4239412,node/6604928154,tripreader-fork
 521000020261,佛祖岭,Fozuling,52100002,2号线,30.4409483,114.4342392,node/5191278589,tripreader-fork
+521000040443,首义路,Shouyi Road,52100004,4号线,30.5358824,114.3048743,node/3541570129,tripreader-fork
 521000040456045600,工业四路,Gongye 4th Road,52100004,4号线,30.6101911,114.4000681,node/2134350590,cardbal-report-legacy
+521000070742,螃蟹岬,Pangxiejia,52100007,7号线,30.5562114,114.3119365,node/6467042661,tripreader-fork
+521000070744,武昌火车站,Wuchang Railway Station,52100007,7号线,30.5332017,114.3110822,node/2134350580,tripreader-fork
+521000070746,建安街,Jian'an Street,52100007,7号线,30.5061068,114.3083189,node/11329228459,tripreader-fork
 521000111131,江安路,Jiang'an Road,52100011,11号线,30.5210492,114.2879010,node/12469005393,tripreader-fork
 521000111132,紫阳湖,Ziyanghu,52100011,11号线,30.5307855,114.2957170,node/12469005394,tripreader-fork
 521000111133,武昌站东广场,East Square of Wuchang Railway Station,52100011,11号线,30.5320125,114.3153994,node/12469005395,tripreader-fork

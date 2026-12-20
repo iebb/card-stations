@@ -6,7 +6,10 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4100223001FF,오정동경인OBS방송국,,,,,,molit-observations
 4100231001FF,하나은행부천도당금융센터,,,,,,molit-observations
 4100262001FF,부천교육지원청.부천세무서,,,,,,molit-observations
+4100273001FF,중동행정복지센터.시민회관,,,,,,molit-observations
+4100274001FF,시민운동장.시민회관,,,,,,molit-observations
 4100279001FF,부천역_국민은행,,,37.4862167,126.7815333,,korean-stations
+4100280001FF,부천역북부.농협,,,,,,molit-observations
 4100289001FF,춘의테크노파크단지앞,Chunui Techno-Park Complex,,37.5002373,126.7862198,node/357851707,korean-stations
 4100304001FF,성지아파트.산성교회입구,,,,,,molit-observations
 4100316001FF,소사삼거리.세종병원.서울신학대학,,,37.4813917,126.794351,node/12161978663,molit-observations
@@ -17,6 +20,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4101565001FF,월곶포구,,,,,,molit-observations
 4101609001FF,북인천IC(가상),,,,,,molit-observations
 4101821001FF,현대C&S.(주)서진하이테크,,,,,,molit-observations
+4101848001FF,중앙역1번출구,,,,,,molit-observations
 4102478001FF,화곡역6번출구,,,,,,molit-observations
 4102517001FF,신내능마을,,,,,,molit-observations
 4102923001FF,향남부영7.롯데씨네마,,,,,,molit-observations
@@ -42,6 +46,8 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4112147001FF,광주터미널.참조은병원앞,,,37.4105129,127.260462,node/8735609784,molit-observations
 4113374001FF,부천IC,,,,,,molit-observations
 4113409001FF,가평역,,,37.8138199,127.5112381,node/7653926624,molit-observations
+4113446001FF,가평역,,,,,,molit-observations
+4113535001FF,참좋은의원.화정초등학교,,,,,,molit-observations
 4113807001FF,롯데몰.김포공항역,,,,,,molit-observations
 4114181001FF,가평터미널,,,37.8246462,127.5153435,node/7652139796,molit-observations
 4114182001FF,상천낚시터,,,,,,molit-observations

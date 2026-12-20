@@ -1,10 +1,12 @@
 code,name,name_en,latitude,longitude,osm_ref,data_source
 41031590023A,강남역서초현대타워앞,,,,,molit-observations
 41046140023A,신촌오거리.현대백화점(중),,,,,molit-observations
+41046780023A,합정역,,,,,molit-observations
 41068360023A,대화역,Daewha Station,37.6763936,126.7472004,node/9019318963,molit-observations
 41068590023A,일산동구청(중),,,,,molit-observations
 41069500023A,송탄출장소,,37.0672667,127.0642667,,korean-stations
 41069510023A,송탄출장소,,,,,molit-observations
+41069680023A,광동제약.홈플러스,,,,,molit-observations
 41070760023A,쌍용.삼익1차아파트,,,,,molit-observations
 41070770023A,동부아파트,,37.0816667,127.0624833,,korean-stations
 41084180023A,서울역버스환승센터(6번승강장)(중),,,,,molit-observations
@@ -20,6 +22,7 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 41163050023A,구래역,,,,,molit-observations
 41165050023A,신논현역.금강빌딩,,,,,korean-stations
 41166600023A,KCC사옥,,,,,korean-stations
+41230560023A,킨텍스역1번출구.현대모터스튜디오고양,,,,,molit-observations
 41350060023A,국가인권위.안중근활동터(중),,,,,molit-observations
 41350330023A,머내기업은행,,37.3421817,127.1028752,node/4360908796,molit-observations
 41505940023A,북창동.남대문시장,,,,,molit-observations
@@ -30,6 +33,7 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 41704810023A,한빛마을.석우중학교(중),,,,,molit-observations
 41709760023A,예당마을.롯데캐슬(중),,,,,molit-observations
 41775320023A,킨텍스,KINTEX,37.6679743,126.74157,node/9063419094,molit-observations
+41787630023A,광동제약.홈플러스,,,,,molit-observations
 41794760023A,홍대입구역(중),,,,,korean-stations
 41794860023A,이대후문(중),,,,,molit-observations
 41974670023A,한빛마을(중),,,,,molit-observations

@@ -99,6 +99,80 @@
       }
     },
     {
+      "attribution": "Domosekai Limited and Trip Reader data contributors",
+      "license": "CC-BY-4.0",
+      "files": {
+        "Anhui/Hefei/metro-tu.csv": "4ae12b761bae2b49613eb8e56379cea268a0965727eaaf5c7564cb73497f12dd",
+        "Guangdong/Guangzhou/metro-yct.csv": "cd47f21a166606e53e4e927a67a9c5c56a94a68e14cd521448301b5ff11eff5a",
+        "Hubei/Wuhan/metro-tu.csv": "7febc39f275c2255db6da55d471bb8519937494642922f33a3360c68f2f445e0",
+        "Jiangsu/Wuxi/metro-tu.csv": "0495fa6847a81814bcfe9e3ae90b1db739118dfa08261dd952cb2824e4bf898a",
+        "Shandong/Jinan/metro-tu.csv": "6c3f9d1b75d25d3d841433c09f719330d4e320d23258480c27311525aa3ab380",
+        "Shanghai/cu.csv": "f4aa47605a65a0139e8222bc284f142c5c350c9b697a729007759dff19eb6a8f",
+        "Shanghai/ferry-tu.csv": "5e86dbd2ed371398143bfbab894a18bac1112562137cb2d65e1f1b240da22e8d",
+        "Sichuan/Chengdu/metro-tu.csv": "d4c1e176ed47c6d82881ef0984b3ccaaf5ff0383bcc6ab9a5dcd98698b41252c"
+      },
+      "url": "https://github.com/HaoTian22/tripreader-data",
+      "revision": "6260173eeac7c5011cb10b98e1d0c1eac2455fd3",
+      "terminal_links": {
+        "010000216348": {
+          "station_code": "581000080007",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/9090121486"
+        },
+        "010000216349": {
+          "station_code": "581000080007",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/9090121486"
+        },
+        "010000216350": {
+          "station_code": "581000080007",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/9090121486"
+        },
+        "010000216351": {
+          "station_code": "581000080007",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/9090121486"
+        },
+        "010000216352": {
+          "station_code": "581000080007",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/9090121486"
+        },
+        "010000216353": {
+          "station_code": "581000080007",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/9090121486"
+        },
+        "010000216354": {
+          "station_code": "581000080007",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/9090121486"
+        },
+        "010000242597": {
+          "station_code": "581000110028",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Guangdong/Guangzhou/metro-yct.csv",
+          "station_source": "https://www.openstreetmap.org/node/12451641916"
+        },
+        "200030300106": {
+          "station_code": "2900050500000119",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/cu.csv",
+          "station_source": "https://www.openstreetmap.org/node/1773236378"
+        },
+        "200030300244": {
+          "station_code": "2900050600000119",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/cu.csv",
+          "station_source": "https://www.openstreetmap.org/node/530696600"
+        },
+        "200030300248": {
+          "station_code": "2900050600000119",
+          "source": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Shanghai/cu.csv",
+          "station_source": "https://www.openstreetmap.org/node/530696600"
+        }
+      },
+      "notes": "Station keys are cited individually in china-stations.json. Jinan includes only the two published examples predating the Line 6 and 8 extrapolations. Inferred station sequences are excluded."
+    },
+    {
       "attribution": "Domosekai Limited, Trip Reader 读卡识途",
       "license": "APK data terms not specified",
       "notes": "Three rail station-code/name pairs absent from the existing registry, plus 4014 exact terminal-to-station aliases matching published gate IDs. Eleven aliases resolve the current name 长安. Literal data from the official APK; no application code or executable is redistributed.",

@@ -175,6 +175,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 800264200073,이대역,Ewha Womans Univ. station,イデ駅,梨大站,梨大站,37.5566543493,126.9444960625,,korean-stations
 800264300073,이대역,Ewha Womans Univ. station,イデ駅,梨大站,梨大站,37.5568755655,126.9472705221,,korean-stations
 800266800073,한국거래소,Korea Exchange,韓国取引所,韩国交易,韓國交易,37.5233529273,126.927068407,,korean-stations
+800267200073,합정역4번출구,,,,,,,,molit-observations
 800271100073,퇴계로2가.명동역5번출구,"Toegyero 2(i)-ga, Myeong-dong Station (Exit 5)",トェゲロ2街、ミョンドン駅5番出口,退溪路2街、明洞站5号出口,退溪路2街、明洞站5號出口,37.5609325805,126.9843582953,,korean-stations
 800305500073,신림사거리.신림역,"Sillim Sageori, Sillim station",シンリム十字路、シンリム駅,新林十字路口·新林站,新林十字路口·新林站,37.4841991011,126.9282759755,node/4644773738,molit-observations
 800313800073,지하철2호선강남역,Line 2 Gangnam station,地下鉄2号線・カンナム駅,地铁2号线江南站,地鐵2號線江南站,37.500785,127.02637,way/1514900718,korean-stations
@@ -192,6 +193,8 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 850109300073,대방역6번출구,,,,,37.513045,126.924159,,molit-observations
 850113600073,반포한강공원.세빛섬,"Banpo Hangang park, Seomsevit",パンポハンガン公園、セビッソム,盘浦汉江公园·三光岛,盤浦漢江公園·三光島,37.5126669883,126.9972655964,,korean-stations
 850113700073,반포한강공원.세빛섬,"Banpo Hangang park, Seomsevit",パンポハンガン公園、セビッソム,盘浦汉江公园·三光岛,盤浦漢江公園·三光島,37.5122480317,126.9977548042,,molit-observations
+850119500073,부천시민회관,,,,,,,,molit-observations
+850126000073,도산공원사거리,,,,,,,,molit-observations
 850127000073,청량리미주아파트.동대문세무서,"Cheongnyangni Miju Apt., Dongdaemun district tax office",チョンニャンニ・ミジュアパート、トンデムン税務署,清凉里美洲公寓·东大门税务署,清涼里美洲公寓·東大門稅務署,37.58278,127.048395,,molit-observations
 850127300073,홍제역(중).서대문세무서,,,,,,,,molit-observations
 850127600073,독립문역.한성과학고,"Dongnimmun station, Hansung Science high school",トンニンムン駅、ハンソン科学高等学校,独立门站·汉城科学高中,獨立門站·漢城科學高中,37.5746889121,126.9575774512,,korean-stations
@@ -261,6 +264,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 850232500073,중앙보훈병원역2번출구,VHS Medical Center (Exit 2),チュンアンボフンビョンウォン駅2番出口,中央报勋医院站2号出口,中央報勳醫院站2號出口,37.5295979733,127.1486791218,node/8438863824,molit-observations
 850240600073,디지털단지오거리,Digital danji Ogeori,デジタル団地五叉路,数码园区五岔路口,數碼園區五岔路口,37.4801153252,126.8887534687,,molit-observations
 850242500073,디지털단지오거리.가산파출소,"Digital Complex Ogeori, Gasan Police Box",デジタル団地五叉路、カサン交番,数码园区五岔路口、加山派出所,數碼園區五岔路口、加山派出所,37.4798243646,126.8883314379,,korean-stations
+850253200073,경동시장사거리,,,,,,,,molit-observations
 850254500073,남산1호터널,Namsan Tunnel 1,ナムサン（南山）一号トンネル,南山1号隧道,南山1號隧道,37.5574051765,126.9921666231,,molit-observations
 850264100073,천호역,Cheonho station,チョンホ駅,千户站,千戶站,37.5376532944,127.1270521339,,molit-observations
 850265200073,창덕궁.서울돈화문국악당,,,,,,,,molit-observations
@@ -271,6 +275,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 850300800073,탑성마을.서초포레스타입구,"Tapseong Village, Seocho Forestar Apt.",タプソン村、ソチョフォレスター入口,塔城村、瑞草浦瑞星,塔城村、瑞草浦瑞星,37.4577585114,127.0586887384,,korean-stations
 850301700073,서울화양동우체국,Hwayang-dong Post Office,ソウル・ファヤンドン郵便局,首尔华阳洞邮局,首爾華陽洞郵局,37.5481104097,127.0687743625,,molit-observations
 850309500073,퇴계로2가.명동역7번출구,,,,,37.560988,126.985336,,korean-stations
+850324700073,매헌시민의숲사거리,,,,,,,,molit-observations
 850324800073,매헌시민의숲,,,,,37.470364,127.03875,,korean-stations
 850339500073,한강버스압구정선착장B,,,,,37.526256,127.017563,,molit-observations
 860136200073,안국역.서울공예박물관,"Anguk Station, Seoul Museum of Craft Art",アングク駅、ソウル工芸博物館,安国站、首尔工艺博物馆,安國站、首爾工藝博物館,37.5764140065,126.9848871214,node/357963462,korean-stations
@@ -300,6 +305,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900023600073,해운센터.롯데영플라자,,,,,,,,korean-stations
 900024000073,남대문시장.회현역,"Namdaemun market, Hoehyeon station",ナムデムン市場、フェヒョン駅,南大门市场·会贤站,南大門市場·會賢站,37.5584920257,126.9784645011,,korean-stations
 900024100073,남대문시장.회현역,"Namdaemun market, Hoehyeon station",ナムデムン市場、フェヒョン駅,南大门市场·会贤站,南大門市場·會賢站,37.5582675237,126.9777650546,,korean-stations
+900024900073,염천교,,,,,,,,molit-observations
 900027800073,원효로2가,Wonhyo-ro 2(i)-ga,ウォンヒョロ2ガ,元晓璐2街,元曉璐2街,37.536237441,126.9629911361,node/357920539,korean-stations
 900028100073,용산꿈나무종합타운.원효로우체국,"Yongsan Youth Town, Wonhyo-ro Post Office",ヨンサンクムナム総合タウン、ウォンヒョロ郵便局,龙山新苗活动中心、元晓路邮局,龍山新苗活動中心、元曉路郵局,37.5386139009,126.9669290534,node/357832275,molit-observations
 900037900073,초동,Chodong,チョドン,草洞,草洞,37.5633461,126.9931119,,korean-stations
@@ -313,6 +319,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900054800073,서울신문사,The Seoul Shinmun,ソウル新聞社,首尔报社,首爾報社,37.5683632936,126.9773647051,,molit-observations
 900055600073,롯데백화점,Lotte Dept. store,ロッテ百貨店,乐天百货,樂天百貨,37.5645069796,126.9822069938,,korean-stations
 900055800073,효제동.김상옥의거터,Hyoje-dong. Site of Kim Sang-ok,ヒョジェ洞.キム·サンオク義挙の跡,孝悌洞.金相玉义举址,孝悌洞.金相玉義舉址,37.5745,127.00223,,molit-observations
+900057700073,상봉역3번출구,,,,,,,,molit-observations
 900065500073,신설동역.서울풍물시장,"Sinseol-dong station, Seoul Folk Flea market",シンソルトン駅、ソウル風物市場,新设洞站·首尔跳蚤市场,新設洞站·首爾跳蚤市場,37.574427911,127.0257176822,,korean-stations
 900074700073,성동공업고등학교(무궁화회관),Seongdong technical high school (Mugunghwa hall),ソンドン工業高等学校(ムグンファ会館）,城东工业高中(无穷花会馆),城東工業高中(無窮花會館),37.5683481,127.0157558,node/357835394,korean-stations
 900074800073,충무아트센터.스포츠센터.중부소방서,,,,,,,,korean-stations
@@ -339,6 +346,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900133700073,이화동(이화장),Ihwa-dong (Ihwajang),イファドン(イファジャン),梨花洞(梨花庄),梨花洞(梨花莊),37.5759372914,127.0032708172,,molit-observations
 900134300073,소공동주민센터,,,,,37.562197167,126.97644367,,korean-stations
 900151800073,세검정초등학교,Segumjung elementary school,セゴムジョン小学校,洗剑亭小学,洗劍亭小學,37.6025022799,126.9612198463,,molit-observations
+900152200073,흑석동효사정앞,,,,,,,,molit-observations
 900152800073,답십리역사거리,Dapsimni station Sageori,タプシムニ駅十字路,踏十里站十字路口,踏十里站十字路口,37.5651870868,127.0550604632,,korean-stations
 900154800073,일지아트홀.압구정노인복지관,"Ilchi Art Hall, Apgujeong Senior Welfare Center",イルチアートホール、アックジョン高齢者福祉館,一指艺术厅、狎鸥亭老年人福利馆,一指藝術廳、狎鷗亭老年人福利館,37.5243159636,127.0396345679,,korean-stations
 900155600073,동작역.국립현충원,"Dongjak station, National Memorial Board",トンジャク駅、国立ソウル顕忠院,铜雀站·国立显忠院,銅雀站·國立顯忠院,37.503188597,126.9766525988,node/357837212,korean-stations
@@ -360,6 +368,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900196500073,망원시장.망원동월드컵시장입구,"Mangwon market, Mangwon-dong World Cup market",マンウォン市場、マンウォンドン・ワールドカップ市場入口,望远市场·望远洞世界杯市场入口,望遠市場·望遠洞世界盃市場入口,37.5573371725,126.9087601732,,molit-observations
 900196700073,마포중앙도서관,Mapo Central Library,マポ中央図書館,麻浦中央图书馆,麻浦中央圖書館,37.5636762812,126.9067285152,,molit-observations
 900198400073,동도중학교.서울디자인고등학교,"Dongdo middle school, Seoul design high school",トンド中学校、ソウルデザイン高等学校,东都中学·首尔设计高中,東都中學·首爾設計高中,37.5456406475,126.9467666745,,korean-stations
+900199100073,신촌로터리,,,,,,,,molit-observations
 900199200073,신촌로터리,Sinchon rotary,シンチョンロータリー,新村环岛,新村環島,37.5538094529,126.9368825067,node/357823596,korean-stations
 900202100073,금화초등학교.서울시교육청,Seoul Geumhwa Elementary School. Seoul Metropolitan Office of Education,ソウルクムファ小学校.ソウル市教育庁,金花小学.首尔市教育厅,金花小學.首爾市教育廳,37.568297,126.964532,,korean-stations
 900206900073,동대문역사문화공원역8번출구,,,,,37.5650528,127.0072096,,korean-stations
@@ -375,7 +384,11 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900216200073,석촌호수서호사거리,,,,,,,,molit-observations
 900235700073,동원시장,Dongwon market,トンウォン市場,东远市场,東遠市場,37.5904581513,127.0937068936,,molit-observations
 900238200073,금옥초등학교앞,Geumok elementary school,クモク小学校前,金玉小学前,金玉小學前,37.5462572048,127.0182356475,,molit-observations
+900259600073,송파구민회관구의회,,,,,,,,molit-observations
 900268100073,AT센터.양재꽃시장,"AT Center, Yangjae flower market",ATセンター、ヤンジェ花市場,AT中心·良才花卉市场,AT中心·良才花卉市場,37.468707,127.039655,node/357824295,korean-stations
+900268400073,언북중학교입구,,,,,,,,molit-observations
+900269700073,을지대학교,,,,,,,,molit-observations
+900270200073,남한산성입구역.법원검찰청,,,,,,,,molit-observations
 900288500073,장충초등학교.청구역,Cheonggu Elementary School & Cheonggu Station,チョング小学校、チョング駅,青丘小学.青丘站,青丘小學.青丘站,37.559257398,127.0130316796,,molit-observations
 900301800073,방산시장.훈련원종합체육관,"Bangsan market, Hullyeonwon sports center",パンサン市場、フンリョンウォン公園総合体育館,芳山市场·训练院综合体育馆,芳山市場·訓練院綜合體育館,37.5679608485,127.0024044565,,korean-stations
 900304400073,동대문역사문화공원역9번출구,,,,,37.5651725,127.0077222,,korean-stations
@@ -403,12 +416,14 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900412900073,상도터널.노들역4번출구,Sangdo Tunnel. Nodeul Station Exit 4,サンドトンネル.ノドゥル駅4番出口,上道隧道.鹭得站4号出口,上道隧道.鷺得站4號出口,37.5120063166,126.9536978866,,molit-observations
 900452600073,연지공원앞.현대그룹빌딩,Yeonji Park.Hyundai Group Building,,,,37.576119355,127.0006951494,node/357875966,molit-observations
 900493800073,신촌역,,,,,,,,korean-stations
+900499700073,약산마을.애니골입구,,,,,,,,molit-observations
 900535100073,무역센터,Trade center,貿易センター,贸易中心,貿易中心,37.5105781837,127.0619023166,node/357886006,molit-observations
 900554500073,몽촌토성역.한성백제역,,,,,,,,molit-observations
 900568300073,포스코빌딩,POSCO building,ポスコビル,POSCO大厦,POSCO大廈,37.5060493833,127.0548888307,node/357826381,korean-stations
 900587400073,쌍용아파트.중산마을입구,,,,,,,,molit-observations
 900587600073,고양시청,,,,,,,,molit-observations
 900607600073,역촌역.역촌오거리,"Yeokchon station, Yeokchon Ogeori",ヨクチョン駅、ヨクチョン五叉路,"驿村站,驿村五岔路口","驛村站,驛村五岔路口",37.606957085,126.9224758463,,molit-observations
+900632800073,뱅뱅사거리,,,,,,,,molit-observations
 900632900073,래미안아파트.파이낸셜뉴스(중),"Raemian Apartments, Financial News",,,,37.4912757,127.0308909,node/357961130,korean-stations
 900633200073,신사역.푸른저축은행,"Sinsa station, Pureun Savings Bank",シンサ駅、プルン貯蓄銀行,新沙站·青蓝储蓄银行,新沙站·青藍儲蓄銀行,37.5141125248,127.0200569534,way/494954969,korean-stations
 900633300073,신사역,Sinsa station,,,,37.512815,127.0205701,way/494954967,molit-observations
@@ -418,14 +433,18 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900634000073,래미안아파트.파이낸셜뉴스(중),"Raemian Apartments, Financial News",,,,37.4916983,127.0305927,node/357960686,korean-stations
 900634700073,말죽거리공원사거리,,,,,,,,molit-observations
 900646100073,남대문세무서,,,,,37.5649848069,126.9875299251,,korean-stations
+900646900073,디지털미디어시티역,,,,,,,,molit-observations
 900647700073,연희104고지앞.궁동근린공원,Yeonhui 104 Gojiapguseongsan Hall,,,,37.5663570321,126.9257860764,node/357857213,molit-observations
+900648000073,서대문우체국,,,,,,,,molit-observations
 900648100073,연세대앞,Yonsei Univ.,ヨンセ大学校前,延世大学前,延世大學前,37.5599563479,126.935337338,,korean-stations
+900648200073,연세대앞,,,,,,,,molit-observations
 900648400073,세브란스병원앞,Severance hospital front,セブランス病院前,延世大学医院前,延世大學醫院前,37.5601326008,126.9389236898,,molit-observations
 900648700073,이대후문,Ewha Womans Univ. back gate,イファ女子大学校後門,梨大后门,梨大後門,37.5630635031,126.943648393,,korean-stations
 900648800073,이대후문,Ewha Womans Univ. back gate,イファ女子大学校後門,梨大后门,梨大後門,37.5626001751,126.9433012302,,molit-observations
 900707600073,어린이대공원후문,,,,,,,,korean-stations
 900715200073,면목본동파출소,Myeonmokbon-dong police precinct,ミョンモッポンドン交番,面牧本洞派出所,面牧本洞派出所,37.5871759,127.0942915,,korean-stations
 900923300073,서강대후문.마포아트센터,Sogang University Back Gate. Mapo Arts Center,西江大学后门. 麻浦艺术中心,ソガン大学校後門. マポアートセンター,ソガン大學校後門. マポアートセンター,37.54982788,126.943770647,,molit-observations
+901335500073,안국역5번출구,,,,,,,,molit-observations
 901452000073,약수역1번출구,,,,,,,,molit-observations
 903251000073,서대문독립공원.극동아파트,Seodaemun Independence Park · Kukdong Apt.,ソデムン独立公園、ククトンアパートｺｳｴﾝ,西大门独立公园·极东公寓,西大門獨立公園·極東公寓,37.5718528892,126.9593190984,node/357945788,molit-observations
 903355000073,코트라,KOTRA,大韓貿易投資振興公社(KOTRA),大韩贸易投资振兴公社,大韓貿易投資振興公社,37.4648670188,127.0442708153,node/357885121,korean-stations
@@ -469,8 +488,10 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 903595800073,뱅뱅사거리,Baengbaeng Sageori,ペンベン十字路,棒棒十字路口,棒棒十字路口,37.487667,127.032432,way/494828550,molit-observations
 903605300073,신용산역,Sinyongsan station,シニョンサン駅,新龙山站,新龍山站,37.527920489,126.9666192358,node/357844358,korean-stations
 903612600073,석촌역,Seokchon station,ソクチョン駅,石村站,石村站,37.503242,127.109062,,molit-observations
+903612700073,석촌호수.한솔병원,,,,,,,,molit-observations
 903612800073,송파역,Songpa station,ソンパ駅,松坡站,松坡站,37.500836,127.111084,,molit-observations
 903613300073,문정법조단지.건영아파트,"Munjeong Law Town, Kunyoung Apt.",ムンジョン法曹団地、コニョンアパート,文井法律园区、建荣公寓,文井法律園區、建榮公寓,37.483219,127.123821,,korean-stations
+903613500073,문정로데오거리입구,,,,,,,,molit-observations
 903614000073,잠실역.잠실대교남단,"Jamsil station, Jamsildaegyo southern end",チャムシル駅、チャムシル大橋南端,蚕室站·蚕室大桥南端,蠶室站·蠶室大橋南端,37.5137872849,127.0996446129,,korean-stations
 903624000073,을지로6가.국립중앙의료원,"Eulji-ro 6(yuk)-ga, National Medical Center",ウルチロ6ガ、国立中央医療院,乙支路6街·国立中央医疗院,乙支路6街·國立中央醫療院,37.5664631128,127.0058434821,,korean-stations
 903663700073,세종문화회관,Sejong Center for the Performing Arts,セジョン文化会館,世宗文化会馆,世宗文化會館,37.5736489318,126.9769975778,,korean-stations

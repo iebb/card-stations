@@ -52,5 +52,8 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 417775100212,필리핀참전비,,,,,,molit-observations
 417792300212,화정역3호선,Hwajeong Station Line 3,,37.6345285,126.8327879,node/5853241958,molit-observations
 417817500212,하늘소리요양원입구,,,37.7105055,126.8896918,node/9086023463,molit-observations
+419504800212,군자시장,,,,,,molit-observations
+419505300212,푸르지오에코,,,,,,molit-observations
 419505700212,원곡초등학교,,,,,,molit-observations
+419506000212,원곡동행정복지센터,,,,,,molit-observations
 419667100212,목동중학교,,,,,,molit-observations

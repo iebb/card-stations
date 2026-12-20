@@ -11,10 +11,12 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410581300245,장안아파트,,,,,,molit-observations
 410585200245,주내삼거리.파주삼거리,,,,,,molit-observations
 410611200245,덕정역,Deokjeong Station,徳亭 駅,37.8434333,127.0620833,node/357859111,molit-observations
+410617400245,덕정역,,,,,,molit-observations
 410692500245,K55정문,,,,,,molit-observations
 410693900245,송탄클래시아,,,,,,molit-observations
 410695000245,송탄출장소,,,,,,molit-observations
 410695100245,송탄출장소,,,,,,molit-observations
+410696700245,효명중고등학교,,,,,,molit-observations
 410697100245,송탄공단입구,,,,,,molit-observations
 410707100245,송탄문예회관,,,,,,molit-observations
 411014800245,너더리육교,,,,,,molit-observations
@@ -54,6 +56,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 411915300245,신갈고.백남준아트센터,,,,,,molit-observations
 411915400245,경기도박물관정문.금화마을입구,,,,,,molit-observations
 411915600245,경기도박물관정문.금화마을입구,,,,,,molit-observations
+411956600245,송탄등기소,,,,,,molit-observations
 411958000245,라이프아파트앞,,,,,,molit-observations
 411961300245,JW신약,,,,,,molit-observations
 412032300245,서영대학교,,,,,,molit-observations
@@ -79,6 +82,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 415034200245,보정동행정복지센터,,,37.3206229,127.1123676,node/8892124605,molit-observations
 415034300245,꽃메마을2단지,,,37.3225411,127.1202314,node/8892156226,molit-observations
 417358600245,국군양주병원,,,,,,molit-observations
+417358700245,국군양주병원,,,,,,molit-observations
 417571600245,금촌사거리,,,,,,molit-observations
 417598400245,월롱역,,,,,,molit-observations
 417608000245,단국대.인문관,,,37.3222011,127.1282549,node/10980712464,molit-observations

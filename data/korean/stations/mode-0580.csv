@@ -48,6 +48,8 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 411844300244,안양법원,,37.3967833,126.9633833,,korean-stations
 411851600244,안양임곡휴먼시아_평촌자이아이파크,,37.4006667,126.9306667,,korean-stations
 411890500244,푸른마을10단지,Pureun Maeul 10-danji,37.7156351,126.902577,node/9090465161,molit-observations
+411946500244,덕천리.화성온천,,,,,molit-observations
+411946600244,덕천리.화성온천,,,,,molit-observations
 412051800244,향남부영3단지,,,,,molit-observations
 412233200244,광교중앙.경기도청.아주대역환승센터,,,,,molit-observations
 412241300244,민방위교육장,,37.3865833,126.9804667,node/6390698523,korean-stations
@@ -67,6 +69,7 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 413003100244,불암산역,,,,,molit-observations
 413014900244,분천교회.효행구청,,,,,molit-observations
 413025500244,화성종합경기타운,,37.1363167,126.9216167,,korean-stations
+413035000244,향남읍행정복지센터,,,,,molit-observations
 413035400244,화성중앙병원.발안초등학교,,,,,molit-observations
 413035600244,장짐교차로,,,,,molit-observations
 413035700244,장짐교차로,,37.1359167,126.91095,,korean-stations
@@ -82,6 +85,7 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 415149800244,화랑대역2번출구,,,,,molit-observations
 417027900244,제약공단후문.구문천1리입구,,,,,molit-observations
 417042000244,구장1리(새터말_율암리),,37.1552167,126.8989,,korean-stations
+417054300244,발안만세시장,,,,,molit-observations
 417080500244,발안초등학교,,,,,molit-observations
 417084100244,향남홈플러스,,,,,molit-observations
 417091500244,율암3리_밤듸,,37.1719333,126.8763333,,korean-stations

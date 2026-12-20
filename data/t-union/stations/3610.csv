@@ -79,3 +79,4 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 361000030331,职教城,Zhijiaocheng,,36100003,3号线,31.9270103,117.3775569,node/8478659920,tripreader-public
 361000030332,职教城东,Zhijiaochengdong,,36100003,3号线,31.9269694,117.3915935,node/8478659919,tripreader-public
 361000030333,相城路,Xiangchenglu,,36100003,3号线,31.9269652,117.4019577,node/8478659918,tripreader-public
+361000080327,金梅路,Jinmei Lu,,36100008,8号线,31.9778419,117.2493729,node/11163093653,tripreader-fork

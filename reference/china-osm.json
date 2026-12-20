@@ -1358,6 +1358,78 @@
       "2026-12-07-way-01": {
         "url": "https://api.openstreetmap.org/api/0.6/ways.json?ways=717851976,739809097,857129312,857129313,857129316,857129321,917311630,1270619366",
         "sha256": "72e1c6087feac5bbb05ab6db3ce584e24d59a9e7d162efdca9353d36a0c1aa58"
+      },
+      "2026-12-20-stop-areas": {
+        "url": "https://api.openstreetmap.org/api/0.6/relations.json?relations=19207747,19207750,19611848,19628946,19207756,19611847,7716024,9581138,20009455,20009431",
+        "sha256": "79e40fb16789c284c36b20d65639b5479edb8fe5c47c42414449fb079891be41"
+      },
+      "2026-12-20-cd1": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a30%5d%3bnwr%5b%22railway%22%3d%22station%22%5d%2830.6%2c103.96%2c30.69%2c104.09%29%3bout+meta+center%3b",
+        "sha256": "3161436a399e84231b389b95f3606aa7478259541568c47f2e6160c6c6f5c6b4"
+      },
+      "2026-12-20-cd2": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a30%5d%3bnwr%5b%22railway%22%3d%22station%22%5d%2830.63%2c104.08%2c30.78%2c104.26%29%3bout+meta+center%3b",
+        "sha256": "5694c74f9d0b09babd9857ae476eae023b9c88d6dac8a5ec79da19720598f51e"
+      },
+      "2026-12-20-wuhan": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e5%88%a9%e6%b5%8e%e5%8c%97%e8%b7%af%7c%e9%a6%96%e4%b9%89%e8%b7%af%7c%e8%9e%83%e8%9f%b9%e5%b2%ac%7c%e6%ad%a6%e6%98%8c%e7%81%ab%e8%bd%a6%e7%ab%99%7c%e5%bb%ba%e5%ae%89%e8%a1%97%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2830.45%2c114.20%2c30.65%2c114.44%29%3bout+meta+center%3b",
+        "sha256": "d6fed8f3e8f809fb8f9a5552a86508f49a76201cc709a9253334dde42421723b"
+      },
+      "2026-12-20-wuxi": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e7%91%9e%e6%99%af%e9%81%93%7c%e5%8d%8e%e5%ba%84%7c%e4%ba%a4%e5%93%8d%e9%9f%b3%e4%b9%90%e5%8e%85%7c%e6%96%b0%e5%ae%89%7c%e9%94%a1%e5%a3%ab%e8%b7%af%7c%e6%97%a0%e9%94%a1%e6%96%b0%e5%8c%ba%7c%e6%97%a0%e9%94%a1%e6%96%b0%e5%8c%ba%e7%ab%99%7c%e5%ae%89%e9%95%87%7c%e9%9c%9e%e5%ae%a2%e6%b9%be%e7%a7%91%e5%ad%a6%e5%9f%8e%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2831.42%2c120.22%2c31.65%2c120.47%29%3bout+meta+center%3b",
+        "sha256": "3d407bb4bbfb732600f79319fcbc78690f83933c49a7f1f768a92b319c95a714"
+      },
+      "2026-12-20-jinan": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e4%b8%83%e9%87%8c%e6%b2%b3%e8%b7%af%e5%8d%97%e5%8f%a3%7c%e5%b1%b1%e5%a4%a7%e9%be%99%e5%b1%b1%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2836.57%2c117.01%2c36.85%2c117.6%29%3bout+meta+center%3b",
+        "sha256": "6784bd4fff34504f28dc59f8a8008e1a7cf71cd0912f9d9b3b30dcc0133ec7fe"
+      },
+      "2026-12-20-hefei": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22name%22~%22%5e%28%e9%87%91%e6%a2%85%e8%b7%af%7c%e5%be%bd%e5%9b%ad%7c%e6%98%8e%e7%8f%a0%e5%b9%bf%e5%9c%ba%7c%e5%8d%97%e8%89%b3%e6%b9%96%e5%8d%97%29%24%22%5d%5b%22railway%22~%22station%7chalt%22%5d%2831.85%2c117.15%2c32.12%2c117.4%29%3bout+meta+center%3b",
+        "sha256": "90b300ed235ebaac51dbff15170a6c6e4f72596681d83d38a5b3f5b5d6a0226b"
+      },
+      "2026-12-20-shanghai": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a40%5d%3bnwr%5b%22amenity%22%3d%22ferry_terminal%22%5d%2831.18%2c121.44%2c31.31%2c121.65%29%3bout+meta+center%3b",
+        "sha256": "e8b27652250d6711a0a5f00c0d4b9bebbba8bf899d87bd88fa77a3841b2e2e57"
+      },
+      "2026-12-20-1773236378": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/1773236378/relations.json",
+        "sha256": "4bf227df95e62d014e17034a6b03a9e776aeca1fc1782483399249ee97cb8b78"
+      },
+      "2026-12-20-530696600": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/530696600/relations.json",
+        "sha256": "e4bdcd0bfe6beef7452571317c7fcca0d0cf00d1f9b699a0c301369663f66b4e"
+      },
+      "2026-12-20-13409143213": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/13409143213/relations.json",
+        "sha256": "b223e7b5e1e4a76c26b232b0bb4a8394eceb5aeb74d3afa5d6386448a35f3120"
+      },
+      "2026-12-20-13409157135": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/13409157135/relations.json",
+        "sha256": "4798a716f6587ecee67f5693fc91b5f65baef197af640db58f622cfe6fda3b92"
+      },
+      "2026-12-20-4069531942": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/4069531942/relations.json",
+        "sha256": "6fd103edb96c9254a3f3dbfdf3e16403321cb71594c7b85e6e2538c8f637454a"
+      },
+      "2026-12-20-7834217097": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/7834217097/relations.json",
+        "sha256": "60c4c58aaa083937c7b32acf1fb94f1f82aa3704f9f14cce2ed4fa3fd064733b"
+      },
+      "2026-12-20-13146678253": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/13146678253/relations.json",
+        "sha256": "cb47b96161440faa0f17197a8b1ce9d402890e46fb6997e85dc5d63c147730dd"
+      },
+      "2026-12-20-13146678235": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/13146678235/relations.json",
+        "sha256": "4c439c02c3bb3c9e1a14b7dc2d327fcf84bc551b6f28a944a6125623d927ca17"
+      },
+      "2026-12-20-12883578452": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/12883578452/relations.json",
+        "sha256": "ac896143f76a0c1da52bd76615845dfd57e1589aefac1cd084066ca6424329d1"
+      },
+      "2026-12-20-7996589402": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/7996589402/relations.json",
+        "sha256": "29b604a287fb3d041ca7e84559c9c7482c2ece55d0df8cc89d671d58991a90c7"
       }
     },
     "city_boundary_sha256": "9691752a4324b722b353611da04f4b7a7f73e8a43d3686115538db16aa98a8db",
@@ -1510,6 +1582,26 @@
       "metroman-nanchang-2026-12-07": {
         "url": "https://www.metroman.cn/en/cities/nanchang/stations",
         "sha256": "9cc8006f03bbcc9d76004fc8dbc525f7a8897306f9917034241362a2a7a8d32c"
+      },
+      "wuxi-2026-12-20": {
+        "url": "https://www.metroman.cn/en/cities/wuxi/stations",
+        "sha256": "4780022d7fe4ad17180ed9ff6e723ababf1520304d3ed815dd26d5ed87d23102"
+      },
+      "hefei-2026-12-20": {
+        "url": "https://www.metroman.cn/en/cities/hefei/stations",
+        "sha256": "65571cd9723051e563703db4a4ed606024833aa94a6bdc18bfd213ea1befa106"
+      },
+      "jinan-2026-12-20": {
+        "url": "https://www.metroman.cn/en/cities/jinan/stations",
+        "sha256": "f62274e6416b7455219856a51a06bc9202e81601f3fc5161db3c3ace00cf9414"
+      },
+      "wuhan-2026-12-20": {
+        "url": "https://www.metroman.cn/en/cities/wuhan/stations",
+        "sha256": "809cc208705ceceaa3f998d50cabd388cfb8427fcc443a2ec8689ddb1a891c25"
+      },
+      "chengdu-2026-12-20": {
+        "url": "https://www.metroman.cn/en/cities/chengdu/stations",
+        "sha256": "7ee1eadbf07811e626c9d9fc0da88d8f02fbfb6ab1bea0117d5984f3df88629d"
       }
     },
     "published_route_sources": [

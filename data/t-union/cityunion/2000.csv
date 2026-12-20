@@ -611,5 +611,8 @@ code,station_code,name,line,data_source
 2000261222,2900261222,,,tripreader-public
 2000261223,2900261223,,,tripreader-public
 2000261224,2900261224,,,tripreader-public
+200030300106,2900050500000119,,,tripreader-fork
+200030300244,2900050600000119,,,tripreader-fork
+200030300248,2900050600000119,,,tripreader-fork
 2000749001,,浦东国际机场,磁浮线,tripreader-public
 2000749002,290000900002,,,tripreader-public
