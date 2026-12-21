@@ -1602,6 +1602,38 @@
       "chengdu-2026-12-20": {
         "url": "https://www.metroman.cn/en/cities/chengdu/stations",
         "sha256": "7ee1eadbf07811e626c9d9fc0da88d8f02fbfb6ab1bea0117d5984f3df88629d"
+      },
+      "tianjin-dabizhuang": {
+        "url": "https://www.metroman.cn/en/cities/tianjin/stations/dabizhuang",
+        "sha256": "fc4a7580291de207f8ada2cfdd194255457d5c82711f60ddb7dcd464cb7781c0"
+      },
+      "dalian-dalianwan": {
+        "url": "https://www.metroman.cn/en/cities/dalian/stations/dalianwan",
+        "sha256": "00c94f208cb73de035d3edea0200293b3722d04a7b1ac96ad155aadf5380e75c"
+      },
+      "harbin-taipingqiao": {
+        "url": "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao",
+        "sha256": "5f17ce0058adb65dd7fcb167ef6e224e064290965ab011d9aa95b3afbd2e7fed"
+      },
+      "suzhou-dengyun": {
+        "url": "https://www.metroman.cn/en/cities/suzhou/stations/dengyun",
+        "sha256": "08f208f76a9ab0ce7749c8c5d4b950ddc602c6893f9eca15e8597c1f468880ef"
+      },
+      "hangzhou-xieqiao": {
+        "url": "https://www.metroman.cn/en/cities/hangzhou/stations/xieqiao",
+        "sha256": "4b886daf65be527452bcc9f19cb23c79106f1daf88d4550cc740084c2807b7ba"
+      },
+      "luoyang-south-qiming-road": {
+        "url": "https://www.metroman.cn/en/cities/luoyang/stations/south-qiming-road",
+        "sha256": "73e09e25c050d752c80507631ebd2d7b07ff02eedad0631028f971c095e6df10"
+      },
+      "chongqing-dadukou": {
+        "url": "https://www.metroman.cn/en/cities/chongqing/stations/dadukou",
+        "sha256": "730ff2a0004160d68dbef7e29bf411af29deadf2c3e53106140c08f3fb42ac0c"
+      },
+      "chongqing-funiuxi": {
+        "url": "https://www.metroman.cn/en/cities/chongqing/stations/funiuxi",
+        "sha256": "279f22210f79ca9f93d14b0bbd92797de2963be80dcd4ef874d0f6b1bec25349"
       }
     },
     "published_route_sources": [
@@ -1686,6 +1718,10 @@
       {
         "url": "https://api.openstreetmap.org/api/0.6/relation/14960779/2.json",
         "sha256": "9c61d5d490be5503cd52da70fd4bd997349bc1df8a1066161588b907bf035466"
+      },
+      {
+        "url": "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Suzhou/metro-tu.csv",
+        "sha256": "75b2d1b2c22aa91d4ef3a732aca9272db7f08fd087bbe629dfa5f46fbcad71bd"
       }
     ],
     "versioned_geometry": [

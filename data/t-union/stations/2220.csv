@@ -53,7 +53,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 22200303,金家街,Jinjia Street,,,,222003,3号线,38.9663052,121.5972356,node/8670868687,tripreader-public
 22200304,泉水,Quanshui,,,,222003,3号线,39.0005289,121.6118248,node/10757807731,tripreader-public
 22200305,后盐,Houyan,,,後鹽,222003,3号线,39.020501,121.632646,node/10740321255,tripreader-public
-22200306,大连湾,,,,,222003,3号线,39.0215602,121.7275664,node/8756066324,tripreader-public
+22200306,大连湾,Dalianwan,,,,222003,3号线,39.0215602,121.7275664,node/8756066324,tripreader-public
 22200307,金马路,Jinma Road,,,,222003,3号线,39.0480558,121.7385787,node/10757807710,tripreader-public
 22200308,开发区,Dalian Development Area,,,,222003,3号线,39.052587,121.769346,node/9003571312,tripreader-public
 22200309,保税区,Free Trade Zone,,,,222003,3号线,39.0593437,121.7972868,node/10757791701,tripreader-public

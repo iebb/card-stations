@@ -55,7 +55,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 69000214,大堰村,Dayancun,,,690002,2号线,29.5023646,106.4953138,node/9228486107,tripreader-public
 69000215,马王场,Mawangchang,馬王場,,690002,2号线,29.4987618,106.4849308,node/9228486097,tripreader-public
 69000216,平安,Ping'an,,,690002,2号线,29.4914268,106.4810836,node/9228486095,tripreader-public
-69000217,大渡口,,,,690002,2号线,29.4701734,106.4915812,node/8162951990,tripreader-public
+69000217,大渡口,Dadukou,,,690002,2号线,29.4701734,106.4915812,node/8162951990,tripreader-public
 69000218,新山村,Xinshancun,,,690002,2号线,29.4745683,106.4724056,node/9351362650,tripreader-public
 69000219,天堂堡,Tiantangbao,,,690002,2号线,29.4693026,106.4682967,node/3357507697,tripreader-public
 69000220,建桥,Jianqiao,建橋,,690002,2号线,29.4525422,106.4708103,node/9228486104,tripreader-public
@@ -254,7 +254,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 69001801,跳磴南,Tiaodeng South,,,690018,18号线,29.3963019,106.4313211,node/10828329838,cardbal-legacy
 69001802,跳磴,Tiaodeng,,,690018,18号线,29.4106753,106.4347655,node/10828329835,cardbal-legacy
 69001803,金鳌山,Jin'aoshan,,,690018,18号线,29.4175892,106.4550941,node/10828329834,cardbal-legacy
-69001804,伏牛溪,,,,690018,18号线,29.4021689,106.4711289,node/8162951988,cardbal-legacy
+69001804,伏牛溪,Funiuxi,,,690018,18号线,29.4021689,106.4711289,node/8162951988,cardbal-legacy
 69001805,白居寺,Baijusi,,,690018,18号线,29.4174249,106.4880234,node/3357504992,cardbal-legacy
 69001806,茄子溪,Qiezixi,,,690018,18号线,29.4285245,106.5002046,node/8162951989,cardbal-legacy
 69001807,巴滨路湿地公园,Babin Road Wetland Park,,,690018,18号线,29.4360003,106.5144351,node/10828329843,cardbal-legacy

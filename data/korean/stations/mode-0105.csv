@@ -190,6 +190,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 901276500069,반포자이아파트,Banpo Xi Apt.,パンポ・ジャイアパート,盘浦Xi公寓,盤浦Xi公寓,37.5062258928,127.0094604316,node/9311177523,molit-observations
 901276900069,래미안퍼스티지정문,,,,,37.503801116,127.001950895,,molit-observations
 901277400069,반포종합운동장,Banpo sports complex,パンポ総合運動場,盘浦综合体育场,盤浦綜合體育場,37.4994762451,126.996273723,node/357825310,molit-observations
+901314100069,미아사거리역,,,,,,,,molit-observations
 901315900069,종각.공평유적전시관,,,,,37.57164,126.98319,,molit-observations
 901316100069,조계사,,,,,,,,molit-observations
 901328700069,까치산역4번출구,,,,,37.532641,126.846073,,korean-stations
@@ -229,6 +230,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 911051800069,홍대입구역,,,,,37.5577282744,126.9234387243,,molit-observations
 911152500069,한신아파트,,,,,,,,molit-observations
 911178700069,한성대정문,,,,,37.5825625217,127.0112286496,,molit-observations
+911315200069,두산위브아파트,,,,,,,,molit-observations
 911319100069,홍제역(중).서대문세무서,,,,,,,,molit-observations
 911442400069,세계문화유산정릉,,,,,37.601537,127.009674,,korean-stations
 913430200069,구일역.중앙유통상가,"Guil Station, Jungang Distribution Shopping Center",クイル駅、中央流通商店街,九一站、中央流通商城,九一站、中央流通商城,37.4998806283,126.8746997523,,molit-observations

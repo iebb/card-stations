@@ -235,6 +235,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900259600078,송파구민회관구의회,,,,,,,,molit-observations
 900263300078,수서역1번출구,Suseo station (Exit 1),スソ駅1番出口,水西站1号出口,水西站1號出口,37.4871885183,127.1007358421,node/5909995039,molit-observations
 900268400078,언북중학교입구,,,,,,,,molit-observations
+900279200078,청담역.경기고교,,,,,,,,molit-observations
 900285200078,신사역6번출구,Sinsa station exit 6,シンサ駅6番出口,新沙站6号出口,新沙站6號出口,37.517422,127.019435,,molit-observations
 900289600078,홍대입구역1번출구,,,,,37.5565612263,126.9230438058,,molit-observations
 900301800078,방산시장.훈련원종합체육관,"Bangsan market, Hullyeonwon sports center",パンサン市場、フンリョンウォン公園総合体育館,芳山市场·训练院综合体育馆,芳山市場·訓練院綜合體育館,37.5679608485,127.0024044565,,molit-observations
@@ -257,6 +258,8 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900370200078,영등포시장역4번출구,Yeongdeungpo Market Station Exit 4,ヨンドゥンポ市場駅4番出口,永登浦市场站4号出口,永登浦市場站4號出口,37.521318,126.904785,,korean-stations
 900370300078,영등포시장역3번출구,Yeongdeungpo Market Station Exit 3,ヨンドゥンポ市場駅3番出口,永登浦市场站3号出口,永登浦市場站3號出口,37.5218552056,126.9051989835,,korean-stations
 900371800078,관악구청,Gwanak-gu office,クァナク区庁,冠岳区厅,冠嶽區廳,37.4793471271,126.9521875661,,molit-observations
+900424600078,용문사.시립화곡청소년센터,,,,,,,,molit-observations
+900424800078,목동사거리,,,,,,,,molit-observations
 900461400078,DMC상암센트럴파크,DMC Sangam Central Park Apt.,DMCサンアムセントラルパーク,DMC上岩中央公园,DMC上巖中央公園,37.5751843905,126.896039836,,molit-observations
 900461500078,성산2교,Seongsan 2(i)-gyo,ソンサン2ギョ,城山2桥,城山2橋,37.5638632409,126.9132054677,,molit-observations
 900461800078,경성중고.홍대부속여중고입구,"Gyeongseong middle & high school, Hongik Univ. girls' middle & high school",キョンソン中学・高等学校、ホンイク大学校附属女子中学・高等学校入口,景城中学·弘益大学附属女子中学入口,景城中學·弘益大學附屬女子中學入口,37.5594093604,126.9172809899,node/357943251,molit-observations
@@ -273,6 +276,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900658500078,구로역.신구로자이나인스에비뉴,,,,,37.4998227914,126.8834797536,,molit-observations
 900896100078,역촌오거리,Yeokchon Ogeori,ヨクチョン五叉路,驿村五岔路口,驛村五岔路口,37.6076554963,126.9239679445,,molit-observations
 900923300078,서강대후문.마포아트센터,Sogang University Back Gate. Mapo Arts Center,西江大学后门. 麻浦艺术中心,ソガン大学校後門. マポアートセンター,ソガン大學校後門. マポアートセンター,37.54982788,126.943770647,,molit-observations
+900941100078,목동사거리,,,,,,,,molit-observations
 900982600078,구로보건소,Guro community health center,クロ保健所,九老保健所,九老保健所,37.50023,126.889167,,korean-stations
 901335500078,안국역5번출구,,,,,37.5763329308,126.9855365486,,molit-observations
 903005200078,망원2동주민센터,Mangwon 2(i)-dong community service center,マンウォン2ドン住民センター,望远2洞居民中心,望遠2洞居民中心,37.5600059068,126.9030950972,,molit-observations
@@ -320,7 +324,9 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 961424800078,시청앞.덕수궁,"City hall front, Deoksugung",市庁前、トッスグン(徳寿宮),市厅前·德寿宫,市廳前·德壽宮,37.5662122834,126.9768355729,,molit-observations
 961428900078,아현역,Ahyeon station,アヒョン駅,阿岘站,阿峴站,37.5573893313,126.9568854911,,molit-observations
 963502800078,갈월동.숙대입구역10번출구,,,,,,,,molit-observations
+963696500078,서교동,,,,,,,,molit-observations
 963696600078,홍대입구역,Hongik Univ. station,ホンデイック駅,弘益大学入口站,弘益大學入口站,37.5573256439,126.9243162516,,molit-observations
 963696800078,신촌오거리.현대백화점,"Sinchon Ogeori, Hyundai Dept. store",シンチョン五叉路、ヒュンダイ百貨店,新村五岔路口·现代百货,新村五岔路口·現代百貨,37.5559833987,126.9345037666,,molit-observations
 963697000078,이대역,Ewha Womans Univ. station,イデ駅,梨大站,梨大站,37.5566543493,126.9444960625,,korean-stations
+963697500078,서교동,,,,,,,,molit-observations
 963697600078,합정역,Hapjeong station,ハプチョン駅,合井站,合井站,37.5489993779,126.9129885095,,molit-observations

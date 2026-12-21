@@ -13,7 +13,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 261001FF0C,医大一院,The First Affiliated Hospital of Harbin Medical University,,261001FF,1号线,45.7621206,126.6444462,node/11937201593,tripreader-public
 261001FF0D,烟厂,Tobacco Manufacturer,,261001FF,1号线,45.7670557,126.6501758,node/2538010661,tripreader-public
 261001FF0E,工程大学,Harbin Engineering University,,261001FF,1号线,45.773439,126.6619507,node/9294762952,tripreader-public
-261001FF0F,太平桥,,,261001FF,1号线,45.7925769,126.6813483,node/8948967845,tripreader-public
+261001FF0F,太平桥,Taipingqiao,,261001FF,1号线,45.7925769,126.6813483,node/8948967845,tripreader-public
 261001FF10,交通学院,Jiaotongxueyuan,,261001FF,1号线,45.7856727,126.6811678,node/9238112432,tripreader-public
 261001FF11,桦树街,Huashu Street,,261001FF,1号线,45.7860909,126.6918757,node/9238112433,tripreader-public
 261001FF12,哈尔滨东站,Harbin East,,261001FF,1号线,45.7865776,126.7056057,node/678564923,tripreader-public
@@ -60,7 +60,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 261003FF11,海河东路,Haihe East Road,,261003FF,3号线,45.7574352,126.6886239,node/12762647484,cardbal-legacy
 261003FF12,市第二医院,Second Hospital of Harbin City,,261003FF,3号线,45.7653603,126.6866009,node/12762309403,cardbal-legacy
 261003FF13,大有坊街,Dayoufang Street,,261003FF,3号线,45.7732554,126.6845542,node/12762275835,cardbal-legacy
-261003FF14,太平桥,,,261003FF,3号线,45.7925769,126.6813483,node/8948967845,cardbal-legacy
+261003FF14,太平桥,Taipingqiao,,261003FF,3号线,45.7925769,126.6813483,node/8948967845,cardbal-legacy
 261003FF15,靖宇公园,Jingyu Park,,261003FF,3号线,45.7868018,126.6615598,node/12762640278,cardbal-legacy
 261003FF16,清真寺,Harbin Mosque,,261003FF,3号线,45.7860843,126.645128,node/12757424170,cardbal-legacy
 261003FF17,中华巴洛克街区,Chinese-baroque Block,,261003FF,3号线,45.7824935,126.6362998,node/12756561969,cardbal-legacy

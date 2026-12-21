@@ -7,7 +7,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 335000990006,周王庙,Zhouwangmiao,33500099,杭海城际,30.4517353,120.5008978,way/948739034,cardbal-legacy
 335000990007,盐官,Yanguan,33500099,杭海城际,30.4655049,120.5361197,way/895779198,cardbal-legacy
 335000990008,桐九公路,Tongjiu Highway,33500099,杭海城际,30.4861224,120.5832318,way/899100508,cardbal-legacy
-335000990009,斜桥,,33500099,杭海城际,30.4907237,120.570824,node/9660934592,cardbal-legacy
+335000990009,斜桥,Xieqiao,33500099,杭海城际,30.4907237,120.570824,node/9660934592,cardbal-legacy
 335000990010,皮革城,Leather City,33500099,杭海城际,30.5086736,120.6606187,way/894289047,cardbal-legacy
 335000990011,海昌路,Haichang Road,33500099,杭海城际,30.5137793,120.6874837,way/894267381,cardbal-legacy
 335000990012,浙大国际校区,"International Campus,ZJU",33500099,杭海城际,30.5151416,120.713633,way/1006293885,cardbal-legacy

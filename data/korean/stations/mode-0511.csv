@@ -34,6 +34,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4105305001FF,상록수역앞,,,,,,molit-observations
 4106043001FF,e편한세상11단지.경기교통공사,,,,,,molit-observations
 4106112001FF,덕정역,Deokjeong Station,徳亭 駅,37.8434333,127.0620833,node/357859111,molit-observations
+4106174001FF,덕정역,,,,,,molit-observations
 4106184001FF,덕정초교앞,,,37.8461151,127.0621056,node/7104230217,molit-observations
 4106839001FF,대진고등학교,,,,,,molit-observations
 4106885001FF,오정물류단지.충전소,,,37.5324693,126.7651759,node/12526368875,molit-observations

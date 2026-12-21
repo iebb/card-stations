@@ -1646,6 +1646,30 @@
       ]
     },
     {
+      "code": "112100060003",
+      "name": "大毕庄",
+      "line": "6号线",
+      "osm_ref": "node/8259080342",
+      "latitude": "39.1887366",
+      "longitude": "117.2782689",
+      "city_code": "1121",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 大毕庄 on Line 6 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/tianjin/stations/dabizhuang"
+          },
+          "english_label": {
+            "value": "DABIZHUANG",
+            "url": "https://www.metroman.cn/en/cities/tianjin/stations/dabizhuang"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/tianjin/stations/dabizhuang"
+          ]
+        }
+      ]
+    },
+    {
       "code": "112100060032",
       "city_code": "1121",
       "name": "医大二院",
@@ -2741,6 +2765,54 @@
       ]
     },
     {
+      "code": "22200306",
+      "name": "大连湾",
+      "line": "3号线",
+      "osm_ref": "node/8756066324",
+      "latitude": "39.0215602",
+      "longitude": "121.7275664",
+      "city_code": "2220",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 大连湾 on Line 3 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/dalian/stations/dalianwan"
+          },
+          "english_label": {
+            "value": "Dalianwan",
+            "url": "https://www.metroman.cn/en/cities/dalian/stations/dalianwan"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/dalian/stations/dalianwan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "261001FF0F",
+      "name": "太平桥",
+      "line": "1号线",
+      "osm_ref": "node/8948967845",
+      "latitude": "45.7925769",
+      "longitude": "126.6813483",
+      "city_code": "2610",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 太平桥 on Line 1 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
+          },
+          "english_label": {
+            "value": "Taipingqiao",
+            "url": "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
+          ]
+        }
+      ]
+    },
+    {
       "code": "261001FF12",
       "city_code": "2610",
       "name": "哈尔滨东站",
@@ -2848,6 +2920,30 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/2155516551/12.json",
             "https://www.openstreetmap.org/node/2155516551"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "261003FF14",
+      "name": "太平桥",
+      "line": "3号线",
+      "osm_ref": "node/8948967845",
+      "latitude": "45.7925769",
+      "longitude": "126.6813483",
+      "city_code": "2610",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 太平桥 on Line 3 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
+          },
+          "english_label": {
+            "value": "Taipingqiao",
+            "url": "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
           ]
         }
       ]
@@ -13139,6 +13235,31 @@
       ]
     },
     {
+      "code": "305000070043",
+      "name": "登云",
+      "line": "",
+      "osm_ref": "node/12299823361",
+      "latitude": "31.4031726",
+      "longitude": "120.6421273",
+      "city_code": "3050",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 登云 on Line 7 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/suzhou/stations/dengyun"
+          },
+          "english_label": {
+            "value": "Dengyun",
+            "url": "https://www.metroman.cn/en/cities/suzhou/stations/dengyun"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/suzhou/stations/dengyun",
+            "https://github.com/HaoTian22/tripreader-data/blob/6260173eeac7c5011cb10b98e1d0c1eac2455fd3/Jiangsu/Suzhou/metro-tu.csv"
+          ]
+        }
+      ]
+    },
+    {
       "code": "305000070044",
       "city_code": "3050",
       "name": "蠡塘河路",
@@ -20441,6 +20562,30 @@
       ]
     },
     {
+      "code": "335000990009",
+      "name": "斜桥",
+      "line": "杭海城际",
+      "osm_ref": "node/9660934592",
+      "latitude": "30.4907237",
+      "longitude": "120.570824",
+      "city_code": "3350",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 斜桥 on Hangzhou-Haining Intercity Rail in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/hangzhou/stations/xieqiao"
+          },
+          "english_label": {
+            "value": "Xieqiao",
+            "url": "https://www.metroman.cn/en/cities/hangzhou/stations/xieqiao"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/hangzhou/stations/xieqiao"
+          ]
+        }
+      ]
+    },
+    {
       "code": "337000890001",
       "city_code": "3370",
       "name": "姑娘桥",
@@ -27610,6 +27755,19 @@
             "longitude": "https://www.openstreetmap.org/node/8988340199",
             "osm_ref": "https://www.openstreetmap.org/node/8988340199"
           }
+        },
+        {
+          "reason": "The bilingual timetable lists 启明南路 on Line 1 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/luoyang/stations/south-qiming-road"
+          },
+          "english_label": {
+            "value": "South Qiming Road",
+            "url": "https://www.metroman.cn/en/cities/luoyang/stations/south-qiming-road"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/luoyang/stations/south-qiming-road"
+          ]
         }
       ]
     },
@@ -54014,6 +54172,30 @@
       ]
     },
     {
+      "code": "69000217",
+      "name": "大渡口",
+      "line": "2号线",
+      "osm_ref": "node/8162951990",
+      "latitude": "29.4701734",
+      "longitude": "106.4915812",
+      "city_code": "6900",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 大渡口 on Line 2 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/chongqing/stations/dadukou"
+          },
+          "english_label": {
+            "value": "Dadukou",
+            "url": "https://www.metroman.cn/en/cities/chongqing/stations/dadukou"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/chongqing/stations/dadukou"
+          ]
+        }
+      ]
+    },
+    {
       "code": "69000901",
       "city_code": "6900",
       "name": "新桥",
@@ -54059,6 +54241,30 @@
           "sources": [
             "https://api.openstreetmap.org/api/0.6/node/7165568413/18.json",
             "https://www.openstreetmap.org/node/7165568413"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "69001804",
+      "name": "伏牛溪",
+      "line": "18号线",
+      "osm_ref": "node/8162951988",
+      "latitude": "29.4021689",
+      "longitude": "106.4711289",
+      "city_code": "6900",
+      "evidence": [
+        {
+          "reason": "The bilingual timetable lists 伏牛溪 on Line 18 in the matching transit system. The label is sourced independently of the map reference.",
+          "field_sources": {
+            "name_en": "https://www.metroman.cn/en/cities/chongqing/stations/funiuxi"
+          },
+          "english_label": {
+            "value": "Funiuxi",
+            "url": "https://www.metroman.cn/en/cities/chongqing/stations/funiuxi"
+          },
+          "sources": [
+            "https://www.metroman.cn/en/cities/chongqing/stations/funiuxi"
           ]
         }
       ]

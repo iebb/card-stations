@@ -132,7 +132,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 112100050039,京华东道,Jinghuadongdao,,,11210005,5号线,39.0301079,117.150565,node/12002263509,tripreader-fork
 112100060001,南孙庄,Nansunzhuang,,,11210006,6号线,39.2054781,117.311997,node/13431725611,tripreader-public
 112100060002,南何庄,Nanhezhuang,,,11210006,6号线,39.2052053,117.2847464,node/13462507411,tripreader-public
-112100060003,大毕庄,,,,11210006,6号线,39.1887366,117.2782689,node/8259080342,tripreader-public
+112100060003,大毕庄,DABIZHUANG,,,11210006,6号线,39.1887366,117.2782689,node/8259080342,tripreader-public
 112100060004,金钟街,Jinzhongjie,,,11210006,6号线,39.1988451,117.2592694,way/1473876293,tripreader-public
 112100060005,徐庄子,Xuzhuangzi,,,11210006,6号线,39.1907219,117.2481027,node/13462507406,tripreader-public
 112100060006,金钟河大街,Jinzhonghedajie,,,11210006,6号线,39.1707168,117.2359972,node/12517829241,tripreader-public
