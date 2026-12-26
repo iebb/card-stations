@@ -228,7 +228,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 3010000F0019,上海路,Shanghailu,,,3010000F,5号线,32.0442907,118.7708082,node/9164739506,tripreader-fork
 3010000F0032,竹山路,Zhushanlu,,,3010000F,5号线,31.9341566,118.839448,node/9164163264,cardbal-legacy
 3010000F0045,吉印大道,Jiyindadao,,,3010000F,5号线,31.8883918,118.7901956,node/9165008023,cardbal-legacy
-3010000F0065,夫子庙,Fuzimiao,,,3010000F,5号线,32.0262978,118.7857444,node/9164878211,tripreader-fork
+3010000F0065,夫子庙,Fuzimiao,,夫子廟,3010000F,5号线,32.0262978,118.7857444,node/9164878211,tripreader-fork
 3010000F006F,诚信大道,Chengxin­dadao,,,3010000F,5号线,31.9101875,118.8247793,node/9164898222,cardbal-legacy
 3010000F0074,云南路,Yunnanlu,,,3010000F,5号线,32.0612036,118.7693814,node/9164951626,tripreader-fork
 3010000F00D3,九龙湖南,Jiulonghunan,,,3010000F,5号线,31.8950406,118.8047872,node/11774761615,cardbal-legacy
@@ -268,9 +268,9 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 301000100103,江宁滨江开发区,Jiangning Binjiang Development Zone,,,30100010,S2/宁马线,31.8577466,118.5859471,node/13388500485,tripreader-fork
 301000100104,江宁镇,Jiangningzhen,,,30100010,S2/宁马线,31.8795366,118.6022978,node/13388500486,tripreader-fork
 301000100105,板桥南,Banqiaonan,,,30100010,S2/宁马线,31.8928506,118.6184299,node/13388500487,tripreader-fork
-301000100106,板桥,Banqiao,,,30100010,S2/宁马线,31.9097358,118.6354405,node/13388500488,tripreader-fork
+301000100106,板桥,Banqiao,,板橋,30100010,S2/宁马线,31.9097358,118.6354405,node/13388500488,tripreader-fork
 301000100107,雨花经济开发区,Yuhua Jingji Development Zone,,,30100010,S2/宁马线,31.9297211,118.6612856,node/13388500489,tripreader-fork
-30100011001C,明故宫,Minggugong,,,30100011,6号线,32.0413753,118.8144822,node/9164739502,tripreader-fork
+30100011001C,明故宫,Minggugong,,明故宮,30100011,6号线,32.0413753,118.8144822,node/9164739502,tripreader-fork
 30100011002C,南京南站,Nanjing South Railway Station,,,30100011,6号线,31.9730213,118.7915917,node/9164163258,tripreader-fork
 301000110076,岗子村,Gangzicun,,,30100011,6号线,32.0674276,118.8107755,node/9164951628,tripreader-fork
 3010001100B5,万寿,Wanshou,,,30100011,6号线,32.1221186,118.8297630,node/10566785140,tripreader-fork

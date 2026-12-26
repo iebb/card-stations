@@ -17,27 +17,27 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510010129,省体育馆,Sichuan Gymnasium,,,651001,1号线,30.6355715,104.0639694,node/7213434056,tripreader-fork
 6510010130,倪家桥,Nijiaqiao,,,651001,1号线,30.6273321,104.0643243,node/7257339586,tripreader-fork
 6510010131,桐梓林,Tongzilin,,,651001,1号线,30.6177436,104.0646616,node/5619295508,tripreader-fork
-6510010132,火车南站,South Railway Station,,,651001,1号线,30.6077036,104.0641514,node/7213434057,tripreader-fork
+6510010132,火车南站,South Railway Station,,火車南站,651001,1号线,30.6077036,104.0641514,node/7213434057,tripreader-fork
 6510010133,高新,Hi-Tech Zone,,,651001,1号线,30.5966272,104.0614525,node/8242891888,tripreader-fork
 6510010134,金融城,Financial City,,,651001,1号线,30.5849419,104.0614928,node/8242891887,tripreader-fork
-6510010135,孵化园,Incubation Park,,,651001,1号线,30.5778968,104.0637315,node/7947192948,tripreader-fork
-6510010136,锦城广场,Jincheng Plaza,,,651001,1号线,30.5714455,104.063393,node/7947192950,tripreader-fork
-6510010137,世纪城,Century City,,,651001,1号线,30.5573119,104.0664501,node/7947192953,tripreader-fork
+6510010135,孵化园,Incubation Park,,孵化園,651001,1号线,30.5778968,104.0637315,node/7947192948,tripreader-fork
+6510010136,锦城广场,Jincheng Plaza,,錦城廣場,651001,1号线,30.5714455,104.063393,node/7947192950,tripreader-fork
+6510010137,世纪城,Century City,,世紀城,651001,1号线,30.5573119,104.0664501,node/7947192953,tripreader-fork
 6510010138,天府三街,3rd Tianfu Street,,,651001,1号线,30.5492144,104.0662931,node/8242891886,tripreader-fork
 6510010139,天府五街,5th Tianfu Street,,,651001,1号线,30.5396853,104.0666133,node/8242891885,tripreader-fork
-6510010140,华府大道,Huafu Avenue,,,651001,1号线,30.5282891,104.0669688,node/8242891884,tripreader-fork
+6510010140,华府大道,Huafu Avenue,,華府大道,651001,1号线,30.5282891,104.0669688,node/8242891884,tripreader-fork
 6510010141,四河,Sihe,,,651001,1号线,30.5194683,104.0672517,node/8242891881,tripreader-fork
 6510010142,广都,Guangdu,,,651001,1号线,30.5130336,104.0733951,node/8242891883,tripreader-fork
 6510010143,五根松,Wugensong,,,651001,1号线,30.5043226,104.0790961,node/8242891882,tripreader-fork
-6510010144,华阳,Huayang,,,651001,1号线,30.5058106,104.0676706,node/8242891889,tripreader-fork
+6510010144,华阳,Huayang,,華陽,651001,1号线,30.5058106,104.0676706,node/8242891889,tripreader-fork
 6510010145,海昌路,Haichang Road,,,651001,1号线,30.4948002,104.0677904,node/7947192955,tripreader-fork
-6510010146,广福,Guangfu,,,651001,1号线,30.4807989,104.0673344,node/8242891890,tripreader-fork
-6510010147,红石公园,Hongshi Park,,,651001,1号线,30.4667408,104.0704129,node/8242891891,tripreader-fork
+6510010146,广福,Guangfu,,廣福,651001,1号线,30.4807989,104.0673344,node/8242891890,tripreader-fork
+6510010147,红石公园,Hongshi Park,,紅石公園,651001,1号线,30.4667408,104.0704129,node/8242891891,tripreader-fork
 6510010148,麓湖,Luhu Lake,,,651001,1号线,30.4568328,104.0707118,node/8242891892,tripreader-fork
-6510010149,武汉路,Wuhan Road,,,651001,1号线,30.444821,104.0710243,node/8242891893,tripreader-fork
+6510010149,武汉路,Wuhan Road,,武漢路,651001,1号线,30.444821,104.0710243,node/8242891893,tripreader-fork
 6510010150,天府公园,Tianfu Park,,,651001,1号线,30.4355733,104.0751717,node/8242891894,tripreader-fork
 6510010151,西博城,Western China Int'l Expo City,,,651001,1号线,30.427247,104.0731556,node/7947192957,tripreader-fork
-6510010152,广州路,Guangzhou Road,,,651001,1号线,30.4210176,104.0744829,node/8242891895,tripreader-fork
+6510010152,广州路,Guangzhou Road,,廣州路,651001,1号线,30.4210176,104.0744829,node/8242891895,tripreader-fork
 6510010153,兴隆湖,Xinglong Lake,,,651001,1号线,30.4076612,104.0737434,node/6544756475,tripreader-fork
 6510010154,科学城,Science City,,,651001,1号线,30.3939183,104.0702758,node/8242891896,tripreader-fork
 65100120,韦家碾,Weijianian,,,651001,1号线,30.7201788,104.0844208,node/7625847649,cardbal-legacy
@@ -88,7 +88,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510020231,白果林,Baiguolin,,,651002,2号线,30.6766138,104.030958,node/8067489077,tripreader-fork
 6510020232,中医大·省医院,Chengdu University of TCM & Sichuan Provincial People's Hospital,,,651002,2号线,30.6686006,104.0382106,node/5617807167,tripreader-fork
 6510020233,通惠门,Tonghuimen,,,651002,2号线,30.6647729,104.0458682,node/8067592157,tripreader-fork
-6510020234,人民公园,People's Park,,,651002,2号线,30.6619125,104.0541497,node/8067592170,tripreader-fork
+6510020234,人民公园,People's Park,,人民公園,651002,2号线,30.6619125,104.0541497,node/8067592170,tripreader-fork
 6510020235,天府广场,Tianfu Square,,,651002,2号线,30.6599157,104.0638546,node/7417454927,tripreader-fork
 6510020236,春熙路,Chunxi Road,,,651002,2号线,30.6560366,104.0769039,node/5617074686,tripreader-fork
 6510020237,东门大桥,Dongmen Bridge,,,651002,2号线,30.6505473,104.0849333,node/10203417942,tripreader-fork
@@ -96,7 +96,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510020239,牛市口,Niushikou,,,651002,2号线,30.6400907,104.105206,node/10203417943,tripreader-fork
 6510020240,东大路,Dongdalu Road,,,651002,2号线,30.6360419,104.1096421,node/6594652091,tripreader-fork
 6510020241,塔子山公园,Tazishan Park,,,651002,2号线,30.631874,104.1202467,node/10203417944,tripreader-fork
-6510020242,成都东客站,Chengdu East Railway Station,,,651002,2号线,30.6317593,104.1371745,node/5616916019,tripreader-fork
+6510020242,成都东客站,Chengdu East Railway Station,,成都東客站,651002,2号线,30.6317593,104.1371745,node/5616916019,tripreader-fork
 6510020243,成渝立交,Chengyu Flyover,,,651002,2号线,30.6273636,104.1446566,node/10203417945,tripreader-fork
 6510020244,惠王陵,Huiwangling,,,651002,2号线,30.6144336,104.1496534,node/10203417946,tripreader-fork
 6510020245,洪河,Honghe,,,651002,2号线,30.6073715,104.1550085,node/10203417947,tripreader-fork
@@ -164,7 +164,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510030334,衣冠庙,Yiguanmiao,,,651003,3号线,30.6369087,104.0495884,node/4079221394,tripreader-fork
 6510030335,高升桥,Gaoshengqiao,,,651003,3号线,30.6419766,104.039769,node/7089244018,tripreader-fork
 6510030336,红牌楼,Hongpailou,,,651003,3号线,30.6375454,104.0277688,node/4079221269,tripreader-fork
-6510030337,太平园,Tapingyuan,,,651003,3号线,30.6279668,104.0190851,node/5616916006,tripreader-fork
+6510030337,太平园,Tapingyuan,,太平園,651003,3号线,30.6279668,104.0190851,node/5616916006,tripreader-fork
 6510030338,川藏立交,Chuanzang Flyover,,,651003,3号线,30.6258034,104.0042002,node/6157881407,tripreader-fork
 6510030339,武侯立交,Wuhou Flyover,,,651003,3号线,30.6293974,103.9913487,node/6156493772,tripreader-fork
 6510030340,武青南路,Wuqing South Road,,,651003,3号线,30.625724,103.9828028,node/6502256113,tripreader-fork
@@ -237,7 +237,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510040434,玉双路,Yushuang Road,,,651004,4号线,30.6562188,104.0960205,node/8064721021,tripreader-fork
 6510040435,双桥路,Shuangqiao Road,,,651004,4号线,30.6489153,104.1116334,node/8064721018,tripreader-fork
 6510040436,万年场,Wannianchang,,,651004,4号线,30.6466349,104.1165427,node/8064721016,tripreader-fork
-6510040437,槐树店,Huaishudian,,,651004,4号线,30.6513365,104.1370649,node/5621991563,tripreader-fork
+6510040437,槐树店,Huaishudian,,槐樹店,651004,4号线,30.6513365,104.1370649,node/5621991563,tripreader-fork
 6510040438,来龙,Lailong,,,651004,4号线,30.649248,104.162016,node/8064716371,tripreader-fork
 6510040439,十陵,Shiling,,,651004,4号线,30.6416637,104.2085196,node/3931615583,tripreader-fork
 6510040440,成都大学,Chengdu University,,,651004,4号线,30.649049,104.1785132,node/8064716355,tripreader-fork
@@ -299,7 +299,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510050544,高升桥,Gaoshengqiao,,,651005,5号线,30.6419766,104.039769,node/7089244018,tripreader-fork
 6510050545,科园,Keyuan,,,651005,5号线,30.63018,104.0353001,node/7089244020,tripreader-fork
 6510050546,九兴大道,Jiuxing Avenue,,,651005,5号线,30.624386,104.0354316,node/7089244021,tripreader-fork
-6510050547,神仙树,Shenxianshu,,,651005,5号线,30.6118923,104.0456754,node/7089244022,tripreader-fork
+6510050547,神仙树,Shenxianshu,,神仙樹,651005,5号线,30.6118923,104.0456754,node/7089244022,tripreader-fork
 6510050548,石羊立交,Shiyang Flyover,,,651005,5号线,30.5979728,104.0483609,node/7089244024,tripreader-fork
 6510050549,市一医院,Chengdu First People's Hospital,,,651005,5号线,30.5922294,104.0480025,node/7089244025,tripreader-fork
 6510050550,交子大道,Jiaozi Avenue,,,651005,5号线,30.5841855,104.0477168,node/7089244026,tripreader-fork
@@ -385,7 +385,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510060648,顺江路,Shunjiang Road,,,651006,6号线,30.6374848,104.0905891,node/8242639364,tripreader-fork
 6510060649,三官堂,Sanguantang,,,651006,6号线,30.6308008,104.0920676,node/8242639365,tripreader-fork
 6510060650,东光,Dongguang,,,651006,6号线,30.6220368,104.095889,node/8242639366,tripreader-fork
-6510060651,琉璃场,Liulichang,,,651006,6号线,30.6101807,104.0964561,node/8242639370,tripreader-fork
+6510060651,琉璃场,Liulichang,,琉璃場,651006,6号线,30.6101807,104.0964561,node/8242639370,tripreader-fork
 6510060652,琉三路,Liusan Road,,,651006,6号线,30.603023,104.0956096,node/8242639372,tripreader-fork
 6510060653,金石路,Jinshi Road,,,651006,6号线,30.5926907,104.0866213,node/8242639373,tripreader-fork
 6510060654,金融城东,Financial City East,,,651006,6号线,30.5815986,104.0818708,node/8242639374,tripreader-fork
@@ -475,18 +475,18 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510070726,理工大学,Chengdu University of Technology,,,651007,7号线,30.6749233,104.1342577,node/8256421498,tripreader-fork
 6510070727,崔家店,Cuijiadian,,,651007,7号线,30.6677491,104.1338345,node/4079186997,tripreader-fork
 6510070728,双店路,Shaungdian Road,,,651007,7号线,30.6599581,104.1340465,node/10773561933,tripreader-fork
-6510070729,槐树店,Huaishudian,,,651007,7号线,30.6513365,104.1370649,node/5621991563,tripreader-fork
-6510070730,迎晖路,Yinghui Road,,,651007,7号线,30.6404522,104.1367194,node/10773561929,tripreader-fork
-6510070731,成都东客站,Chengdu East Railway Station,,,651007,7号线,30.6317593,104.1371745,node/5616916019,tripreader-fork
-6510070732,大观,Daguan,,,651007,7号线,30.6239348,104.1301329,node/10773561927,tripreader-fork
-6510070733,狮子山,Shizishan,,,651007,7号线,30.6187133,104.1219659,node/10773561928,tripreader-fork
+6510070729,槐树店,Huaishudian,,槐樹店,651007,7号线,30.6513365,104.1370649,node/5621991563,tripreader-fork
+6510070730,迎晖路,Yinghui Road,,迎暉路,651007,7号线,30.6404522,104.1367194,node/10773561929,tripreader-fork
+6510070731,成都东客站,Chengdu East Railway Station,,成都東客站,651007,7号线,30.6317593,104.1371745,node/5616916019,tripreader-fork
+6510070732,大观,Daguan,,大觀,651007,7号线,30.6239348,104.1301329,node/10773561927,tripreader-fork
+6510070733,狮子山,Shizishan,,獅子山,651007,7号线,30.6187133,104.1219659,node/10773561928,tripreader-fork
 6510070734,四川师大,Sichuan Normal University,,,651007,7号线,30.6118915,104.1139202,node/10773561924,tripreader-fork
-6510070735,琉璃场,Liulichang,,,651007,7号线,30.6101807,104.0964561,node/8242639370,tripreader-fork
-6510070736,三瓦窑,Sanwayao,,,651007,7号线,30.6066043,104.0750502,node/4079187090,tripreader-fork
-6510070737,火车南站,South Railway Station,,,651007,7号线,30.6077036,104.0641514,node/7213434057,tripreader-fork
-6510070738,神仙树,Shenxianshu,,,651007,7号线,30.6118923,104.0456754,node/7089244022,tripreader-fork
+6510070735,琉璃场,Liulichang,,琉璃場,651007,7号线,30.6101807,104.0964561,node/8242639370,tripreader-fork
+6510070736,三瓦窑,Sanwayao,,三瓦窯,651007,7号线,30.6066043,104.0750502,node/4079187090,tripreader-fork
+6510070737,火车南站,South Railway Station,,火車南站,651007,7号线,30.6077036,104.0641514,node/7213434057,tripreader-fork
+6510070738,神仙树,Shenxianshu,,神仙樹,651007,7号线,30.6118923,104.0456754,node/7089244022,tripreader-fork
 6510070739,高朋大道,Gaopeng Avenue,,,651007,7号线,30.6187056,104.0319174,node/6594652054,tripreader-fork
-6510070740,太平园,Tapingyuan,,,651007,7号线,30.6279668,104.0190851,node/5616916006,tripreader-fork
+6510070740,太平园,Tapingyuan,,太平園,651007,7号线,30.6279668,104.0190851,node/5616916006,tripreader-fork
 6510070741,武侯大道,Wuhou Avenue,,,651007,7号线,30.6399039,104.0103594,node/4079187129,tripreader-fork
 6510070742,龙爪堰,Longzhuayan,,,651007,7号线,30.6544668,104.0060088,node/4079187136,tripreader-fork
 6510070743,东坡路,Dongpo Road,,,651007,7号线,30.6633826,104.0059252,node/4079187142,tripreader-fork
@@ -600,11 +600,11 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510090924,机投桥,Jitouqiao,,,651009,9号线,30.6475347,103.9758959,node/8260978344,tripreader-fork
 6510090925,武青南路,Wuqing South Road,,,651009,9号线,30.625724,103.9828028,node/6502256113,tripreader-fork
 6510090926,簇桥,Cuqiao,,,651009,9号线,30.6097347,103.988095,node/8260978346,tripreader-fork
-6510090927,华兴,Huaxing,,,651009,9号线,30.6012269,103.9990075,node/6502256091,tripreader-fork
+6510090927,华兴,Huaxing,,華興,651009,9号线,30.6012269,103.9990075,node/6502256091,tripreader-fork
 6510090928,太平寺,Taiping Temple,,,651009,9号线,30.5936804,104.0098745,node/8260978348,tripreader-fork
 6510090929,三元,Sanyuan,,,651009,9号线,30.5836777,104.024014,node/8256421516,tripreader-fork
 6510090930,锦城大道,Jincheng Avenue,,,651009,9号线,30.5776822,104.0479304,node/8260978349,tripreader-fork
-6510090931,孵化园,Incubation Park,,,651009,9号线,30.5778968,104.0637315,node/7947192948,tripreader-fork
+6510090931,孵化园,Incubation Park,,孵化園,651009,9号线,30.5778968,104.0637315,node/7947192948,tripreader-fork
 6510090932,心岛,Xindao,,,651009,9号线,30.5782388,104.0703225,node/8260978351,tripreader-fork
 6510090933,金融城东,Financial City East,,,651009,9号线,30.5815986,104.0818708,node/8242639374,tripreader-fork
 65100921,黄田坝,Huangtianba,,,651009,9号线,30.7006755,103.9690373,node/8260922901,cardbal-legacy
@@ -623,12 +623,12 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510101018,武侯祠,Wuhou Shrine,,,65101010,10号线,30.6475766,104.0489307,node/13149311157,tripreader-fork
 6510101019,高升桥,Gaoshengqiao,,,65101010,10号线,30.6445944,104.0394439,node/13159564485,tripreader-fork
 6510101020,红牌楼,Hongpailou,,,65101010,10号线,30.6373596,104.0278509,node/13146678239,tripreader-fork
-6510101021,太平园,Tapingyuan,,,651010,10号线,30.6279668,104.0190851,node/5616916006,tripreader-fork
-6510101022,簇锦,Cujin,,,651010,10号线,30.613683,104.0057894,node/7092856891,tripreader-fork
-6510101023,华兴,Huaxing,,,651010,10号线,30.6012269,103.9990075,node/6502256091,tripreader-fork
+6510101021,太平园,Tapingyuan,,太平園,651010,10号线,30.6279668,104.0190851,node/5616916006,tripreader-fork
+6510101022,簇锦,Cujin,,簇錦,651010,10号线,30.613683,104.0057894,node/7092856891,tripreader-fork
+6510101023,华兴,Huaxing,,華興,651010,10号线,30.6012269,103.9990075,node/6502256091,tripreader-fork
 6510101024,金花,Jinhua,,,651010,10号线,30.5942244,103.9679019,node/7092856892,tripreader-fork
-6510101025,双流机场1航站楼,Terminal 1 of Shuangliu International Airport,,,651010,10号线,30.5813458,103.9573418,node/5081771532,tripreader-fork
-6510101026,双流机场2航站楼,Terminal 2 of Shuangliu International Airport,,,651010,10号线,30.5722698,103.9540935,node/5081771535,tripreader-fork
+6510101025,双流机场1航站楼,Terminal 1 of Shuangliu International Airport,,雙流機場1航站樓,651010,10号线,30.5813458,103.9573418,node/5081771532,tripreader-fork
+6510101026,双流机场2航站楼,Terminal 2 of Shuangliu International Airport,,雙流機場2航站樓,651010,10号线,30.5722698,103.9540935,node/5081771535,tripreader-fork
 6510101027,双流西站,Shuangliu West Railway Station,,,651010,10号线,30.5451818,103.9170384,node/9334658568,tripreader-fork
 6510101028,应天寺,Yingtian Temple,,,651010,10号线,30.5385232,103.9026904,way/1009539152,tripreader-fork
 6510101029,黄水,Huangshui,,,651010,10号线,30.5218956,103.889244,node/7090395866,tripreader-fork
@@ -691,7 +691,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510171733,浣花里,Huanhua Lane,,,65101717,17号线,30.6533257,104.0295839,node/12883578466,tripreader-fork
 6510171734,省骨科医院,Provincial Orthopaedics Hospital,,,65101717,17号线,30.6542319,104.0386158,node/7089244017,tripreader-fork
 6510171735,小南街,Xiaonan Street,,,65101717,17号线,30.6552916,104.0497421,node/12883578453,tripreader-fork
-6510171736,人民公园,People's Park,,,65101717,17号线,30.6610569,104.0531263,node/12883578450,tripreader-fork
+6510171736,人民公园,People's Park,,人民公園,65101717,17号线,30.6610569,104.0531263,node/12883578450,tripreader-fork
 6510171737,西大街,Xidajie Street,,,65101717,17号线,30.6766387,104.0563946,node/12883578449,tripreader-fork
 6510171738,城隍庙,Chenghuangmiao,,,65101717,17号线,30.6816687,104.0773762,node/12883578440,tripreader-fork
 6510171739,红星桥,Hongxing Bridge,,,65101717,17号线,30.676276,104.0881848,node/12883578437,tripreader-fork
@@ -712,18 +712,18 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 65101727,九江北,Jiujiang North,,,651017,19号线,30.6373006,103.9195084,node/8261614651,cardbal-legacy
 65101728,白佛桥,Baifoqiao,,,651017,19号线,30.6439854,103.9619095,node/8261614652,cardbal-legacy
 65101729,机投桥,Jitouqiao,,,651017,19号线,30.6475347,103.9758959,node/8260978344,cardbal-legacy
-6510181821,火车南站,South Railway Station,,,651018,18号线,30.6077036,104.0641514,node/7213434057,tripreader-fork
-6510181822,孵化园,Incubation Park,,,651018,18号线,30.5778968,104.0637315,node/7947192948,tripreader-fork
-6510181823,锦城广场东,Jincheng Plaza East,,,651018,18号线,30.5712237,104.0667242,node/7947192951,tripreader-fork
-6510181824,世纪城,Century City,,,651018,18号线,30.5573119,104.0664501,node/7947192953,tripreader-fork
+6510181821,火车南站,South Railway Station,,火車南站,651018,18号线,30.6077036,104.0641514,node/7213434057,tripreader-fork
+6510181822,孵化园,Incubation Park,,孵化園,651018,18号线,30.5778968,104.0637315,node/7947192948,tripreader-fork
+6510181823,锦城广场东,Jincheng Plaza East,,錦城廣場東,651018,18号线,30.5712237,104.0667242,node/7947192951,tripreader-fork
+6510181824,世纪城,Century City,,世紀城,651018,18号线,30.5573119,104.0664501,node/7947192953,tripreader-fork
 6510181825,海昌路,Haichang Road,,,651018,18号线,30.4948002,104.0677904,node/7947192955,tripreader-fork
 6510181826,西博城,Western China Int'l Expo City,,,651018,18号线,30.427247,104.0731556,node/7947192957,tripreader-fork
-6510181827,兴隆,Xinglong,,,651018,18号线,30.4121096,104.1001247,node/7947192959,tripreader-fork
+6510181827,兴隆,Xinglong,,興隆,651018,18号线,30.4121096,104.1001247,node/7947192959,tripreader-fork
 6510181828,天府站,Tianfu Station,,,651018,18号线,30.3927933,104.1486092,node/9025152913,tripreader-fork
 6510181829,三岔,Sancha,,,651018,18号线,30.3139132,104.3148098,node/10106353072,tripreader-fork
 6510181830,福田,Futian,,,651018,18号线,30.2807626,104.3848478,node/11942182951,tripreader-fork
 6510181831,天府机场3号4号航站楼,Terminal 3 & 4 of Tianfu International Airport,,,651018,18号线,,,,tripreader-fork
-6510181832,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,,651018,18号线,30.3154099,104.4424203,node/8849562184,tripreader-fork
+6510181832,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,天府機場1號2號航廈,651018,18号线,30.3154099,104.4424203,node/8849562184,tripreader-fork
 6510181833,天府机场北,Tianfu International Airport North,,,651018,18号线,30.3369744,104.452572,node/8547899003,tripreader-fork
 65101821,火车南站,South Railway Station,,火車南站,651018,18号线,30.6077036,104.0641514,node/7213434057,cardbal-legacy
 65101822,孵化园,Incubation Park,,孵化園,651018,18号线,30.5778968,104.0637315,node/7947192948,cardbal-legacy
@@ -759,7 +759,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510191939,三岔,Sancha,,,65101919,19号线,30.3139132,104.3148098,node/10106353072,tripreader-fork
 6510191940,福田,Futian,,,65101919,19号线,30.2807626,104.3848478,node/11942182951,tripreader-fork
 6510191941,天府机场3号4号航站楼,Terminal 3 & 4 of Tianfu International Airport,,,65101919,19号线,,,,tripreader-fork
-6510191942,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,,65101919,19号线,30.3154099,104.4424203,node/8849562184,tripreader-fork
+6510191942,天府机场1号2号航站楼,Terminal 1 & 2 of Tianfu International Airport,,天府機場1號2號航廈,65101919,19号线,30.3154099,104.4424203,node/8849562184,tripreader-fork
 6510191943,天府机场北,Tianfu International Airport North,,,65101919,19号线,30.3369744,104.452572,node/8547899003,tripreader-fork
 65101921,金星,Jinxing,,,651019,19号线,30.7586777,103.7918476,way/966514099,cardbal-legacy
 65101922,黄石,Huangshi,,,651019,19号线,30.7242548,103.811795,way/966515816,cardbal-legacy
@@ -841,7 +841,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510303029,锦逸,Jinyi,,,65103030,30号线,30.5981974,104.1113266,node/13380485907,tripreader-fork
 6510303030,棬子树,Juanzishu,,,65103030,30号线,30.5968953,104.1000889,node/13380485908,tripreader-fork
 6510303031,金石路,Jinshi Road,,,65103030,30号线,30.5926907,104.0866213,node/8242639373,tripreader-fork
-6510303032,府城桥,Fucheng Bridge,,,65103030,30号线,30.5912769,104.0731875,node/13380485910,tripreader-fork
+6510303032,府城桥,Fucheng Bridge,,府城橋,65103030,30号线,30.5912769,104.0731875,node/13380485910,tripreader-fork
 6510303033,金融城北,Financial City North,,,65103030,30号线,30.5910068,104.0672093,node/13380485918,tripreader-fork
 6510303034,益州大道,Yizhou Avenue,,,65103030,30号线,30.5910484,104.0579647,node/13380485921,tripreader-fork
 6510303035,市一医院,Chengdu First People's Hospital,,,65103030,30号线,30.5908880,104.0494648,node/13380485922,tripreader-fork
@@ -852,7 +852,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510303040,谢家渡,Xiejiadu,,,65103030,30号线,30.5666351,103.9971821,node/13380485927,tripreader-fork
 6510303041,光明,Guangming,,,65103030,30号线,30.5642522,103.9842418,node/13380485928,tripreader-fork
 6510303042,星月,Xingyue,,,65103030,30号线,30.5644428,103.9757008,node/13380450501,tripreader-fork
-6510303043,寺圣,Sisheng,,,65103030,30号线,30.5629631,103.9672911,node/13380439887,tripreader-fork
+6510303043,寺圣,Sisheng,,寺聖,65103030,30号线,30.5629631,103.9672911,node/13380439887,tripreader-fork
 6510303044,双流机场2航站楼东,East of Terminal 2 of Shuangliu International Airport,,,65103030,30号线,30.5716968,103.9558471,node/11379620439,tripreader-fork
 65107321,福田,Futian,,,651073,S3号线,30.2807626,104.3848478,node/11942182951,cardbal-legacy
 65107322,卢葭,,,,651073,S3号线,,,,cardbal-legacy

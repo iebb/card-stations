@@ -80,7 +80,7 @@ code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref
 331000030022,花坞,Huawu,,,33100003,3号线,30.2630675,120.0720387,node/9814509619,cardbal-legacy
 331000030023,东岳,Dongyue,,,33100003,3号线,30.2644524,120.0852215,node/9814364058,cardbal-legacy
 331000030024,古墩路,Gudun Road,,,33100003,3号线,30.2675181,120.0970596,node/9814726515,cardbal-legacy
-331000030025,古荡新村,Gudang Xincun,,,33100003,3号线,30.272791,120.107954,node/9814728118,cardbal-legacy
+331000030025,古荡新村,Gudang Xincun,,古蕩新村,33100003,3号线,30.272791,120.107954,node/9814728118,cardbal-legacy
 331000030026,古荡,Gudang,,,33100003,3号线,30.2731976,120.1174233,node/9819733007,cardbal-legacy
 331000030027,黄龙体育中心,Huanglong Sports Center,,,33100003,3号线,30.2704319,120.1251382,node/9819732045,cardbal-legacy
 331000030028,黄龙洞,Huanglong Cave,,,33100003,3号线,30.2677132,120.1359399,node/9819777543,cardbal-legacy

@@ -52,6 +52,7 @@ def migrate(resources: Path, portable: Path, destination: Path):
             "code": r["station_key"], "name": r["station_name"],
             "name_en": r["osm_name_en"], "name_ja": r["osm_name_ja"],
             "name_zh_hans": r["osm_name_zh"] if r["osm_name_zh"] != r["station_name"] else "",
+            "name_zh_hant": r.get("osm_name_zh_hant"),
             "line_code": r["line_key"], "line": r["source_line_name"],
             "latitude": r["latitude"], "longitude": r["longitude"],
             "osm_ref": f"{r['osm_type']}/{r['osm_id']}" if r["osm_type"] in ("node", "way", "relation") and str(r["osm_id"]).isdigit() else "",

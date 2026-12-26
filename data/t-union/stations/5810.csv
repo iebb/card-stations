@@ -405,7 +405,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000700011,神山,Shenshan,,,58100070,广清城际,23.3317335,113.1959782,node/12690215353,tripreader-fork
 581000700012,江高,Jianggao,,,58100070,广清城际,23.2801454,113.2190133,node/8736535210,tripreader-fork
 581000700013,白云湖,Baiyunhu,,,58100070,广清城际,23.2275077,113.2329367,node/12690215352,tripreader-fork
-581000700014,广州白云,Guangzhou Baiyun,,,58100070,广清城际,23.1940370,113.2405097,node/11458372313,tripreader-fork
+581000700014,广州白云,Guangzhou Baiyun,,廣州白雲,58100070,广清城际,23.1940370,113.2405097,node/11458372313,tripreader-fork
 581000710001,花城街,Huachengjie,,,58100071,广州东环城际,23.4287802,113.2317623,node/9198249307,tripreader-public
 581000710002,花山镇,Huashanzhen,,,58100071,广州东环城际,23.4280279,113.2632333,node/9198249306,tripreader-public
 581000710003,白云机场北,Baiyun Airport North,,,58100071,广州东环城际,23.3975564,113.300523,node/9198249305,tripreader-public
@@ -428,7 +428,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000730001,广州长隆,Guangzhouchanglong,,,58100073,广惠城际,22.9926925,113.3248275,node/8901184364,tripreader-fork
 581000730002,东环,Donghuan,,,58100073,广惠城际,22.9768441,113.3604784,node/8901184327,tripreader-fork
 581000730003,官桥北,Guanqiaobei,,,58100073,广惠城际,22.9847281,113.4393530,node/8901184328,tripreader-fork
-581000730004,广州莲花山,Guangzhoulianhuashan,,,58100073,广惠城际,23.0052819,113.4868479,node/8901184329,tripreader-fork
+581000730004,广州莲花山,Guangzhoulianhuashan,,廣州蓮花山,58100073,广惠城际,23.0052819,113.4868479,node/8901184329,tripreader-fork
 581000730005,麻涌,Machong,,,58100073,广惠城际,23.0232104,113.5689013,node/8901184330,tripreader-fork
 581000730006,东莞西,Dongguanxi,,,58100073,广惠城际,23.0115755,113.6207538,node/7056577695,tripreader-fork
 581000730007,道滘,Daojiao,,,58100073,广惠城际,22.9937567,113.6537851,node/9196767922,tripreader-fork
@@ -481,5 +481,5 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000780010,长安,Chang'an,,,58100078,穗深城际,22.7817966,113.7588925,node/7063140961,tripreader-fork
 581000780011,沙井西,Shajingxi,,,58100078,穗深城际,22.7363592,113.7882189,node/7063140962,tripreader-fork
 581000780012,福海西,Fuhaixi,,,58100078,穗深城际,22.6928022,113.7844909,node/7063140991,tripreader-fork
-581000780013,深圳机场北,Shenzhen Airport North,,,58100078,穗深城际,22.6538130,113.7926164,node/7063253906,tripreader-fork
-581000780014,深圳机场,Shenzhen Airport,,,58100078,穗深城际,22.6243010,113.8059123,node/7056577706,tripreader-fork
+581000780013,深圳机场北,Shenzhen Airport North,,深圳機場北,58100078,穗深城际,22.6538130,113.7926164,node/7063253906,tripreader-fork
+581000780014,深圳机场,Shenzhen Airport,,深圳機場,58100078,穗深城际,22.6243010,113.8059123,node/7056577706,tripreader-fork

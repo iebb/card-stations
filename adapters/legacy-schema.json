@@ -49,7 +49,7 @@
     },
     "tunion_stations.sqlite": {
       "schema": [
-        "CREATE TABLE tunion_stations (\n            station_key TEXT PRIMARY KEY,\n            city_id TEXT NOT NULL,\n            city_name TEXT NOT NULL,\n            line_key TEXT NOT NULL,\n            sequence INTEGER NOT NULL,\n            station_name TEXT NOT NULL,\n            normalized_station_name TEXT NOT NULL,\n            match_status TEXT NOT NULL,\n            match_quality TEXT NOT NULL,\n            match_source TEXT,\n            match_query TEXT,\n            latitude REAL,\n            longitude REAL,\n            display_name TEXT,\n            osm_type TEXT,\n            osm_id TEXT,\n            importance REAL,\n            osm_name TEXT,\n            osm_name_zh TEXT,\n            osm_name_en TEXT,\n            osm_name_ja TEXT,\n            osm_names_json TEXT,\n            last_updated_at TEXT NOT NULL\n        , source_code TEXT, source_type TEXT, source_line_name TEXT, source_station_name TEXT, source_tripreader_json TEXT);",
+        "CREATE TABLE tunion_stations (\n            station_key TEXT PRIMARY KEY,\n            city_id TEXT NOT NULL,\n            city_name TEXT NOT NULL,\n            line_key TEXT NOT NULL,\n            sequence INTEGER NOT NULL,\n            station_name TEXT NOT NULL,\n            normalized_station_name TEXT NOT NULL,\n            match_status TEXT NOT NULL,\n            match_quality TEXT NOT NULL,\n            match_source TEXT,\n            match_query TEXT,\n            latitude REAL,\n            longitude REAL,\n            display_name TEXT,\n            osm_type TEXT,\n            osm_id TEXT,\n            importance REAL,\n            osm_name TEXT,\n            osm_name_zh TEXT,\n            osm_name_en TEXT,\n            osm_name_ja TEXT,\n            osm_names_json TEXT,\n            last_updated_at TEXT NOT NULL\n        , source_code TEXT, source_type TEXT, source_line_name TEXT, source_station_name TEXT, source_tripreader_json TEXT, osm_name_zh_hant TEXT);",
         "CREATE TABLE station_edges (\n            line_code TEXT NOT NULL,\n            from_station_code TEXT NOT NULL,\n            to_station_code TEXT NOT NULL,\n            distance_km REAL NOT NULL,\n            PRIMARY KEY (line_code, from_station_code, to_station_code)\n        );",
         "CREATE TABLE tunion_lines (\n            city_id TEXT NOT NULL,\n            line_code TEXT NOT NULL,\n            line_name TEXT NOT NULL,\n            station_type TEXT NOT NULL,\n            source_count INTEGER NOT NULL,\n            source_city_folder TEXT,\n            source_csv_file TEXT,\n            PRIMARY KEY (city_id, line_code, line_name, station_type)\n        );",
         "CREATE TABLE tunion_terminal_stations (\n            record_kind TEXT NOT NULL CHECK (record_kind IN ('18', '1e')),\n            city_id TEXT NOT NULL,\n            terminal_code TEXT NOT NULL,\n            station_name TEXT NOT NULL,\n            line_name TEXT NOT NULL,\n            station_type TEXT NOT NULL,\n            station_key TEXT REFERENCES tunion_stations(station_key),\n            source_json TEXT NOT NULL,\n            PRIMARY KEY (record_kind, city_id, terminal_code)\n        ) WITHOUT ROWID\n        ;",
@@ -90,7 +90,8 @@
           "source_type",
           "source_line_name",
           "source_station_name",
-          "source_tripreader_json"
+          "source_tripreader_json",
+          "osm_name_zh_hant"
         ],
         "station_edges": [
           "line_code",

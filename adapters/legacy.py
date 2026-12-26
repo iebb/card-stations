@@ -46,6 +46,7 @@ def export_assets(root, output, data):
             "latitude": float(r["latitude"]) if r["latitude"] else None, "longitude": float(r["longitude"]) if r["longitude"] else None,
             "osm_type": osm_type, "osm_id": osm_id, "osm_name_en": r["name_en"] or None,
             "osm_name_ja": r["name_ja"] or None, "osm_name_zh": r["name_zh_hans"] or None,
+            "osm_name_zh_hant": r["name_zh_hant"] or None,
             "source_code": r["code"][4:], "source_line_name": r["line"]})
     for table, key, name in (("tunion_terminal_stations", "terminal_code", "terminals"), ("cityunion_terminal_prefixes", "terminal_prefix", "cityunion"),
                              ("cityunion_terminal_prefixes", "terminal_prefix", "lingnan")):

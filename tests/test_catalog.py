@@ -151,6 +151,13 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(build.ValidationError, "orphan station link"):
             build.build(self.source, self.target)
 
+    def test_tunion_localized_names_survive_export(self):
+        with closing(sqlite3.connect(self.output / "tunion_stations.sqlite")) as db:
+            self.assertEqual(db.execute(
+                "SELECT station_name, osm_name_ja, osm_name_zh_hant FROM tunion_stations "
+                "WHERE station_key='4520020026'"
+            ).fetchone(), ("五四广场", "五四広場", "五四廣場"))
+
     def test_shenzhen_station_prefixes_export_without_speculative_tu_links(self):
         with closing(sqlite3.connect(self.output / "tunion_stations.sqlite")) as db:
             self.assertEqual(db.execute(
