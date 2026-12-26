@@ -17,7 +17,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 588000420016,林岳东,Linyuedong,,58800042,2号线,22.9968992,113.2420806,node/9032316983,tripreader-public
 588000420017,广州南站,Guangzhou South Railway Station,廣州南站,58800042,2号线,22.9910905,113.2604785,node/9372157614,tripreader-public
 588000430001,顺德港,Shunde Port,順德港,58800043,3号线,22.8078296,113.3354622,way/202253216,cardbal-legacy
-588000430002,顺德学院站,Shundexueyuan,,58800043,3号线,22.8253841,113.3143817,node/7710011711,cardbal-legacy
+588000430002,顺德学院站,Shunde College Railway Station,,58800043,3号线,22.8216171,113.3128817,node/10290250428,cardbal-legacy
 588000430003,顺德欢乐海岸,Shunde OCT Harbour PLUS,,58800043,3号线,22.8216718,113.3014917,node/10291443276,cardbal-legacy
 588000430004,顺德一中,Shunde No.1 High School,,58800043,3号线,22.8354955,113.2887391,node/10291443278,cardbal-legacy
 588000430005,驹荣北路,Jurong Beilu,,58800043,3号线,22.8377178,113.2724001,node/10291443277,cardbal-legacy
@@ -67,7 +67,7 @@ code,name,name_en,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_so
 5880420016,林岳东,Linyuedong,,58800042,2号线,22.9968992,113.2420806,node/9032316983,tripreader-fork
 5880420017,广州南站,Guangzhou South Railway Station,廣州南站,58800042,2号线,22.9910905,113.2604785,node/9372157614,tripreader-fork
 5880430001,顺德港,Shunde Port,,58800043,3号线,22.8078296,113.3354622,way/202253216,tripreader-fork
-5880430002,顺德学院站,Shundexueyuan,,58800043,3号线,22.8253841,113.3143817,node/7710011711,tripreader-fork
+5880430002,顺德学院站,Shunde College Railway Station,,58800043,3号线,22.8216171,113.3128817,node/10290250428,tripreader-fork
 5880430003,顺德欢乐海岸,Shunde OCT Harbour PLUS,,58800043,3号线,22.8216718,113.3014917,node/10291443276,tripreader-fork
 5880430004,顺德一中,Shunde No.1 High School,,58800043,3号线,22.8354955,113.2887391,node/10291443278,tripreader-fork
 5880430005,驹荣北路,Jurong Beilu,,58800043,3号线,22.8377178,113.2724001,node/10291443277,tripreader-fork

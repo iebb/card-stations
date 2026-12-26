@@ -293,7 +293,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 4520080035,大涧,Dajian,大澗,,,452008,8号线,36.2587942,120.1558768,node/8253269143,tripreader-fork
 4520080036,胶东,Jiaodong,,,,452008,8号线,36.3133445,120.112078,node/8989665704,tripreader-fork
 4520080037,胶东机场,Jiaodong International Airport,膠東空港,,,452008,8号线,36.3588022,120.0894241,node/9158402156,tripreader-fork
-4520080038,胶州北站,Jiaozhoubei,,,,452008,8号线,36.3960111,120.0505364,node/6201492201,tripreader-fork
+4520080038,胶州北站,Jiaozhou North Railway Station,,,,452008,8号线,36.3947845,120.0498603,node/8253269139,tripreader-fork
 45200828,青岛北站,Qingdao North Railway Station,青島北駅,,,452008,8号线,36.1694796,120.3719797,node/5303810100,tripreader-public
 45200829,大洋,Dayang,,,,452008,8号线,36.1930304,120.2845673,node/8253269144,tripreader-public
 45200830,红岛科技馆,Hongdao Science and Technology Museum,紅島科技館,,,452008,8号线,36.2002769,120.2679607,node/8253269142,cardbal-legacy
@@ -304,7 +304,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 45200835,大涧,Dajian,大澗,,,452008,8号线,36.2587942,120.1558768,node/8253269143,tripreader-public
 45200836,胶东,Jiaodong,膠東,,,452008,8号线,36.3133445,120.112078,node/8989665704,tripreader-public
 45200837,胶东机场,Jiaodong International Airport,膠東空港,,,452008,8号线,36.3588022,120.0894241,node/9158402156,tripreader-public
-45200838,胶州北站,Jiaozhoubei,,胶州北,,452008,8号线,36.3960111,120.0505364,node/6201492201,tripreader-public
+45200838,胶州北站,Jiaozhou North Railway Station,,胶州北,,452008,8号线,36.3947845,120.0498603,node/8253269139,tripreader-public
 4520110021,苗岭路,Miaoling Road,,,,452011,11号线,36.1001967,120.4598224,node/7080756833,tripreader-fork
 4520110022,会展中心,Convention Center,,,會展中心,452011,11号线,36.1028123,120.4693186,node/13481472687,tripreader-fork
 4520110023,青岛二中,Qingdao No. 2 Middle School,,,青島二中,452011,11号线,36.1102689,120.4757339,node/13481472678,tripreader-fork

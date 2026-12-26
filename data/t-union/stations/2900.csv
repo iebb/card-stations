@@ -236,7 +236,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 290000090024,佘山,Sheshan,,,,29000009,9号线,31.1062374,121.2253618,way/107039368,tripreader-public
 290000090025,泗泾,Sijing,,,,29000009,9号线,31.1204097,121.2558797,way/107039359,tripreader-public
 290000090026,九亭,Jiuting,,,,29000009,9号线,31.139455,121.3151566,way/1350825382,tripreader-public
-290000090027,中春路,Zhongchun Road,,,,29000009,9号线,31.1519932,121.3299725,node/12103886408,tripreader-public
+290000090027,中春路,Zhongchun Road,,,,29000009,9号线,31.1512636,121.3329917,way/1350825381,tripreader-public
 290000090028,七宝,Qibao,,,,29000009,9号线,31.160489,121.3235415,node/3024239751,tripreader-public
 290000090029,星中路,Xingzhong Road,,,,29000009,9号线,31.1599995,121.3640688,way/1350825379,tripreader-public
 290000090030,合川路,Hechuan Road,,,,29000009,9号线,31.1684275,121.3801556,way/1350825378,tripreader-public

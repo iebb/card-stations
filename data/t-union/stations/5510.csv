@@ -16,7 +16,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 55100100010E,五一广场,Wuyi Square,55100100,1号线,28.1985991,112.9709227,node/6508614263,tripreader-public
 55100100010F,培元桥,Peiyuanqiao,55100100,1号线,28.2093136,112.9709123,node/11091252280,tripreader-public
 551001000110,文昌阁,Wenchangge,55100100,1号线,28.2174844,112.9729371,node/9853645567,tripreader-public
-551001000111,开福寺,Kaifusi,55100100,1号线,28.2267862,112.9750719,node/3410058503,tripreader-public
+551001000111,开福寺,Kaifu Temple,55100100,1号线,28.2260743,112.9738773,node/11091236768,tripreader-public
 551001000112,北辰三角洲,Beichen Delta,55100100,1号线,28.2396207,112.978393,node/11091236764,tripreader-public
 551001000113,马厂,Machang,55100100,1号线,28.2542774,112.9831982,node/11091236763,tripreader-public
 551001000114,开福区政府,Kaifu District Government,55100100,1号线,28.2653032,112.9797846,node/11091236758,tripreader-public
@@ -35,7 +35,7 @@ code,name,name_en,line_code,line,latitude,longitude,osm_ref,data_source
 5510010014,五一广场,Wuyi Square,55100100,1号线,28.1985991,112.9709227,node/6508614263,tripreader-public
 5510010015,培元桥,Peiyuanqiao,55100100,1号线,28.2093136,112.9709123,node/11091252280,tripreader-public
 5510010016,文昌阁,Wenchangge,55100100,1号线,28.2174844,112.9729371,node/9853645567,tripreader-public
-5510010017,开福寺,Kaifusi,55100100,1号线,28.2267862,112.9750719,node/3410058503,tripreader-public
+5510010017,开福寺,Kaifu Temple,55100100,1号线,28.2260743,112.9738773,node/11091236768,tripreader-public
 5510010018,北辰三角洲,Beichen Delta,55100100,1号线,28.2396207,112.978393,node/11091236764,tripreader-public
 5510010019,马厂,Machang,55100100,1号线,28.2542774,112.9831982,node/11091236763,tripreader-public
 5510010020,开福区政府,Kaifu District Government,55100100,1号线,28.2653032,112.9797846,node/11091236758,tripreader-public

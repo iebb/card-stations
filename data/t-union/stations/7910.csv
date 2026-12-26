@@ -28,7 +28,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 791000010033,长乐坡,Changlepo,,79100001,1号线,34.2733664,109.0257811,node/9591902334,tripreader-public
 791000010035,浐河,Chanhe,,79100001,1号线,34.2750943,109.0393467,node/9327207601,tripreader-public
 791000010037,半坡,Banpo,,79100001,1号线,34.2764905,109.0511038,node/9591736808,tripreader-public
-791000010039,纺织城,Fangzhicheng,,79100001,1号线,34.2300481,109.0589395,node/2726647406,tripreader-public
+791000010039,纺织城,Fangzhicheng,,79100001,1号线,34.280462,109.0648197,node/9221463283,tripreader-public
 791000030015,鱼化寨,Yuhuazhai,,79100003,3号线,34.2395715,108.8441341,node/11228880317,tripreader-public
 791000030017,丈八北路,Zhangba North Road,,79100003,3号线,34.2390275,108.8685046,node/11228880311,tripreader-public
 791000030019,延平门,Yanpingmen,,79100003,3号线,34.2385192,108.8830656,node/11228880301,tripreader-public
@@ -70,7 +70,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 79100004002D,和平门,Hepingmen,,79100004,4号线,34.2513962,108.9586388,node/9454964845,tripreader-public
 79100004002F,大差市,Dachaishi,,79100004,4号线,34.2610585,108.9584654,node/9454964843,tripreader-public
 791000040031,五路口,Wulukou,,79100004,4号线,34.2714142,108.9582193,node/9591752587,tripreader-public
-791000040033,西安站,Xi'an,西安,79100004,4号线,34.2799595,108.9578972,node/9620122767,cardbal-legacy
+791000040033,西安站,Xi'an Railway Station,西安,79100004,4号线,34.2798283,108.9609001,node/11217698292,cardbal-legacy
 791000040035,含元殿,Hanyuan Hall,,79100004,4号线,34.2891504,108.9667196,node/9454964842,tripreader-public
 791000040037,大明宫,Daming Palace,,79100004,4号线,34.2982147,108.966765,node/9462758686,tripreader-public
 791000040039,大明宫北,Daming Palace North,,79100004,4号线,34.3095746,108.9668291,node/9462758685,tripreader-public
@@ -83,7 +83,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 791000040047,凤城九路,Fengcheng 9th Road,,79100004,4号线,34.3489893,108.9250942,node/9565713934,tripreader-public
 791000040049,凤城十二路,Fengcheng 12th Road,,79100004,4号线,34.3606945,108.9250716,node/9462758684,tripreader-public
 79100004004B,元朔路,Yuanding Road,,79100004,4号线,34.3688759,108.925074,node/9443169356,tripreader-public
-79100004004D,西安北站,Xi'anbei,西安北,79100004,4号线,34.3776675,108.9340253,node/4185074601,cardbal-legacy
+79100004004D,西安北站,Xi'an North Railway Station,西安北,79100004,4号线,34.3810219,108.9341245,node/9452865058,cardbal-legacy
 791000050015,西安东站,Xi'an East Railway Station,,79100005,5号线,34.2153839,109.0565602,node/11168933760,tripreader-public
 791000050017,雁鸣湖,Yanming Lake,,79100005,5号线,34.2236743,109.0458436,node/8898927555,tripreader-public
 791000050019,月登阁,Yuedengge,,79100005,5号线,34.2214572,109.0324347,node/8898927557,tripreader-public
@@ -149,7 +149,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 79100006004D,穆将王,Mujiangwang,,79100006,6号线,34.2526309,109.0516933,node/10312280480,cardbal-legacy
 79100006004F,纺六路,Fang 6th Road,,79100006,6号线,34.2590535,109.0590429,node/10312280477,cardbal-legacy
 791000060051,纺二路,Fang 2nd Road,,79100006,6号线,34.2710453,109.0579568,node/10312280474,cardbal-legacy
-791000060053,纺织城,Fangzhicheng,,79100006,6号线,34.2300481,109.0589395,node/2726647406,cardbal-legacy
+791000060053,纺织城,Fangzhicheng,,79100006,6号线,34.280462,109.0648197,node/9221463283,cardbal-legacy
 791000080015,山门口,Shanmenkou,,79100008,8号线,34.1998119,108.9002689,node/12451270628,cardbal-legacy
 791000080017,安化门,Anhuamen,,79100008,8号线,34.200044,108.9149456,node/12451270629,cardbal-legacy
 791000080019,东仪路,Dongyi Road,,79100008,8号线,34.2001262,108.9236191,node/12451270630,cardbal-legacy
@@ -187,7 +187,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 791000080059,科技二路,Keji 2nd Road,,79100008,8号线,34.2272627,108.8849548,node/12451270626,cardbal-legacy
 79100008005B,木塔寺西,Mutasi West,,79100008,8号线,34.2140585,108.8850842,node/12451270627,cardbal-legacy
 79100008005D,省体育馆,Provincial Gymnasium,,79100008,8号线,34.2047192,108.8852613,node/9537096017,cardbal-legacy
-791000090015,纺织城,Fangzhicheng,,79100009,9号线,34.2300481,109.0589395,node/2726647406,tripreader-public
+791000090015,纺织城,Fangzhicheng,,79100009,9号线,34.280462,109.0648197,node/9221463283,tripreader-public
 791000090017,香王,Xiangwang,,79100009,9号线,34.2766107,109.0918698,way/976211938,tripreader-public
 791000090019,灞柳二路,Baliu 2nd Road,,79100009,9号线,34.2820306,109.109896,node/9336811136,tripreader-public
 79100009001B,田王,Tianwang,,79100009,9号线,34.2983886,109.1029815,node/2726647402,tripreader-public
@@ -248,7 +248,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 7910010012,恒业大道,Hengye Avenue,,79100100,云巴,34.1576542,108.8256023,node/12103749643,cardbal-legacy
 7910020011,草滩,Caotan,,79100200,2号线,34.4003165,108.9550761,node/11018994733,cardbal-legacy
 7910020013,红会医院北区,Honghui Hospital North District,,79100200,2号线,34.3950254,108.9408523,node/11018994726,cardbal-legacy
-7910020015,西安北站,Xi'anbei,西安北,79100200,2号线,34.3776675,108.9340253,node/4185074601,cardbal-legacy
+7910020015,西安北站,Xi'an North Railway Station,西安北,79100200,2号线,34.3775583,108.9339348,node/9555615714,cardbal-legacy
 7910020017,北苑,Beiyuan,,79100200,2号线,34.3635712,108.9406496,node/9312150584,tripreader-public
 7910020019,凤城十路,Fengcheng 10th Road,,79100200,2号线,34.353978,108.9430016,node/9553295317,cardbal-legacy
 791002001B,行政中心,Administration Center,,79100200,2号线,34.3425841,108.9425669,node/9312150582,tripreader-public
@@ -280,7 +280,7 @@ code,name,name_en,name_zh_hans,line_code,line,latitude,longitude,osm_ref,data_so
 79100E0021,秦汉新城,Qinhanxincheng,,79100E00,14号线,34.3996462,108.8436402,node/6907144502,tripreader-public
 79100E0023,秦宫,Qingong,,79100E00,14号线,34.4071298,108.8668341,node/6907144503,tripreader-public
 79100E0025,渭河南,Weihenan,,79100E00,14号线,34.3940854,108.9184421,node/9452865050,tripreader-public
-79100E0027,西安北站,Xi'anbei,西安北,79100E00,14号线,34.3776675,108.9340253,node/4185074601,cardbal-legacy
+79100E0027,西安北站,Xi'an North Railway Station,西安北,79100E00,14号线,34.3810219,108.9341245,node/9452865058,cardbal-legacy
 79100E0029,文景山公园,Wenjingshan Park,,79100E00,14号线,34.3825206,108.9459739,node/9536303671,tripreader-public
 79100E002B,西安工大·武德路,Xi'an Technological University·Wude Road,,79100E00,14号线,34.3751452,108.9771361,node/9536303670,tripreader-public
 79100E002D,北辰,Beichen,,79100E00,14号线,34.3730042,108.9909451,node/9536303669,tripreader-public

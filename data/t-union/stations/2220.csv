@@ -1,6 +1,6 @@
 code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_source
 22200101,姚家,Yaojia,,,,222001,1号线,39.0223698,121.6143049,node/10755244158,tripreader-public
-22200102,大连北站,Dalianbei,,大连北,,222001,1号线,39.0157452,121.6024008,node/8083924038,tripreader-public
+22200102,大连北站,Dalian North Railway Station,,大连北,,222001,1号线,39.014008,121.6028243,node/9006301318,tripreader-public
 22200103,华北路,Huabei Road,,,,222001,1号线,39.0077034,121.5893088,node/3808558080,tripreader-public
 22200104,华南北,Hua'nan North,,,,222001,1号线,38.9996727,121.5810138,node/3808558083,tripreader-public
 22200105,华南广场,Hua'nan Square,,,,222001,1号线,38.9889183,121.581337,node/3808558082,tripreader-public
@@ -47,13 +47,13 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 22200218,后革,Houge,,,後革,222002,2号线,39.0140421,121.5377098,node/8344439338,cardbal-legacy
 22200219,卫生中心,Health Center,,,,222002,2号线,39.0141403,121.5525093,node/8344439336,cardbal-legacy
 2220021A,体育中心,Sports Center,,,,222002,2号线,39.0151186,121.5667264,node/8344439335,cardbal-legacy
-2220021B,南关岭,Nanguanling,,,,222002,2号线,39.006386,121.581963,node/1659133906,cardbal-legacy
-22200301,大连站,Dalian,大連,大连,,222003,3号线,38.9216608,121.6277343,node/7913022526,cardbal-legacy
+2220021B,南关岭,Nanguanling,,,,222002,2号线,39.0172001,121.5838455,node/8344439333,cardbal-legacy
+22200301,大连站,Dalian Railway Station,大連,大连,,222003,3号线,38.9224733,121.6252365,node/9006301317,cardbal-legacy
 22200302,香炉礁,Xianglujiao,,,,222003,3号线,38.9278498,121.5986607,node/10758028161,tripreader-public
 22200303,金家街,Jinjia Street,,,,222003,3号线,38.9663052,121.5972356,node/8670868687,tripreader-public
 22200304,泉水,Quanshui,,,,222003,3号线,39.0005289,121.6118248,node/10757807731,tripreader-public
 22200305,后盐,Houyan,,,後鹽,222003,3号线,39.020501,121.632646,node/10740321255,tripreader-public
-22200306,大连湾,Dalianwan,,,,222003,3号线,39.0215602,121.7275664,node/8756066324,tripreader-public
+22200306,大连湾,Dalianwan,,,,222003,3号线,39.0344156,121.704626,node/10757807714,tripreader-public
 22200307,金马路,Jinma Road,,,,222003,3号线,39.0480558,121.7385787,node/10757807710,tripreader-public
 22200308,开发区,Dalian Development Area,,,開發區,222003,3号线,39.052587,121.769346,node/9003571312,tripreader-public
 22200309,保税区,Free Trade Zone,,,,222003,3号线,39.0593437,121.7972868,node/10757791701,tripreader-public
@@ -74,7 +74,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 22200506,石葵路,Shikui Road,,,,222005,5号线,38.8998567,121.6399169,node/12076312283,cardbal-legacy
 22200507,劳动公园,Labor Park,,,,222005,5号线,38.9095764,121.6349106,node/12076312273,cardbal-legacy
 22200508,青泥洼桥,Qingniwaqiao,,,,222005,5号线,38.9158486,121.6261223,node/10722262441,cardbal-legacy
-22200509,大连站,Dalian,大連,大连,,222005,5号线,38.9216608,121.6277343,node/7913022526,cardbal-legacy
+22200509,大连站,Dalian Railway Station,大連,大连,,222005,5号线,38.9225363,121.6244166,node/10751695362,cardbal-legacy
 2220050A,梭鱼湾南,Suoyuwan South,,,,222005,5号线,38.9528823,121.6145902,node/10776938809,cardbal-legacy
 2220050B,梭鱼湾,Suoyuwan,,,,222005,5号线,38.9616621,121.6208191,node/7607458363,cardbal-legacy
 2220050C,甘井子街,Ganjingzi Street,,,,222005,5号线,38.9730404,121.6219548,node/8660937853,cardbal-legacy
@@ -89,13 +89,13 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,line_code,line,latitude,long
 22200803,黄泥川,Huangnichuan,,,,222008,12号线,38.8547888,121.4436374,node/9162047001,tripreader-public
 22200804,龙王塘,Longwangtang,,,,222008,12号线,38.8347155,121.3979981,node/9162046998,tripreader-public
 22200805,塔河湾,Tahewan,,,,222008,12号线,38.8225783,121.3361665,node/9162047000,tripreader-public
-22200806,旅顺,Lüshun,,,,222008,12号线,38.8069379,121.2472073,node/2349477556,tripreader-public
+22200806,旅顺,Lüshun,,,,222008,12号线,38.8430807,121.2475828,node/9162046997,tripreader-public
 22200807,铁山,Tieshan,,,,222008,12号线,38.8011576,121.1724555,node/9162046996,tripreader-public
 22200808,旅顺新港,Lüshun New Port,,,,222008,12号线,38.8059033,121.1396747,node/9162046995,tripreader-public
 22200D15,十三里,Shisanli,,,,22200D,13号线,39.1716608,121.7532664,way/933664984,tripreader-public
 22200D16,二十里堡,Ershilipu,,,,22200D,13号线,39.1954755,121.7516046,way/1017832761,tripreader-public
 22200D17,西三十里,,,,,22200D,13号线,,,,tripreader-public
-22200D18,三十里堡,Sanshilipu,,,,22200D,13号线,39.2649587,121.7927137,node/1658989381,tripreader-public
+22200D18,三十里堡,Sanshilipu,,,,22200D,13号线,39.2639477,121.7796617,way/1017832760,tripreader-public
 22200D19,四十里,,,,,22200D,13号线,,,,tripreader-public
 22200D1A,五十里,,,,,22200D,13号线,,,,tripreader-public
 22200D1B,石河黄旗,Shihe Huangqi,,,,22200D,13号线,39.3261713,121.8158263,way/1017840907,tripreader-public

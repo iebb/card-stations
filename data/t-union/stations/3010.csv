@@ -1,6 +1,6 @@
 code,name,name_en,name_ja,name_zh_hant,line_code,line,latitude,longitude,osm_ref,data_source
 301000010005,安德门,Andemen,,,30100001,1号线,31.9938186,118.7565037,node/9164163252,tripreader-public
-301000010006,中华门,Zhonghuamen,,,30100001,1号线,32.0082359,118.7721046,node/1027660030,tripreader-public
+301000010006,中华门,Zhonghuamen,,,30100001,1号线,32.0088699,118.7692948,node/9164163251,tripreader-public
 301000010007,三山街,Sanshanjie,,,30100001,1号线,32.0250048,118.7763077,node/9164163250,tripreader-public
 301000010008,张府园,Zhangfuyuan,,,30100001,1号线,32.0329227,118.7786956,node/9164163249,tripreader-public
 301000010009,新街口,Xinjiekou,,,30100001,1号线,32.0435852,118.7789021,node/9164163247,tripreader-public

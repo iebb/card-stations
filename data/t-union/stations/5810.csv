@@ -14,7 +14,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000010013,杨箕,Yangji,,,58100001,1号线,23.1300853,113.3026093,node/5598840721,tripreader-public
 581000010014,体育西路,Tiyu Xilu,,,58100001,1号线,23.1338184,113.3161354,node/6839413181,tripreader-public
 581000010015,体育中心,Tianhe Sports Center,,,58100001,1号线,23.1374357,113.3228549,node/5578133632,tripreader-public
-581000010016,广州东站,Guangzhoudong,广州东,,58100001,1号线,23.1536521,113.3196207,node/7890691571,tripreader-public
+581000010016,广州东站,Guangzhou East Railway Station,广州东,廣州東站,58100001,1号线,23.1525336,113.3194613,node/9179167270,tripreader-public
 581000020009,江南西,Jiangnanxi,,,58100002,2号线,23.0999901,113.2685647,node/5444651622,tripreader-public
 581000020010,市二宫,The 2nd Workers' Cultural Palace,,,58100002,2号线,23.1088215,113.2646995,node/5582526161,tripreader-public
 581000020011,海珠广场,Haizhu Square,,,58100002,2号线,23.1175005,113.2602568,node/9396724897,tripreader-public
@@ -38,8 +38,8 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000020046,南浦,Nanpu,,,58100002,2号线,23.0361676,113.2881871,node/5582119493,tripreader-public
 581000020047,会江,Huijiang,,,58100002,2号线,23.0158319,113.2812204,node/9061404692,tripreader-public
 581000020048,石壁,Shibi,,,58100002,2号线,22.9970371,113.2733018,node/5444580751,tripreader-public
-581000020049,广州南站,Guangzhounan,广州南,,58100002,2号线,22.9914143,113.2640375,node/3677030154,tripreader-public
-581000030001,广州东站,Guangzhoudong,广州东,,58100003,3号线,23.1536521,113.3196207,node/7890691571,tripreader-public
+581000020049,广州南站,Guangzhou South Railway Station,广州南,廣州南站,58100002,2号线,22.991726,113.2645482,node/5581818525,tripreader-public
+581000030001,广州东站,Guangzhou East Railway Station,广州东,廣州東站,58100003,3号线,23.1537492,113.3190458,node/9119537340,tripreader-public
 581000030002,林和西,Linhexi,,,58100003,3号线,23.1438953,113.3184278,node/5594281055,tripreader-public
 581000030003,体育西路,Tiyu Xilu,,,58100003,3号线,23.1338184,113.3161354,node/6839413181,tripreader-public
 581000030004,珠江新城,Zhujiang New Town,,,58100003,3号线,23.1219814,113.3158018,node/5444631263,tripreader-public
@@ -146,7 +146,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000060030,苏元,Suyuan,,,58100006,6号线,23.1733132,113.4626686,node/7071675992,tripreader-public
 581000060031,萝岗,Luogang,,,58100006,6号线,23.178491,113.4765107,node/5613455214,tripreader-public
 581000060032,香雪,Xiangxue,,,58100006,6号线,23.1750415,113.495943,node/5613732990,tripreader-public
-581000070001,广州南站,Guangzhounan,广州南,,58100007,7号线,22.9914143,113.2640375,node/3677030154,tripreader-public
+581000070001,广州南站,Guangzhou South Railway Station,广州南,廣州南站,58100007,7号线,22.991726,113.2645482,node/5581818525,tripreader-public
 581000070002,石壁,Shibi,,,58100007,7号线,22.9970371,113.2733018,node/5444580751,tripreader-public
 581000070003,谢村,Xiecun,,,58100007,7号线,22.9932149,113.290694,way/494164738,tripreader-public
 581000070004,钟村,Zhongcun,,,58100007,7号线,22.9894188,113.3112659,way/507047801,tripreader-public
@@ -232,7 +232,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000110005,华景路,Huajing Road,,,58100011,11号线,23.1367641,113.3540391,node/12451526976,tripreader-fork
 581000110006,华师,South China Normal University,,,58100011,11号线,23.142627,113.3394155,node/5594400860,tripreader-fork
 581000110007,龙口西,Longkou West,,,58100011,11号线,23.1439868,113.3322834,node/12110386532,tripreader-fork
-581000110008,广州东站,Guangzhoudong,广州东,,58100011,11号线,23.1536521,113.3196207,node/7890691571,tripreader-fork
+581000110008,广州东站,Guangzhou East Railway Station,广州东,廣州東站,58100011,11号线,23.1550718,113.3196269,node/12110386533,tripreader-fork
 581000110009,沙河,Shahe,,,58100011,11号线,23.1547141,113.3069804,way/1306536034,tripreader-fork
 581000110010,云台花园,Yuntai Garden,,,58100011,11号线,23.1565627,113.287843,node/12279132341,tripreader-fork
 581000110011,大金钟路,Dajinzhong Road,,,58100011,11号线,23.1644515,113.2717467,node/12279132342,tripreader-fork
@@ -243,7 +243,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000110016,彩虹桥,Caihong Bridge,,,58100011,11号线,23.1375286,113.2403916,node/10758253464,tripreader-fork
 581000110017,中山八,Zhongshanba,,,58100011,11号线,23.1289093,113.2277275,node/5597964732,tripreader-fork
 581000110018,如意坊,Ruyifang,,,58100011,11号线,23.117807,113.2257124,node/5517974025,tripreader-fork
-581000110019,石围塘,Shiweitang,,,58100011,11号线,23.1085389,113.2205136,node/2783733982,tripreader-fork
+581000110019,石围塘,Shiweitang,,,58100011,11号线,23.1063522,113.2199179,node/12451641912,tripreader-fork
 581000110020,芳村,Fangcun,,,58100011,11号线,23.1012762,113.230577,node/5577951649,tripreader-fork
 581000110021,大冲口,Dachongkou,,,58100011,11号线,23.0919143,113.2391885,node/12451641911,tripreader-fork
 581000110022,沙涌,Shachong,,,58100011,11号线,23.0859864,113.2418129,node/6491001178,tripreader-fork
@@ -334,7 +334,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 581000220003,南漖,Nanjiao,,,58100022,22号线,23.0532631,113.2432919,node/13411451242,tripreader-public
 581000220004,南浦西,Nanpu West,,,58100022,22号线,23.0410921,113.2551793,node/13411451230,tripreader-public
 581000220005,陈头岗,Chentougang,,陳頭崗,58100022,22号线,23.0162194,113.2605701,node/9625872464,tripreader-public
-581000220006,广州南站,Guangzhounan,广州南,,58100022,22号线,22.9914143,113.2640375,node/3677030154,tripreader-public
+581000220006,广州南站,Guangzhou South Railway Station,广州南,廣州南站,58100022,22号线,22.9916366,113.2667703,node/9625872463,tripreader-public
 581000220007,市广路,Shiguanglu,,市廣路,58100022,22号线,22.9740302,113.3318043,node/9625872462,tripreader-public
 581000220008,番禺广场,Panyu Square,,番禺廣場,58100022,22号线,22.9382184,113.3799037,node/6635562080,tripreader-public
 581000300001,机场北,Airport North,,,58100030,3号线,23.3979728,113.2996568,node/5594592286,tripreader-public

@@ -12,7 +12,7 @@ code,name,name_en,name_ja,name_zh_hans,line_code,line,latitude,longitude,osm_ref
 22100001008D,保工街,Baogongjie,,,22100001,1号线,41.7980252,123.3498907,node/4068169165,tripreader-public
 22100001008F,铁西广场,Tiexiguangchang,,,22100001,1号线,41.7917107,123.3646363,node/6690632888,tripreader-public
 221000010091,云峰北街,Yunfengbeijie,,,22100001,1号线,41.7941414,123.3744057,node/4068169164,tripreader-public
-221000010093,沈阳站,Shenyang,瀋陽,沈阳,22100001,1号线,41.7924481,123.3879307,node/6179162407,tripreader-public
+221000010093,沈阳站,Shenyangzhan,瀋陽,沈阳,22100001,1号线,41.7915203,123.3899672,node/13028356638,tripreader-public
 221000010095,太原街,Taiyuanjie,,,22100001,1号线,41.7871738,123.4003564,node/4068171742,tripreader-public
 221000010097,南市场,Nanshichang,,,22100001,1号线,41.7869997,123.4138334,node/4068171741,tripreader-public
 221000010099,青年大街,Qingniandajie,,,22100001,1号线,41.7899073,123.4267044,node/5334815579,tripreader-public
@@ -27,7 +27,7 @@ code,name,name_en,name_ja,name_zh_hans,line_code,line,latitude,longitude,osm_ref
 2210000200D1,北陵公园,Beiling Park,,,22100002,2号线,41.836489,123.4177417,node/11224511931,tripreader-public
 2210000200D3,中医药大学,Zhongyiyaodaxue;Liaoning University of Traditional Chinese Medicine,,,22100002,2号线,41.8299838,123.4231551,node/7484922885,tripreader-public
 2210000200D5,岐山路,Qi Shan Road,,,22100002,2号线,41.8200232,123.4229318,node/11224503073,tripreader-public
-2210000200D7,沈阳北站,Shenyangbei,瀋陽北,沈阳北,22100002,2号线,41.8173345,123.4294351,node/676578837,tripreader-public
+2210000200D7,沈阳北站,Shenyang North Railway Station,瀋陽北,沈阳北,22100002,2号线,41.8144633,123.4311124,node/11224161741,tripreader-public
 2210000200D9,金融中心,Financial Center,,,22100002,2号线,41.8095601,123.4325234,node/11224503064,tripreader-public
 2210000200DB,人民广场,City Hall Square,,,22100002,2号线,41.8025744,123.4280722,node/11224503048,cardbal-legacy
 2210000200DD,青年大街,Qingniandajie,,,22100002,2号线,41.7899073,123.4267044,node/5334815579,tripreader-public
@@ -76,7 +76,7 @@ code,name,name_en,name_ja,name_zh_hans,line_code,line,latitude,longitude,osm_ref
 2210000401AF,合作街,Hezuojie,,,22100004,4号线,41.8269648,123.4678978,node/7484863396,cardbal-legacy
 2210000401B1,洮昌街,Taochangjie,,,22100004,4号线,41.8197889,123.4611343,node/11224161465,cardbal-legacy
 2210000401B3,沈阳大学,Shenyang University,,,22100004,4号线,41.8163577,123.4509687,node/11224161464,cardbal-legacy
-2210000401B5,沈阳北站,Shenyangbei,瀋陽北,沈阳北,22100004,4号线,41.8173345,123.4294351,node/676578837,cardbal-legacy
+2210000401B5,沈阳北站,Shenyang North Railway Station,瀋陽北,沈阳北,22100004,4号线,41.8144633,123.4311124,node/11224161741,cardbal-legacy
 2210000401B7,皇寺路,Huangsi Lu,,,22100004,4号线,41.808827,123.4142144,node/11224150330,cardbal-legacy
 2210000401B9,市府大路,Shifu Dalu,,,22100004,4号线,41.8015793,123.4097754,node/11224150327,cardbal-legacy
 2210000401BB,太原街,Taiyuanjie,,,22100004,4号线,41.7871738,123.4003564,node/4068171742,cardbal-legacy
@@ -89,7 +89,7 @@ code,name,name_en,name_ja,name_zh_hans,line_code,line,latitude,longitude,osm_ref
 2210000401C9,云杉路,Yunshan Lu,,,22100004,4号线,41.6957539,123.3929204,node/11224138441,cardbal-legacy
 2210000401CB,红椿路,Hongchun Lu,,,22100004,4号线,41.6877584,123.3967747,node/11224064833,cardbal-legacy
 2210000401CD,城建学院,Chengjian Xueyuan,,,22100004,4号线,41.6791088,123.4096225,node/11224118344,cardbal-legacy
-2210000401CF,沈阳南站,Shenyangnan,瀋陽南,沈阳南,22100004,4号线,41.6660114,123.3998162,node/6179162253,cardbal-legacy
+2210000401CF,沈阳南站,Shenyang South Railway Station,瀋陽南,沈阳南,22100004,4号线,41.6658871,123.4034029,node/11224048728,cardbal-legacy
 2210000401D1,创新路,Chuangxin Lu,,,22100004,4号线,41.6529147,123.4071879,node/11224048717,cardbal-legacy
 221000090399,怒江公园,Nujianggongyuan,,,22100009,9号线,41.8402942,123.3829894,node/6445848074,tripreader-public
 22100009039B,淮河街沈医二院,Huaihejieshenyieryuan,,,22100009,9号线,41.828189,123.3846297,node/6509971342,tripreader-public

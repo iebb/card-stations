@@ -186,9 +186,9 @@
       "city_code": "1000",
       "name": "北京南站",
       "line": "4号线",
-      "osm_ref": "node/539260172",
-      "latitude": "39.8634831",
-      "longitude": "116.3723994",
+      "osm_ref": "node/5158580594",
+      "latitude": "39.8635548",
+      "longitude": "116.3727527",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -206,6 +206,45 @@
             "https://api.openstreetmap.org/api/0.6/node/539260172/18.json",
             "https://www.openstreetmap.org/node/539260172"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 4号线.",
+          "previous": {
+            "osm_ref": "node/539260172",
+            "latitude": "39.8634831",
+            "longitude": "116.3723994",
+            "name_en": "Beijingnan"
+          },
+          "station_identity": {
+            "osm_ref": "node/5158580594",
+            "osm_version": 6,
+            "stop_area": 2081493,
+            "stop_position": 1673553148,
+            "route": 2082917
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/5158580594/history/6",
+            "latitude": "https://www.openstreetmap.org/node/5158580594/history/6",
+            "longitude": "https://www.openstreetmap.org/node/5158580594/history/6",
+            "name_en": "https://www.openstreetmap.org/node/5158580594/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/5158580594/history/6",
+            "https://www.openstreetmap.org/relation/2081493/history/12",
+            "https://www.openstreetmap.org/relation/2082917/history/16",
+            "https://www.openstreetmap.org/node/539260172/history/18"
+          ],
+          "english_label": {
+            "value": "Beijing South",
+            "osm_ref": "node/5158580594",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -303,9 +342,9 @@
       "city_code": "1000",
       "name": "北京南站",
       "line": "14号线",
-      "osm_ref": "node/539260172",
-      "latitude": "39.8634831",
-      "longitude": "116.3723994",
+      "osm_ref": "node/5158580594",
+      "latitude": "39.8635548",
+      "longitude": "116.3727527",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -323,6 +362,45 @@
             "https://api.openstreetmap.org/api/0.6/node/539260172/18.json",
             "https://www.openstreetmap.org/node/539260172"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 14号线.",
+          "previous": {
+            "osm_ref": "node/539260172",
+            "latitude": "39.8634831",
+            "longitude": "116.3723994",
+            "name_en": "Beijingnan"
+          },
+          "station_identity": {
+            "osm_ref": "node/5158580594",
+            "osm_version": 6,
+            "stop_area": 9746535,
+            "stop_position": 3363489800,
+            "route": 4613036
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/5158580594/history/6",
+            "latitude": "https://www.openstreetmap.org/node/5158580594/history/6",
+            "longitude": "https://www.openstreetmap.org/node/5158580594/history/6",
+            "name_en": "https://www.openstreetmap.org/node/5158580594/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/5158580594/history/6",
+            "https://www.openstreetmap.org/relation/9746535/history/4",
+            "https://www.openstreetmap.org/relation/4613036/history/56",
+            "https://www.openstreetmap.org/node/539260172/history/18"
+          ],
+          "english_label": {
+            "value": "Beijing South",
+            "osm_ref": "node/5158580594",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -1649,9 +1727,9 @@
       "code": "112100060003",
       "name": "大毕庄",
       "line": "6号线",
-      "osm_ref": "node/8259080342",
-      "latitude": "39.1887366",
-      "longitude": "117.2782689",
+      "osm_ref": "node/13462507410",
+      "latitude": "39.2020668",
+      "longitude": "117.272891",
       "city_code": "1121",
       "evidence": [
         {
@@ -1665,6 +1743,36 @@
           },
           "sources": [
             "https://www.metroman.cn/en/cities/tianjin/stations/dabizhuang"
+          ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 6号线.",
+          "previous": {
+            "osm_ref": "node/8259080342",
+            "latitude": "39.1887366",
+            "longitude": "117.2782689"
+          },
+          "station_identity": {
+            "osm_ref": "node/13462507410",
+            "osm_version": 1,
+            "stop_area": 20105604,
+            "stop_position": 13437920367,
+            "route": 7001837
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/13462507410/history/1",
+            "latitude": "https://www.openstreetmap.org/node/13462507410/history/1",
+            "longitude": "https://www.openstreetmap.org/node/13462507410/history/1"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/13462507410/history/1",
+            "https://www.openstreetmap.org/relation/20105604/history/1",
+            "https://www.openstreetmap.org/relation/7001837/history/42",
+            "https://www.openstreetmap.org/node/8259080342/history/2"
           ]
         }
       ]
@@ -2590,6 +2698,106 @@
       ]
     },
     {
+      "code": "221000010093",
+      "city_code": "2210",
+      "name": "沈阳站",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/6179162407",
+            "latitude": "41.7924481",
+            "longitude": "123.3879307",
+            "name_en": "Shenyang"
+          },
+          "station_identity": {
+            "osm_ref": "node/13028356638",
+            "osm_version": 1,
+            "stop_area": 19394804,
+            "stop_position": 1012690930,
+            "route": 7894480
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/13028356638/history/1",
+            "latitude": "https://www.openstreetmap.org/node/13028356638/history/1",
+            "longitude": "https://www.openstreetmap.org/node/13028356638/history/1",
+            "name_en": "https://www.openstreetmap.org/node/13028356638/history/1"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/13028356638/history/1",
+            "https://www.openstreetmap.org/relation/19394804/history/1",
+            "https://www.openstreetmap.org/relation/7894480/history/10",
+            "https://www.openstreetmap.org/node/6179162407/history/13"
+          ],
+          "english_label": {
+            "value": "Shenyangzhan",
+            "osm_ref": "node/13028356638",
+            "osm_version": 1,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/13028356638",
+      "latitude": "41.7915203",
+      "longitude": "123.3899672"
+    },
+    {
+      "code": "2210000200D7",
+      "city_code": "2210",
+      "name": "沈阳北站",
+      "line": "2号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/676578837",
+            "latitude": "41.8173345",
+            "longitude": "123.4294351",
+            "name_en": "Shenyangbei"
+          },
+          "station_identity": {
+            "osm_ref": "node/11224161741",
+            "osm_version": 4,
+            "stop_area": 8308563,
+            "stop_position": 4068155448,
+            "route": 5490397
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/11224161741/history/4",
+            "latitude": "https://www.openstreetmap.org/node/11224161741/history/4",
+            "longitude": "https://www.openstreetmap.org/node/11224161741/history/4",
+            "name_en": "https://www.openstreetmap.org/node/11224161741/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/11224161741/history/4",
+            "https://www.openstreetmap.org/relation/8308563/history/3",
+            "https://www.openstreetmap.org/relation/5490397/history/31",
+            "https://www.openstreetmap.org/node/676578837/history/16"
+          ],
+          "english_label": {
+            "value": "Shenyang North Railway Station",
+            "osm_ref": "node/11224161741",
+            "osm_version": 4,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/11224161741",
+      "latitude": "41.8144633",
+      "longitude": "123.4311124"
+    },
+    {
       "code": "2210000200F5",
       "city_code": "2210",
       "name": "省博物馆",
@@ -2695,6 +2903,156 @@
       ]
     },
     {
+      "code": "2210000401B5",
+      "city_code": "2210",
+      "name": "沈阳北站",
+      "line": "4号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 4号线.",
+          "previous": {
+            "osm_ref": "node/676578837",
+            "latitude": "41.8173345",
+            "longitude": "123.4294351",
+            "name_en": "Shenyangbei"
+          },
+          "station_identity": {
+            "osm_ref": "node/11224161741",
+            "osm_version": 4,
+            "stop_area": 16389908,
+            "stop_position": 11224161740,
+            "route": 16393680
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/11224161741/history/4",
+            "latitude": "https://www.openstreetmap.org/node/11224161741/history/4",
+            "longitude": "https://www.openstreetmap.org/node/11224161741/history/4",
+            "name_en": "https://www.openstreetmap.org/node/11224161741/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/11224161741/history/4",
+            "https://www.openstreetmap.org/relation/16389908/history/1",
+            "https://www.openstreetmap.org/relation/16393680/history/5",
+            "https://www.openstreetmap.org/node/676578837/history/16"
+          ],
+          "english_label": {
+            "value": "Shenyang North Railway Station",
+            "osm_ref": "node/11224161741",
+            "osm_version": 4,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/11224161741",
+      "latitude": "41.8144633",
+      "longitude": "123.4311124"
+    },
+    {
+      "code": "2210000401CF",
+      "city_code": "2210",
+      "name": "沈阳南站",
+      "line": "4号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 4号线.",
+          "previous": {
+            "osm_ref": "node/6179162253",
+            "latitude": "41.6660114",
+            "longitude": "123.3998162",
+            "name_en": "Shenyangnan"
+          },
+          "station_identity": {
+            "osm_ref": "node/11224048728",
+            "osm_version": 2,
+            "stop_area": 16389606,
+            "stop_position": 11224048736,
+            "route": 16393680
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/11224048728/history/2",
+            "latitude": "https://www.openstreetmap.org/node/11224048728/history/2",
+            "longitude": "https://www.openstreetmap.org/node/11224048728/history/2",
+            "name_en": "https://www.openstreetmap.org/node/11224048728/history/2"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/11224048728/history/2",
+            "https://www.openstreetmap.org/relation/16389606/history/1",
+            "https://www.openstreetmap.org/relation/16393680/history/5",
+            "https://www.openstreetmap.org/node/6179162253/history/9"
+          ],
+          "english_label": {
+            "value": "Shenyang South Railway Station",
+            "osm_ref": "node/11224048728",
+            "osm_version": 2,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/11224048728",
+      "latitude": "41.6658871",
+      "longitude": "123.4034029"
+    },
+    {
+      "code": "22200102",
+      "city_code": "2220",
+      "name": "大连北站",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/8083924038",
+            "latitude": "39.0157452",
+            "longitude": "121.6024008",
+            "name_en": "Dalianbei"
+          },
+          "station_identity": {
+            "osm_ref": "node/9006301318",
+            "osm_version": 3,
+            "stop_area": 13306653,
+            "stop_position": 5343124001,
+            "route": 6185548
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9006301318/history/3",
+            "latitude": "https://www.openstreetmap.org/node/9006301318/history/3",
+            "longitude": "https://www.openstreetmap.org/node/9006301318/history/3",
+            "name_en": "https://www.openstreetmap.org/node/9006301318/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9006301318/history/3",
+            "https://www.openstreetmap.org/relation/13306653/history/5",
+            "https://www.openstreetmap.org/relation/6185548/history/23",
+            "https://www.openstreetmap.org/node/8083924038/history/6"
+          ],
+          "english_label": {
+            "value": "Dalian North Railway Station",
+            "osm_ref": "node/9006301318",
+            "osm_version": 3,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9006301318",
+      "latitude": "39.014008",
+      "longitude": "121.6028243"
+    },
+    {
       "code": "22200214",
       "city_code": "2220",
       "name": "辛寨子",
@@ -2726,6 +3084,97 @@
           ]
         }
       ]
+    },
+    {
+      "code": "2220021B",
+      "city_code": "2220",
+      "name": "南关岭",
+      "line": "2号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/1659133906",
+            "latitude": "39.006386",
+            "longitude": "121.581963"
+          },
+          "station_identity": {
+            "osm_ref": "node/8344439333",
+            "osm_version": 7,
+            "stop_area": 14642933,
+            "stop_position": 10765887017,
+            "route": 5491623
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/8344439333/history/7",
+            "latitude": "https://www.openstreetmap.org/node/8344439333/history/7",
+            "longitude": "https://www.openstreetmap.org/node/8344439333/history/7"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/8344439333/history/7",
+            "https://www.openstreetmap.org/relation/14642933/history/5",
+            "https://www.openstreetmap.org/relation/5491623/history/30",
+            "https://www.openstreetmap.org/node/1659133906/history/6"
+          ]
+        }
+      ],
+      "osm_ref": "node/8344439333",
+      "latitude": "39.0172001",
+      "longitude": "121.5838455"
+    },
+    {
+      "code": "22200301",
+      "city_code": "2220",
+      "name": "大连站",
+      "line": "3号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/7913022526",
+            "latitude": "38.9216608",
+            "longitude": "121.6277343",
+            "name_en": "Dalian"
+          },
+          "station_identity": {
+            "osm_ref": "node/9006301317",
+            "osm_version": 5,
+            "stop_area": 7908057,
+            "stop_position": 5343709505,
+            "route": 15635397
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9006301317/history/5",
+            "latitude": "https://www.openstreetmap.org/node/9006301317/history/5",
+            "longitude": "https://www.openstreetmap.org/node/9006301317/history/5",
+            "name_en": "https://www.openstreetmap.org/node/9006301317/history/5"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9006301317/history/5",
+            "https://www.openstreetmap.org/relation/7908057/history/11",
+            "https://www.openstreetmap.org/relation/15635397/history/3",
+            "https://www.openstreetmap.org/node/7913022526/history/6"
+          ],
+          "english_label": {
+            "value": "Dalian Railway Station",
+            "osm_ref": "node/9006301317",
+            "osm_version": 5,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9006301317",
+      "latitude": "38.9224733",
+      "longitude": "121.6252365"
     },
     {
       "code": "22200303",
@@ -2768,9 +3217,9 @@
       "code": "22200306",
       "name": "大连湾",
       "line": "3号线",
-      "osm_ref": "node/8756066324",
-      "latitude": "39.0215602",
-      "longitude": "121.7275664",
+      "osm_ref": "node/10757807714",
+      "latitude": "39.0344156",
+      "longitude": "121.704626",
       "city_code": "2220",
       "evidence": [
         {
@@ -2784,6 +3233,36 @@
           },
           "sources": [
             "https://www.metroman.cn/en/cities/dalian/stations/dalianwan"
+          ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/8756066324",
+            "latitude": "39.0215602",
+            "longitude": "121.7275664"
+          },
+          "station_identity": {
+            "osm_ref": "node/10757807714",
+            "osm_version": 2,
+            "stop_area": 7908052,
+            "stop_position": 2406247907,
+            "route": 7908043
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/10757807714/history/2",
+            "latitude": "https://www.openstreetmap.org/node/10757807714/history/2",
+            "longitude": "https://www.openstreetmap.org/node/10757807714/history/2"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/10757807714/history/2",
+            "https://www.openstreetmap.org/relation/7908052/history/4",
+            "https://www.openstreetmap.org/relation/7908043/history/11",
+            "https://www.openstreetmap.org/node/8756066324/history/3"
           ]
         }
       ]
@@ -2817,6 +3296,139 @@
       ]
     },
     {
+      "code": "22200509",
+      "city_code": "2220",
+      "name": "大连站",
+      "line": "5号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 5号线.",
+          "previous": {
+            "osm_ref": "node/7913022526",
+            "latitude": "38.9216608",
+            "longitude": "121.6277343",
+            "name_en": "Dalian"
+          },
+          "station_identity": {
+            "osm_ref": "node/10751695362",
+            "osm_version": 3,
+            "stop_area": 15627417,
+            "stop_position": 7319886657,
+            "route": 15611910
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/10751695362/history/3",
+            "latitude": "https://www.openstreetmap.org/node/10751695362/history/3",
+            "longitude": "https://www.openstreetmap.org/node/10751695362/history/3",
+            "name_en": "https://www.openstreetmap.org/node/10751695362/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/10751695362/history/3",
+            "https://www.openstreetmap.org/relation/15627417/history/4",
+            "https://www.openstreetmap.org/relation/15611910/history/5",
+            "https://www.openstreetmap.org/node/7913022526/history/6"
+          ],
+          "english_label": {
+            "value": "Dalian Railway Station",
+            "osm_ref": "node/10751695362",
+            "osm_version": 3,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/10751695362",
+      "latitude": "38.9225363",
+      "longitude": "121.6244166"
+    },
+    {
+      "code": "22200806",
+      "city_code": "2220",
+      "name": "旅顺",
+      "line": "12号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 12号线.",
+          "previous": {
+            "osm_ref": "node/2349477556",
+            "latitude": "38.8069379",
+            "longitude": "121.2472073"
+          },
+          "station_identity": {
+            "osm_ref": "node/9162046997",
+            "osm_version": 3,
+            "stop_area": 7908119,
+            "stop_position": 5343734988,
+            "route": 7957872
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9162046997/history/3",
+            "latitude": "https://www.openstreetmap.org/node/9162046997/history/3",
+            "longitude": "https://www.openstreetmap.org/node/9162046997/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9162046997/history/3",
+            "https://www.openstreetmap.org/relation/7908119/history/5",
+            "https://www.openstreetmap.org/relation/7957872/history/19",
+            "https://www.openstreetmap.org/node/2349477556/history/9"
+          ]
+        }
+      ],
+      "osm_ref": "node/9162046997",
+      "latitude": "38.8430807",
+      "longitude": "121.2475828"
+    },
+    {
+      "code": "22200D18",
+      "city_code": "2220",
+      "name": "三十里堡",
+      "line": "13号线",
+      "evidence": [
+        {
+          "reason": "The exact-name subway station building shares a stop area with a stop on 13号线. Coordinates use the bounding-box centre of the station way. The previous reference is a different railway service.",
+          "previous": {
+            "osm_ref": "node/1658989381",
+            "latitude": "39.2649587",
+            "longitude": "121.7927137"
+          },
+          "station_identity": {
+            "osm_ref": "way/1017832760",
+            "osm_version": 3,
+            "stop_area": 13630088,
+            "stop_position": 8653715500,
+            "route": 13633352
+          },
+          "api_batches": [
+            "rail-d64158ec14b8",
+            "rail-046dc453b8b5",
+            "rail-27491bfa5811"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/way/1017832760/history/3",
+            "latitude": "https://www.openstreetmap.org/way/1017832760/history/3",
+            "longitude": "https://www.openstreetmap.org/way/1017832760/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/way/1017832760/history/3",
+            "https://www.openstreetmap.org/relation/13630088/history/1",
+            "https://www.openstreetmap.org/relation/13633352/history/7",
+            "https://www.openstreetmap.org/node/1658989381/history/6"
+          ]
+        }
+      ],
+      "osm_ref": "way/1017832760",
+      "latitude": "39.2639477",
+      "longitude": "121.7796617"
+    },
+    {
       "code": "22200D22",
       "name": "普兰店开发区",
       "line": "13号线",
@@ -2848,9 +3460,9 @@
       "code": "261001FF0F",
       "name": "太平桥",
       "line": "1号线",
-      "osm_ref": "node/8948967845",
-      "latitude": "45.7925769",
-      "longitude": "126.6813483",
+      "osm_ref": "node/9293218183",
+      "latitude": "45.7822797",
+      "longitude": "126.671505",
       "city_code": "2610",
       "evidence": [
         {
@@ -2865,6 +3477,36 @@
           "sources": [
             "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/8948967845",
+            "latitude": "45.7925769",
+            "longitude": "126.6813483"
+          },
+          "station_identity": {
+            "osm_ref": "node/9293218183",
+            "osm_version": 4,
+            "stop_area": 13491776,
+            "stop_position": 11937217818,
+            "route": 7948592
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9293218183/history/4",
+            "latitude": "https://www.openstreetmap.org/node/9293218183/history/4",
+            "longitude": "https://www.openstreetmap.org/node/9293218183/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9293218183/history/4",
+            "https://www.openstreetmap.org/relation/13491776/history/2",
+            "https://www.openstreetmap.org/relation/7948592/history/18",
+            "https://www.openstreetmap.org/node/8948967845/history/6"
+          ]
         }
       ]
     },
@@ -2873,9 +3515,9 @@
       "city_code": "2610",
       "name": "哈尔滨东站",
       "line": "1号线",
-      "osm_ref": "node/678564923",
-      "latitude": "45.7865776",
-      "longitude": "126.7056057",
+      "osm_ref": "node/9238112434",
+      "latitude": "45.787419",
+      "longitude": "126.7029173",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -2893,6 +3535,45 @@
             "https://api.openstreetmap.org/api/0.6/node/678564923/10.json",
             "https://www.openstreetmap.org/node/678564923"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/678564923",
+            "latitude": "45.7865776",
+            "longitude": "126.7056057",
+            "name_en": "Harbin East"
+          },
+          "station_identity": {
+            "osm_ref": "node/9238112434",
+            "osm_version": 4,
+            "stop_area": 13422189,
+            "stop_position": 11937217673,
+            "route": 5490209
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9238112434/history/4",
+            "latitude": "https://www.openstreetmap.org/node/9238112434/history/4",
+            "longitude": "https://www.openstreetmap.org/node/9238112434/history/4",
+            "name_en": "https://www.openstreetmap.org/node/9238112434/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9238112434/history/4",
+            "https://www.openstreetmap.org/relation/13422189/history/2",
+            "https://www.openstreetmap.org/relation/5490209/history/21",
+            "https://www.openstreetmap.org/node/678564923/history/10"
+          ],
+          "english_label": {
+            "value": "Harbin East Railway Station",
+            "osm_ref": "node/9238112434",
+            "osm_version": 4,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -2901,9 +3582,9 @@
       "city_code": "2610",
       "name": "哈尔滨北站",
       "line": "2号线",
-      "osm_ref": "node/3701366547",
-      "latitude": "45.8480841",
-      "longitude": "126.5295861",
+      "osm_ref": "node/8416679086",
+      "latitude": "45.8504612",
+      "longitude": "126.5317122",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -2921,6 +3602,45 @@
             "https://api.openstreetmap.org/api/0.6/node/3701366547/10.json",
             "https://www.openstreetmap.org/node/3701366547"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/3701366547",
+            "latitude": "45.8480841",
+            "longitude": "126.5295861",
+            "name_en": "Harbin North"
+          },
+          "station_identity": {
+            "osm_ref": "node/8416679086",
+            "osm_version": 6,
+            "stop_area": 19448181,
+            "stop_position": 13062977548,
+            "route": 13250188
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/8416679086/history/6",
+            "latitude": "https://www.openstreetmap.org/node/8416679086/history/6",
+            "longitude": "https://www.openstreetmap.org/node/8416679086/history/6",
+            "name_en": "https://www.openstreetmap.org/node/8416679086/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/8416679086/history/6",
+            "https://www.openstreetmap.org/relation/19448181/history/2",
+            "https://www.openstreetmap.org/relation/13250188/history/10",
+            "https://www.openstreetmap.org/node/3701366547/history/10"
+          ],
+          "english_label": {
+            "value": "Harbin North Railway Station",
+            "osm_ref": "node/8416679086",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -2929,9 +3649,9 @@
       "city_code": "2610",
       "name": "哈尔滨站",
       "line": "2号线",
-      "osm_ref": "node/334358067",
-      "latitude": "45.7600422",
-      "longitude": "126.6254465",
+      "osm_ref": "node/8416702423",
+      "latitude": "45.76063",
+      "longitude": "126.6280383",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -2949,6 +3669,46 @@
             "https://api.openstreetmap.org/api/0.6/node/334358067/29.json",
             "https://www.openstreetmap.org/node/334358067"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/334358067",
+            "latitude": "45.7600422",
+            "longitude": "126.6254465",
+            "name_en": "Harbin"
+          },
+          "station_identity": {
+            "osm_ref": "node/8416702423",
+            "osm_version": 9,
+            "stop_area": 19448543,
+            "stop_position": 13062977648,
+            "route": 13250188
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/8416702423/history/9",
+            "latitude": "https://www.openstreetmap.org/node/8416702423/history/9",
+            "longitude": "https://www.openstreetmap.org/node/8416702423/history/9",
+            "name_en": "https://www.openstreetmap.org/node/8416702423/history/9",
+            "name_zh_hant": "https://www.openstreetmap.org/node/8416702423/history/9"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/8416702423/history/9",
+            "https://www.openstreetmap.org/relation/19448543/history/1",
+            "https://www.openstreetmap.org/relation/13250188/history/10",
+            "https://www.openstreetmap.org/node/334358067/history/29"
+          ],
+          "english_label": {
+            "value": "Harbin Railway Station",
+            "osm_ref": "node/8416702423",
+            "osm_version": 9,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -2957,9 +3717,9 @@
       "city_code": "2610",
       "name": "哈尔滨西站",
       "line": "3号线",
-      "osm_ref": "node/2155516551",
-      "latitude": "45.7051442",
-      "longitude": "126.5723242",
+      "osm_ref": "node/12756561968",
+      "latitude": "45.7038298",
+      "longitude": "126.5744634",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -2977,6 +3737,46 @@
             "https://api.openstreetmap.org/api/0.6/node/2155516551/12.json",
             "https://www.openstreetmap.org/node/2155516551"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/2155516551",
+            "latitude": "45.7051442",
+            "longitude": "126.5723242",
+            "name_en": "Harbin West"
+          },
+          "station_identity": {
+            "osm_ref": "node/12756561968",
+            "osm_version": 3,
+            "stop_area": 19000814,
+            "stop_position": 12756598476,
+            "route": 7949018
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/12756561968/history/3",
+            "latitude": "https://www.openstreetmap.org/node/12756561968/history/3",
+            "longitude": "https://www.openstreetmap.org/node/12756561968/history/3",
+            "name_en": "https://www.openstreetmap.org/node/12756561968/history/3",
+            "name_zh_hant": "https://www.openstreetmap.org/node/12756561968/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/12756561968/history/3",
+            "https://www.openstreetmap.org/relation/19000814/history/1",
+            "https://www.openstreetmap.org/relation/7949018/history/24",
+            "https://www.openstreetmap.org/node/2155516551/history/12"
+          ],
+          "english_label": {
+            "value": "Haxizhan",
+            "osm_ref": "node/12756561968",
+            "osm_version": 3,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -2984,9 +3784,9 @@
       "code": "261003FF14",
       "name": "太平桥",
       "line": "3号线",
-      "osm_ref": "node/8948967845",
-      "latitude": "45.7925769",
-      "longitude": "126.6813483",
+      "osm_ref": "node/9293218183",
+      "latitude": "45.7822797",
+      "longitude": "126.671505",
       "city_code": "2610",
       "evidence": [
         {
@@ -3000,6 +3800,36 @@
           },
           "sources": [
             "https://www.metroman.cn/en/cities/harbin/stations/taipingqiao"
+          ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/8948967845",
+            "latitude": "45.7925769",
+            "longitude": "126.6813483"
+          },
+          "station_identity": {
+            "osm_ref": "node/9293218183",
+            "osm_version": 4,
+            "stop_area": 13491775,
+            "stop_position": 12756598229,
+            "route": 7949017
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9293218183/history/4",
+            "latitude": "https://www.openstreetmap.org/node/9293218183/history/4",
+            "longitude": "https://www.openstreetmap.org/node/9293218183/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9293218183/history/4",
+            "https://www.openstreetmap.org/relation/13491775/history/7",
+            "https://www.openstreetmap.org/relation/7949017/history/25",
+            "https://www.openstreetmap.org/node/8948967845/history/6"
           ]
         }
       ]
@@ -3179,6 +4009,48 @@
           ]
         }
       ]
+    },
+    {
+      "code": "290000090027",
+      "city_code": "2900",
+      "name": "中春路",
+      "line": "9号线",
+      "evidence": [
+        {
+          "reason": "The exact-name subway station building shares a stop area with a stop on 9号线. Coordinates use the bounding-box centre of the station way. The previous reference is a different railway service.",
+          "previous": {
+            "osm_ref": "node/12103886408",
+            "latitude": "31.1519932",
+            "longitude": "121.3299725"
+          },
+          "station_identity": {
+            "osm_ref": "way/1350825381",
+            "osm_version": 1,
+            "stop_area": 7849509,
+            "stop_position": 472226277,
+            "route": 214629
+          },
+          "api_batches": [
+            "rail-f3e63e3253c1",
+            "rail-7e6d0d5b12fe",
+            "rail-806ad2177302"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/way/1350825381/history/1",
+            "latitude": "https://www.openstreetmap.org/way/1350825381/history/1",
+            "longitude": "https://www.openstreetmap.org/way/1350825381/history/1"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/way/1350825381/history/1",
+            "https://www.openstreetmap.org/relation/7849509/history/3",
+            "https://www.openstreetmap.org/relation/214629/history/82",
+            "https://www.openstreetmap.org/node/12103886408/history/4"
+          ]
+        }
+      ],
+      "osm_ref": "way/1350825381",
+      "latitude": "31.1512636",
+      "longitude": "121.3329917"
     },
     {
       "code": "290000090028",
@@ -6238,6 +7110,47 @@
           ]
         }
       ]
+    },
+    {
+      "code": "301000010006",
+      "city_code": "3010",
+      "name": "中华门",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/1027660030",
+            "latitude": "32.0082359",
+            "longitude": "118.7721046"
+          },
+          "station_identity": {
+            "osm_ref": "node/9164163251",
+            "osm_version": 4,
+            "stop_area": 11157509,
+            "stop_position": 4226771705,
+            "route": 11746005
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9164163251/history/4",
+            "latitude": "https://www.openstreetmap.org/node/9164163251/history/4",
+            "longitude": "https://www.openstreetmap.org/node/9164163251/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9164163251/history/4",
+            "https://www.openstreetmap.org/relation/11157509/history/9",
+            "https://www.openstreetmap.org/relation/11746005/history/11",
+            "https://www.openstreetmap.org/node/1027660030/history/12"
+          ]
+        }
+      ],
+      "osm_ref": "node/9164163251",
+      "latitude": "32.0088699",
+      "longitude": "118.7692948"
     },
     {
       "code": "301000010008",
@@ -20700,9 +21613,9 @@
       "code": "335000990009",
       "name": "斜桥",
       "line": "杭海城际",
-      "osm_ref": "node/9660934592",
-      "latitude": "30.4907237",
-      "longitude": "120.570824",
+      "osm_ref": "node/10018095424",
+      "latitude": "30.4903487",
+      "longitude": "120.6130003",
       "city_code": "3350",
       "evidence": [
         {
@@ -20716,6 +21629,36 @@
           },
           "sources": [
             "https://www.metroman.cn/en/cities/hangzhou/stations/xieqiao"
+          ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 杭海城际.",
+          "previous": {
+            "osm_ref": "node/9660934592",
+            "latitude": "30.4907237",
+            "longitude": "120.570824"
+          },
+          "station_identity": {
+            "osm_ref": "node/10018095424",
+            "osm_version": 2,
+            "stop_area": 13583779,
+            "stop_position": 5024434387,
+            "route": 13078548
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/10018095424/history/2",
+            "latitude": "https://www.openstreetmap.org/node/10018095424/history/2",
+            "longitude": "https://www.openstreetmap.org/node/10018095424/history/2"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/10018095424/history/2",
+            "https://www.openstreetmap.org/relation/13583779/history/2",
+            "https://www.openstreetmap.org/relation/13078548/history/14",
+            "https://www.openstreetmap.org/node/9660934592/history/1"
           ]
         }
       ]
@@ -22078,9 +23021,9 @@
       "city_code": "4210",
       "name": "南昌西站",
       "line": "2号线",
-      "osm_ref": "node/2266601966",
-      "latitude": "28.6257294",
-      "longitude": "115.7877114",
+      "osm_ref": "node/2375668088",
+      "latitude": "28.6266445",
+      "longitude": "115.7881925",
       "evidence": [
         {
           "reason": "Nanchang Metro Line 2 station designation, distinct from the mainline station.",
@@ -22103,8 +23046,90 @@
             "https://www.openstreetmap.org/relation/13502831",
             "https://www.openstreetmap.org/relation/3067723"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/2266601966",
+            "latitude": "28.6257294",
+            "longitude": "115.7877114"
+          },
+          "station_identity": {
+            "osm_ref": "node/2375668088",
+            "osm_version": 16,
+            "stop_area": 8306854,
+            "stop_position": 9299838169,
+            "route": 13502831
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/2375668088/history/16",
+            "latitude": "https://www.openstreetmap.org/node/2375668088/history/16",
+            "longitude": "https://www.openstreetmap.org/node/2375668088/history/16"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/2375668088/history/16",
+            "https://www.openstreetmap.org/relation/8306854/history/4",
+            "https://www.openstreetmap.org/relation/13502831/history/13",
+            "https://www.openstreetmap.org/node/2266601966/history/26"
+          ]
         }
       ]
+    },
+    {
+      "code": "4510010010",
+      "city_code": "4510",
+      "name": "济南西站",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The exact-name subway station building shares a stop area with a stop on 1号线. Coordinates use the bounding-box centre of the station way. The previous reference is a different railway service.",
+          "previous": {
+            "osm_ref": "node/7733885005",
+            "latitude": "36.668804",
+            "longitude": "116.8860045",
+            "name_en": "Jinanxi"
+          },
+          "station_identity": {
+            "osm_ref": "way/656253294",
+            "osm_version": 10,
+            "stop_area": 10174426,
+            "stop_position": 5310375465,
+            "route": 9461610
+          },
+          "api_batches": [
+            "rail-01bee0f5314d",
+            "rail-2318957c4d01",
+            "rail-f858f9ceee42"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/way/656253294/history/10",
+            "latitude": "https://www.openstreetmap.org/way/656253294/history/10",
+            "longitude": "https://www.openstreetmap.org/way/656253294/history/10",
+            "name_en": "https://www.openstreetmap.org/way/656253294/history/10",
+            "name_zh_hant": "https://www.openstreetmap.org/way/656253294/history/10"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/way/656253294/history/10",
+            "https://www.openstreetmap.org/relation/10174426/history/3",
+            "https://www.openstreetmap.org/relation/9461610/history/10",
+            "https://www.openstreetmap.org/node/7733885005/history/8"
+          ],
+          "english_label": {
+            "value": "Jinanxi Railway Station",
+            "osm_ref": "way/656253294",
+            "osm_version": 10,
+            "api_batch": "rail-01bee0f5314d",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "way/656253294",
+      "latitude": "36.6690147",
+      "longitude": "116.8882846"
     },
     {
       "code": "4510020010",
@@ -22132,6 +23157,47 @@
           ]
         }
       ]
+    },
+    {
+      "code": "4510020011",
+      "city_code": "4510",
+      "name": "北园",
+      "line": "2号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/2001416765",
+            "latitude": "36.6926612",
+            "longitude": "116.9976413"
+          },
+          "station_identity": {
+            "osm_ref": "node/9178180906",
+            "osm_version": 2,
+            "stop_area": 13335530,
+            "stop_position": 5622487913,
+            "route": 12686483
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9178180906/history/2",
+            "latitude": "https://www.openstreetmap.org/node/9178180906/history/2",
+            "longitude": "https://www.openstreetmap.org/node/9178180906/history/2"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9178180906/history/2",
+            "https://www.openstreetmap.org/relation/13335530/history/1",
+            "https://www.openstreetmap.org/relation/12686483/history/13",
+            "https://www.openstreetmap.org/node/2001416765/history/10"
+          ]
+        }
+      ],
+      "osm_ref": "node/9178180906",
+      "latitude": "36.6859042",
+      "longitude": "117.0282488"
     },
     {
       "code": "4510020017",
@@ -22172,6 +23238,56 @@
           }
         }
       ]
+    },
+    {
+      "code": "4510030012",
+      "city_code": "4510",
+      "name": "济南东站",
+      "line": "3号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/6184527923",
+            "latitude": "36.7484776",
+            "longitude": "117.1538741",
+            "name_en": "Jinandong"
+          },
+          "station_identity": {
+            "osm_ref": "node/9165248370",
+            "osm_version": 1,
+            "stop_area": 13314407,
+            "stop_position": 8711102808,
+            "route": 10513362
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9165248370/history/1",
+            "latitude": "https://www.openstreetmap.org/node/9165248370/history/1",
+            "longitude": "https://www.openstreetmap.org/node/9165248370/history/1",
+            "name_en": "https://www.openstreetmap.org/node/9165248370/history/1"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9165248370/history/1",
+            "https://www.openstreetmap.org/relation/13314407/history/3",
+            "https://www.openstreetmap.org/relation/10513362/history/33",
+            "https://www.openstreetmap.org/node/6184527923/history/7"
+          ],
+          "english_label": {
+            "value": "Jinandong Railway Station",
+            "osm_ref": "node/9165248370",
+            "osm_version": 1,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9165248370",
+      "latitude": "36.7456724",
+      "longitude": "117.1536466"
     },
     {
       "name": "山东博物馆",
@@ -27407,9 +28523,9 @@
       "city_code": "4520",
       "name": "胶州北站",
       "line": "8号线",
-      "osm_ref": "node/6201492201",
-      "latitude": "36.3960111",
-      "longitude": "120.0505364",
+      "osm_ref": "node/8253269139",
+      "latitude": "36.3947845",
+      "longitude": "120.0498603",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -27427,8 +28543,97 @@
             "https://api.openstreetmap.org/api/0.6/node/6201492201/8.json",
             "https://www.openstreetmap.org/node/6201492201"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 8号线.",
+          "previous": {
+            "osm_ref": "node/6201492201",
+            "latitude": "36.3960111",
+            "longitude": "120.0505364",
+            "name_en": "Jiaozhoubei"
+          },
+          "station_identity": {
+            "osm_ref": "node/8253269139",
+            "osm_version": 5,
+            "stop_area": 13068124,
+            "stop_position": 8989665670,
+            "route": 13068449
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/8253269139/history/5",
+            "latitude": "https://www.openstreetmap.org/node/8253269139/history/5",
+            "longitude": "https://www.openstreetmap.org/node/8253269139/history/5",
+            "name_en": "https://www.openstreetmap.org/node/8253269139/history/5"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/8253269139/history/5",
+            "https://www.openstreetmap.org/relation/13068124/history/2",
+            "https://www.openstreetmap.org/relation/13068449/history/14",
+            "https://www.openstreetmap.org/node/6201492201/history/8"
+          ],
+          "english_label": {
+            "value": "Jiaozhou North Railway Station",
+            "osm_ref": "node/8253269139",
+            "osm_version": 5,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
+    },
+    {
+      "code": "45200838",
+      "city_code": "4520",
+      "name": "胶州北站",
+      "line": "8号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 8号线.",
+          "previous": {
+            "osm_ref": "node/6201492201",
+            "latitude": "36.3960111",
+            "longitude": "120.0505364",
+            "name_en": "Jiaozhoubei"
+          },
+          "station_identity": {
+            "osm_ref": "node/8253269139",
+            "osm_version": 5,
+            "stop_area": 13068124,
+            "stop_position": 8989665670,
+            "route": 13068449
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/8253269139/history/5",
+            "latitude": "https://www.openstreetmap.org/node/8253269139/history/5",
+            "longitude": "https://www.openstreetmap.org/node/8253269139/history/5",
+            "name_en": "https://www.openstreetmap.org/node/8253269139/history/5"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/8253269139/history/5",
+            "https://www.openstreetmap.org/relation/13068124/history/2",
+            "https://www.openstreetmap.org/relation/13068449/history/14",
+            "https://www.openstreetmap.org/node/6201492201/history/8"
+          ],
+          "english_label": {
+            "value": "Jiaozhou North Railway Station",
+            "osm_ref": "node/8253269139",
+            "osm_version": 5,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/8253269139",
+      "latitude": "36.3947845",
+      "longitude": "120.0498603"
     },
     {
       "code": "4520110021",
@@ -31308,6 +32513,106 @@
       ]
     },
     {
+      "code": "551001000111",
+      "city_code": "5510",
+      "name": "开福寺",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/3410058503",
+            "latitude": "28.2267862",
+            "longitude": "112.9750719",
+            "name_en": "Kaifusi"
+          },
+          "station_identity": {
+            "osm_ref": "node/11091236768",
+            "osm_version": 4,
+            "stop_area": 16162257,
+            "stop_position": 10302066945,
+            "route": 7875256
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/11091236768/history/4",
+            "latitude": "https://www.openstreetmap.org/node/11091236768/history/4",
+            "longitude": "https://www.openstreetmap.org/node/11091236768/history/4",
+            "name_en": "https://www.openstreetmap.org/node/11091236768/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/11091236768/history/4",
+            "https://www.openstreetmap.org/relation/16162257/history/2",
+            "https://www.openstreetmap.org/relation/7875256/history/11",
+            "https://www.openstreetmap.org/node/3410058503/history/7"
+          ],
+          "english_label": {
+            "value": "Kaifu Temple",
+            "osm_ref": "node/11091236768",
+            "osm_version": 4,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/11091236768",
+      "latitude": "28.2260743",
+      "longitude": "112.9738773"
+    },
+    {
+      "code": "5510010017",
+      "city_code": "5510",
+      "name": "开福寺",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/3410058503",
+            "latitude": "28.2267862",
+            "longitude": "112.9750719",
+            "name_en": "Kaifusi"
+          },
+          "station_identity": {
+            "osm_ref": "node/11091236768",
+            "osm_version": 4,
+            "stop_area": 16162257,
+            "stop_position": 10302066945,
+            "route": 7875256
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/11091236768/history/4",
+            "latitude": "https://www.openstreetmap.org/node/11091236768/history/4",
+            "longitude": "https://www.openstreetmap.org/node/11091236768/history/4",
+            "name_en": "https://www.openstreetmap.org/node/11091236768/history/4"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/11091236768/history/4",
+            "https://www.openstreetmap.org/relation/16162257/history/2",
+            "https://www.openstreetmap.org/relation/7875256/history/11",
+            "https://www.openstreetmap.org/node/3410058503/history/7"
+          ],
+          "english_label": {
+            "value": "Kaifu Temple",
+            "osm_ref": "node/11091236768",
+            "osm_version": 4,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/11091236768",
+      "latitude": "28.2260743",
+      "longitude": "112.9738773"
+    },
+    {
       "code": "551003000309",
       "city_code": "5510",
       "name": "东塘",
@@ -31452,6 +32757,159 @@
           "coordinate_source": "live primary OSM station node"
         }
       ]
+    },
+    {
+      "code": "581000010016",
+      "city_code": "5810",
+      "name": "广州东站",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/7890691571",
+            "latitude": "23.1536521",
+            "longitude": "113.3196207",
+            "name_en": "Guangzhoudong"
+          },
+          "station_identity": {
+            "osm_ref": "node/9179167270",
+            "osm_version": 6,
+            "stop_area": 7986284,
+            "stop_position": 5030662124,
+            "route": 7480669
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9179167270/history/6",
+            "latitude": "https://www.openstreetmap.org/node/9179167270/history/6",
+            "longitude": "https://www.openstreetmap.org/node/9179167270/history/6",
+            "name_en": "https://www.openstreetmap.org/node/9179167270/history/6",
+            "name_zh_hant": "https://www.openstreetmap.org/node/9179167270/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9179167270/history/6",
+            "https://www.openstreetmap.org/relation/7986284/history/10",
+            "https://www.openstreetmap.org/relation/7480669/history/30",
+            "https://www.openstreetmap.org/node/7890691571/history/6"
+          ],
+          "english_label": {
+            "value": "Guangzhou East Railway Station",
+            "osm_ref": "node/9179167270",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9179167270",
+      "latitude": "23.1525336",
+      "longitude": "113.3194613"
+    },
+    {
+      "code": "581000020049",
+      "city_code": "5810",
+      "name": "广州南站",
+      "line": "2号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/3677030154",
+            "latitude": "22.9914143",
+            "longitude": "113.2640375",
+            "name_en": "Guangzhounan"
+          },
+          "station_identity": {
+            "osm_ref": "node/5581818525",
+            "osm_version": 6,
+            "stop_area": 9765566,
+            "stop_position": 4972032696,
+            "route": 7390450
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "latitude": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "longitude": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "name_en": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "name_zh_hant": "https://www.openstreetmap.org/node/5581818525/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/5581818525/history/6",
+            "https://www.openstreetmap.org/relation/9765566/history/7",
+            "https://www.openstreetmap.org/relation/7390450/history/38",
+            "https://www.openstreetmap.org/node/3677030154/history/10"
+          ],
+          "english_label": {
+            "value": "Guangzhou South Railway Station",
+            "osm_ref": "node/5581818525",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/5581818525",
+      "latitude": "22.991726",
+      "longitude": "113.2645482"
+    },
+    {
+      "code": "581000030001",
+      "city_code": "5810",
+      "name": "广州东站",
+      "line": "3号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/7890691571",
+            "latitude": "23.1536521",
+            "longitude": "113.3196207",
+            "name_en": "Guangzhoudong"
+          },
+          "station_identity": {
+            "osm_ref": "node/9119537340",
+            "osm_version": 6,
+            "stop_area": 3972400,
+            "stop_position": 5157232105,
+            "route": 9841062
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9119537340/history/6",
+            "latitude": "https://www.openstreetmap.org/node/9119537340/history/6",
+            "longitude": "https://www.openstreetmap.org/node/9119537340/history/6",
+            "name_en": "https://www.openstreetmap.org/node/9119537340/history/6",
+            "name_zh_hant": "https://www.openstreetmap.org/node/9119537340/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9119537340/history/6",
+            "https://www.openstreetmap.org/relation/3972400/history/15",
+            "https://www.openstreetmap.org/relation/9841062/history/26",
+            "https://www.openstreetmap.org/node/7890691571/history/6"
+          ],
+          "english_label": {
+            "value": "Guangzhou East Railway Station",
+            "osm_ref": "node/9119537340",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9119537340",
+      "latitude": "23.1537492",
+      "longitude": "113.3190458"
     },
     {
       "code": "581000030019",
@@ -31875,6 +33333,57 @@
           ]
         }
       ]
+    },
+    {
+      "code": "581000070001",
+      "city_code": "5810",
+      "name": "广州南站",
+      "line": "7号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 7号线.",
+          "previous": {
+            "osm_ref": "node/3677030154",
+            "latitude": "22.9914143",
+            "longitude": "113.2640375",
+            "name_en": "Guangzhounan"
+          },
+          "station_identity": {
+            "osm_ref": "node/5581818525",
+            "osm_version": 6,
+            "stop_area": 13696628,
+            "stop_position": 4972032697,
+            "route": 7520751
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "latitude": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "longitude": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "name_en": "https://www.openstreetmap.org/node/5581818525/history/6",
+            "name_zh_hant": "https://www.openstreetmap.org/node/5581818525/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/5581818525/history/6",
+            "https://www.openstreetmap.org/relation/13696628/history/3",
+            "https://www.openstreetmap.org/relation/7520751/history/27",
+            "https://www.openstreetmap.org/node/3677030154/history/10"
+          ],
+          "english_label": {
+            "value": "Guangzhou South Railway Station",
+            "osm_ref": "node/5581818525",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/5581818525",
+      "latitude": "22.991726",
+      "longitude": "113.2645482"
     },
     {
       "code": "581000070010",
@@ -32971,6 +34480,98 @@
       ]
     },
     {
+      "code": "581000110008",
+      "city_code": "5810",
+      "name": "广州东站",
+      "line": "11号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 11号线.",
+          "previous": {
+            "osm_ref": "node/7890691571",
+            "latitude": "23.1536521",
+            "longitude": "113.3196207",
+            "name_en": "Guangzhoudong"
+          },
+          "station_identity": {
+            "osm_ref": "node/12110386533",
+            "osm_version": 6,
+            "stop_area": 18472925,
+            "stop_position": 4994871945,
+            "route": 18132493
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/12110386533/history/6",
+            "latitude": "https://www.openstreetmap.org/node/12110386533/history/6",
+            "longitude": "https://www.openstreetmap.org/node/12110386533/history/6",
+            "name_en": "https://www.openstreetmap.org/node/12110386533/history/6",
+            "name_zh_hant": "https://www.openstreetmap.org/node/12110386533/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/12110386533/history/6",
+            "https://www.openstreetmap.org/relation/18472925/history/2",
+            "https://www.openstreetmap.org/relation/18132493/history/13",
+            "https://www.openstreetmap.org/node/7890691571/history/6"
+          ],
+          "english_label": {
+            "value": "Guangzhou East Railway Station",
+            "osm_ref": "node/12110386533",
+            "osm_version": 6,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/12110386533",
+      "latitude": "23.1550718",
+      "longitude": "113.3196269"
+    },
+    {
+      "code": "581000110019",
+      "city_code": "5810",
+      "name": "石围塘",
+      "line": "11号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 11号线.",
+          "previous": {
+            "osm_ref": "node/2783733982",
+            "latitude": "23.1085389",
+            "longitude": "113.2205136"
+          },
+          "station_identity": {
+            "osm_ref": "node/12451641912",
+            "osm_version": 3,
+            "stop_area": 18469446,
+            "stop_position": 4994872754,
+            "route": 18132492
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/12451641912/history/3",
+            "latitude": "https://www.openstreetmap.org/node/12451641912/history/3",
+            "longitude": "https://www.openstreetmap.org/node/12451641912/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/12451641912/history/3",
+            "https://www.openstreetmap.org/relation/18469446/history/1",
+            "https://www.openstreetmap.org/relation/18132492/history/12",
+            "https://www.openstreetmap.org/node/2783733982/history/9"
+          ]
+        }
+      ],
+      "osm_ref": "node/12451641912",
+      "latitude": "23.1063522",
+      "longitude": "113.2199179"
+    },
+    {
       "code": "581000120001",
       "city_code": "5810",
       "name": "浔峰岗",
@@ -33739,6 +35340,57 @@
           ]
         }
       ]
+    },
+    {
+      "code": "581000220006",
+      "city_code": "5810",
+      "name": "广州南站",
+      "line": "22号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 22号线.",
+          "previous": {
+            "osm_ref": "node/3677030154",
+            "latitude": "22.9914143",
+            "longitude": "113.2640375",
+            "name_en": "Guangzhounan"
+          },
+          "station_identity": {
+            "osm_ref": "node/9625872463",
+            "osm_version": 3,
+            "stop_area": 13992195,
+            "stop_position": 7775183880,
+            "route": 13987999
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9625872463/history/3",
+            "latitude": "https://www.openstreetmap.org/node/9625872463/history/3",
+            "longitude": "https://www.openstreetmap.org/node/9625872463/history/3",
+            "name_en": "https://www.openstreetmap.org/node/9625872463/history/3",
+            "name_zh_hant": "https://www.openstreetmap.org/node/9625872463/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9625872463/history/3",
+            "https://www.openstreetmap.org/relation/13992195/history/4",
+            "https://www.openstreetmap.org/relation/13987999/history/7",
+            "https://www.openstreetmap.org/node/3677030154/history/10"
+          ],
+          "english_label": {
+            "value": "Guangzhou South Railway Station",
+            "osm_ref": "node/9625872463",
+            "osm_version": 3,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9625872463",
+      "latitude": "22.9916366",
+      "longitude": "113.2667703"
     },
     {
       "code": "581000600001",
@@ -37545,9 +39197,9 @@
       "city_code": "5880",
       "name": "顺德学院站",
       "line": "3号线",
-      "osm_ref": "node/7710011711",
-      "latitude": "22.8253841",
-      "longitude": "113.3143817",
+      "osm_ref": "node/10290250428",
+      "latitude": "22.8216171",
+      "longitude": "113.3128817",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -37565,6 +39217,45 @@
             "https://api.openstreetmap.org/api/0.6/node/7710011711/6.json",
             "https://www.openstreetmap.org/node/7710011711"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/7710011711",
+            "latitude": "22.8253841",
+            "longitude": "113.3143817",
+            "name_en": "Shundexueyuan"
+          },
+          "station_identity": {
+            "osm_ref": "node/10290250428",
+            "osm_version": 3,
+            "stop_area": 15054265,
+            "stop_position": 8440834003,
+            "route": 20996095
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/10290250428/history/3",
+            "latitude": "https://www.openstreetmap.org/node/10290250428/history/3",
+            "longitude": "https://www.openstreetmap.org/node/10290250428/history/3",
+            "name_en": "https://www.openstreetmap.org/node/10290250428/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/10290250428/history/3",
+            "https://www.openstreetmap.org/relation/15054265/history/2",
+            "https://www.openstreetmap.org/relation/20996095/history/4",
+            "https://www.openstreetmap.org/node/7710011711/history/6"
+          ],
+          "english_label": {
+            "value": "Shunde College Railway Station",
+            "osm_ref": "node/10290250428",
+            "osm_version": 3,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -38218,9 +39909,9 @@
       "city_code": "5880",
       "name": "顺德学院站",
       "line": "3号线",
-      "osm_ref": "node/7710011711",
-      "latitude": "22.8253841",
-      "longitude": "113.3143817",
+      "osm_ref": "node/10290250428",
+      "latitude": "22.8216171",
+      "longitude": "113.3128817",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -38238,6 +39929,45 @@
             "https://api.openstreetmap.org/api/0.6/node/7710011711/6.json",
             "https://www.openstreetmap.org/node/7710011711"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 3号线.",
+          "previous": {
+            "osm_ref": "node/7710011711",
+            "latitude": "22.8253841",
+            "longitude": "113.3143817",
+            "name_en": "Shundexueyuan"
+          },
+          "station_identity": {
+            "osm_ref": "node/10290250428",
+            "osm_version": 3,
+            "stop_area": 15054265,
+            "stop_position": 8440834003,
+            "route": 20996095
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/10290250428/history/3",
+            "latitude": "https://www.openstreetmap.org/node/10290250428/history/3",
+            "longitude": "https://www.openstreetmap.org/node/10290250428/history/3",
+            "name_en": "https://www.openstreetmap.org/node/10290250428/history/3"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/10290250428/history/3",
+            "https://www.openstreetmap.org/relation/15054265/history/2",
+            "https://www.openstreetmap.org/relation/20996095/history/4",
+            "https://www.openstreetmap.org/node/7710011711/history/6"
+          ],
+          "english_label": {
+            "value": "Shunde College Railway Station",
+            "osm_ref": "node/10290250428",
+            "osm_version": 3,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -49109,9 +50839,9 @@
       "city_code": "6510",
       "name": "龙潭寺",
       "line": "8号线",
-      "osm_ref": "node/3195094193",
-      "latitude": "30.7107405",
-      "longitude": "104.1778688",
+      "osm_ref": "node/12430692219",
+      "latitude": "30.7043565",
+      "longitude": "104.1625087",
       "evidence": [
         {
           "reason": "Published English name for the existing mapped station.",
@@ -49129,6 +50859,45 @@
             "https://api.openstreetmap.org/api/0.6/node/3195094193/13.json",
             "https://www.openstreetmap.org/node/3195094193"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 8号线.",
+          "previous": {
+            "osm_ref": "node/3195094193",
+            "latitude": "30.7107405",
+            "longitude": "104.1778688",
+            "name_en": "Longtansi"
+          },
+          "station_identity": {
+            "osm_ref": "node/12430692219",
+            "osm_version": 1,
+            "stop_area": 18440040,
+            "stop_position": 12432892397,
+            "route": 9761272
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/12430692219/history/1",
+            "latitude": "https://www.openstreetmap.org/node/12430692219/history/1",
+            "longitude": "https://www.openstreetmap.org/node/12430692219/history/1",
+            "name_en": "https://www.openstreetmap.org/node/12430692219/history/1"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/12430692219/history/1",
+            "https://www.openstreetmap.org/relation/18440040/history/1",
+            "https://www.openstreetmap.org/relation/9761272/history/20",
+            "https://www.openstreetmap.org/node/3195094193/history/13"
+          ],
+          "english_label": {
+            "value": "Longtan Temple",
+            "osm_ref": "node/12430692219",
+            "osm_version": 1,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
         }
       ]
     },
@@ -49915,6 +51684,56 @@
           ]
         }
       ]
+    },
+    {
+      "code": "65100818",
+      "city_code": "6510",
+      "name": "龙潭寺",
+      "line": "8号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 8号线.",
+          "previous": {
+            "osm_ref": "node/3195094193",
+            "latitude": "30.7107405",
+            "longitude": "104.1778688",
+            "name_en": "Longtansi"
+          },
+          "station_identity": {
+            "osm_ref": "node/12430692219",
+            "osm_version": 1,
+            "stop_area": 18440040,
+            "stop_position": 12432892397,
+            "route": 9761272
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/12430692219/history/1",
+            "latitude": "https://www.openstreetmap.org/node/12430692219/history/1",
+            "longitude": "https://www.openstreetmap.org/node/12430692219/history/1",
+            "name_en": "https://www.openstreetmap.org/node/12430692219/history/1"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/12430692219/history/1",
+            "https://www.openstreetmap.org/relation/18440040/history/1",
+            "https://www.openstreetmap.org/relation/9761272/history/20",
+            "https://www.openstreetmap.org/node/3195094193/history/13"
+          ],
+          "english_label": {
+            "value": "Longtan Temple",
+            "osm_ref": "node/12430692219",
+            "osm_version": 1,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/12430692219",
+      "latitude": "30.7043565",
+      "longitude": "104.1625087"
     },
     {
       "code": "6510090921",
@@ -56146,9 +57965,9 @@
       "code": "69000217",
       "name": "大渡口",
       "line": "2号线",
-      "osm_ref": "node/8162951990",
-      "latitude": "29.4701734",
-      "longitude": "106.4915812",
+      "osm_ref": "node/9228486094",
+      "latitude": "29.4844542",
+      "longitude": "106.4743108",
       "city_code": "6900",
       "evidence": [
         {
@@ -56162,6 +57981,36 @@
           },
           "sources": [
             "https://www.metroman.cn/en/cities/chongqing/stations/dadukou"
+          ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name monorail node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/8162951990",
+            "latitude": "29.4701734",
+            "longitude": "106.4915812"
+          },
+          "station_identity": {
+            "osm_ref": "node/9228486094",
+            "osm_version": 9,
+            "stop_area": 13410036,
+            "stop_position": 661059932,
+            "route": 2353578
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9228486094/history/9",
+            "latitude": "https://www.openstreetmap.org/node/9228486094/history/9",
+            "longitude": "https://www.openstreetmap.org/node/9228486094/history/9"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9228486094/history/9",
+            "https://www.openstreetmap.org/relation/13410036/history/6",
+            "https://www.openstreetmap.org/relation/2353578/history/61",
+            "https://www.openstreetmap.org/node/8162951990/history/10"
           ]
         }
       ]
@@ -56220,9 +58069,9 @@
       "code": "69001804",
       "name": "伏牛溪",
       "line": "18号线",
-      "osm_ref": "node/8162951988",
-      "latitude": "29.4021689",
-      "longitude": "106.4711289",
+      "osm_ref": "node/10729743578",
+      "latitude": "29.4184208",
+      "longitude": "106.4771576",
       "city_code": "6900",
       "evidence": [
         {
@@ -56237,6 +58086,36 @@
           "sources": [
             "https://www.metroman.cn/en/cities/chongqing/stations/funiuxi"
           ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 18号线.",
+          "previous": {
+            "osm_ref": "node/8162951988",
+            "latitude": "29.4021689",
+            "longitude": "106.4711289"
+          },
+          "station_identity": {
+            "osm_ref": "node/10729743578",
+            "osm_version": 6,
+            "stop_area": 15591803,
+            "stop_position": 10729743580,
+            "route": 15749313
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/10729743578/history/6",
+            "latitude": "https://www.openstreetmap.org/node/10729743578/history/6",
+            "longitude": "https://www.openstreetmap.org/node/10729743578/history/6"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/10729743578/history/6",
+            "https://www.openstreetmap.org/relation/15591803/history/5",
+            "https://www.openstreetmap.org/relation/15749313/history/20",
+            "https://www.openstreetmap.org/node/8162951988/history/9"
+          ]
         }
       ]
     },
@@ -56245,9 +58124,9 @@
       "city_code": "6900",
       "name": "茄子溪",
       "line": "18号线",
-      "osm_ref": "node/8162951989",
-      "latitude": "29.4285245",
-      "longitude": "106.5002046",
+      "osm_ref": "node/10828329819",
+      "latitude": "29.4268708",
+      "longitude": "106.5003171",
       "evidence": [
         {
           "reason": "Matching Chongqing Rail Transit Line 18 station and label.",
@@ -56269,6 +58148,36 @@
             "https://www.openstreetmap.org/node/8162951989",
             "https://www.openstreetmap.org/relation/15749312",
             "https://www.openstreetmap.org/relation/15749313"
+          ]
+        },
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 18号线.",
+          "previous": {
+            "osm_ref": "node/8162951989",
+            "latitude": "29.4285245",
+            "longitude": "106.5002046"
+          },
+          "station_identity": {
+            "osm_ref": "node/10828329819",
+            "osm_version": 7,
+            "stop_area": 15749311,
+            "stop_position": 10828329821,
+            "route": 15749312
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/10828329819/history/7",
+            "latitude": "https://www.openstreetmap.org/node/10828329819/history/7",
+            "longitude": "https://www.openstreetmap.org/node/10828329819/history/7"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/10828329819/history/7",
+            "https://www.openstreetmap.org/relation/15749311/history/7",
+            "https://www.openstreetmap.org/relation/15749312/history/19",
+            "https://www.openstreetmap.org/node/8162951989/history/9"
           ]
         }
       ]
@@ -57107,6 +59016,97 @@
       ]
     },
     {
+      "code": "791000010039",
+      "city_code": "7910",
+      "name": "纺织城",
+      "line": "1号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 1号线.",
+          "previous": {
+            "osm_ref": "node/2726647406",
+            "latitude": "34.2300481",
+            "longitude": "109.0589395"
+          },
+          "station_identity": {
+            "osm_ref": "node/9221463283",
+            "osm_version": 7,
+            "stop_area": 13943069,
+            "stop_position": 9591736813,
+            "route": 5454552
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9221463283/history/7",
+            "latitude": "https://www.openstreetmap.org/node/9221463283/history/7",
+            "longitude": "https://www.openstreetmap.org/node/9221463283/history/7"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9221463283/history/7",
+            "https://www.openstreetmap.org/relation/13943069/history/3",
+            "https://www.openstreetmap.org/relation/5454552/history/28",
+            "https://www.openstreetmap.org/node/2726647406/history/6"
+          ]
+        }
+      ],
+      "osm_ref": "node/9221463283",
+      "latitude": "34.280462",
+      "longitude": "109.0648197"
+    },
+    {
+      "code": "791000040033",
+      "city_code": "7910",
+      "name": "西安站",
+      "line": "4号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 4号线.",
+          "previous": {
+            "osm_ref": "node/9620122767",
+            "latitude": "34.2799595",
+            "longitude": "108.9578972",
+            "name_en": "Xi'an"
+          },
+          "station_identity": {
+            "osm_ref": "node/11217698292",
+            "osm_version": 5,
+            "stop_area": 16464746,
+            "stop_position": 6164695222,
+            "route": 9807756
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/11217698292/history/5",
+            "latitude": "https://www.openstreetmap.org/node/11217698292/history/5",
+            "longitude": "https://www.openstreetmap.org/node/11217698292/history/5",
+            "name_en": "https://www.openstreetmap.org/node/11217698292/history/5"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/11217698292/history/5",
+            "https://www.openstreetmap.org/relation/16464746/history/4",
+            "https://www.openstreetmap.org/relation/9807756/history/29",
+            "https://www.openstreetmap.org/node/9620122767/history/7"
+          ],
+          "english_label": {
+            "value": "Xi'an Railway Station",
+            "osm_ref": "node/11217698292",
+            "osm_version": 5,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/11217698292",
+      "latitude": "34.2798283",
+      "longitude": "108.9609001"
+    },
+    {
       "code": "79100004004B",
       "city_code": "7910",
       "name": "元朔路",
@@ -57129,6 +59129,56 @@
           "coordinate_source": "live primary OSM station node"
         }
       ]
+    },
+    {
+      "code": "79100004004D",
+      "city_code": "7910",
+      "name": "西安北站",
+      "line": "4号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 4号线.",
+          "previous": {
+            "osm_ref": "node/4185074601",
+            "latitude": "34.3776675",
+            "longitude": "108.9340253",
+            "name_en": "Xi'anbei"
+          },
+          "station_identity": {
+            "osm_ref": "node/9452865058",
+            "osm_version": 9,
+            "stop_area": 10381394,
+            "stop_position": 8964619146,
+            "route": 9807756
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9452865058/history/9",
+            "latitude": "https://www.openstreetmap.org/node/9452865058/history/9",
+            "longitude": "https://www.openstreetmap.org/node/9452865058/history/9",
+            "name_en": "https://www.openstreetmap.org/node/9452865058/history/9"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9452865058/history/9",
+            "https://www.openstreetmap.org/relation/10381394/history/9",
+            "https://www.openstreetmap.org/relation/9807756/history/29",
+            "https://www.openstreetmap.org/node/4185074601/history/12"
+          ],
+          "english_label": {
+            "value": "Xi'an North Railway Station",
+            "osm_ref": "node/9452865058",
+            "osm_version": 9,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9452865058",
+      "latitude": "34.3810219",
+      "longitude": "108.9341245"
     },
     {
       "code": "791000050051",
@@ -57200,6 +59250,47 @@
       ]
     },
     {
+      "code": "791000060053",
+      "city_code": "7910",
+      "name": "纺织城",
+      "line": "6号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 6号线.",
+          "previous": {
+            "osm_ref": "node/2726647406",
+            "latitude": "34.2300481",
+            "longitude": "109.0589395"
+          },
+          "station_identity": {
+            "osm_ref": "node/9221463283",
+            "osm_version": 7,
+            "stop_area": 16494309,
+            "stop_position": 10297659147,
+            "route": 13040749
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9221463283/history/7",
+            "latitude": "https://www.openstreetmap.org/node/9221463283/history/7",
+            "longitude": "https://www.openstreetmap.org/node/9221463283/history/7"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9221463283/history/7",
+            "https://www.openstreetmap.org/relation/16494309/history/4",
+            "https://www.openstreetmap.org/relation/13040749/history/23",
+            "https://www.openstreetmap.org/node/2726647406/history/6"
+          ]
+        }
+      ],
+      "osm_ref": "node/9221463283",
+      "latitude": "34.280462",
+      "longitude": "109.0648197"
+    },
+    {
       "code": "791000080043",
       "city_code": "7910",
       "name": "青少年中心",
@@ -57224,6 +59315,47 @@
           "coordinate_source": "live primary OSM station node"
         }
       ]
+    },
+    {
+      "code": "791000090015",
+      "city_code": "7910",
+      "name": "纺织城",
+      "line": "9号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 9号线.",
+          "previous": {
+            "osm_ref": "node/2726647406",
+            "latitude": "34.2300481",
+            "longitude": "109.0589395"
+          },
+          "station_identity": {
+            "osm_ref": "node/9221463283",
+            "osm_version": 7,
+            "stop_area": 13070932,
+            "stop_position": 9221463286,
+            "route": 13042239
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9221463283/history/7",
+            "latitude": "https://www.openstreetmap.org/node/9221463283/history/7",
+            "longitude": "https://www.openstreetmap.org/node/9221463283/history/7"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9221463283/history/7",
+            "https://www.openstreetmap.org/relation/13070932/history/8",
+            "https://www.openstreetmap.org/relation/13042239/history/17",
+            "https://www.openstreetmap.org/node/2726647406/history/6"
+          ]
+        }
+      ],
+      "osm_ref": "node/9221463283",
+      "latitude": "34.280462",
+      "longitude": "109.0648197"
     },
     {
       "code": "791000090027",
@@ -57363,6 +59495,56 @@
           "coordinate_source": "live primary OSM station node"
         }
       ]
+    },
+    {
+      "code": "7910020015",
+      "city_code": "7910",
+      "name": "西安北站",
+      "line": "2号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 2号线.",
+          "previous": {
+            "osm_ref": "node/4185074601",
+            "latitude": "34.3776675",
+            "longitude": "108.9340253",
+            "name_en": "Xi'anbei"
+          },
+          "station_identity": {
+            "osm_ref": "node/9555615714",
+            "osm_version": 8,
+            "stop_area": 7718916,
+            "stop_position": 2702279001,
+            "route": 7869227
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9555615714/history/8",
+            "latitude": "https://www.openstreetmap.org/node/9555615714/history/8",
+            "longitude": "https://www.openstreetmap.org/node/9555615714/history/8",
+            "name_en": "https://www.openstreetmap.org/node/9555615714/history/8"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9555615714/history/8",
+            "https://www.openstreetmap.org/relation/7718916/history/7",
+            "https://www.openstreetmap.org/relation/7869227/history/29",
+            "https://www.openstreetmap.org/node/4185074601/history/12"
+          ],
+          "english_label": {
+            "value": "Xi'an North Railway Station",
+            "osm_ref": "node/9555615714",
+            "osm_version": 8,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9555615714",
+      "latitude": "34.3775583",
+      "longitude": "108.9339348"
     },
     {
       "code": "791002001F",
@@ -57599,6 +59781,56 @@
           "coordinate_source": "live primary OSM station node"
         }
       ]
+    },
+    {
+      "code": "79100E0027",
+      "city_code": "7910",
+      "name": "西安北站",
+      "line": "14号线",
+      "evidence": [
+        {
+          "reason": "The former reference identifies a separate railway station. The exact-name subway node shares a stop area with a stop on 14号线.",
+          "previous": {
+            "osm_ref": "node/4185074601",
+            "latitude": "34.3776675",
+            "longitude": "108.9340253",
+            "name_en": "Xi'anbei"
+          },
+          "station_identity": {
+            "osm_ref": "node/9452865058",
+            "osm_version": 9,
+            "stop_area": 13728299,
+            "stop_position": 9452865076,
+            "route": 10381386
+          },
+          "api_batches": [
+            "rail-node-a20a45e8870f",
+            "rail-relation-3d2375348dc7"
+          ],
+          "field_sources": {
+            "osm_ref": "https://www.openstreetmap.org/node/9452865058/history/9",
+            "latitude": "https://www.openstreetmap.org/node/9452865058/history/9",
+            "longitude": "https://www.openstreetmap.org/node/9452865058/history/9",
+            "name_en": "https://www.openstreetmap.org/node/9452865058/history/9"
+          },
+          "sources": [
+            "https://www.openstreetmap.org/node/9452865058/history/9",
+            "https://www.openstreetmap.org/relation/13728299/history/7",
+            "https://www.openstreetmap.org/relation/10381386/history/18",
+            "https://www.openstreetmap.org/node/4185074601/history/12"
+          ],
+          "english_label": {
+            "value": "Xi'an North Railway Station",
+            "osm_ref": "node/9452865058",
+            "osm_version": 9,
+            "api_batch": "rail-node-a20a45e8870f",
+            "tag": "name:en"
+          }
+        }
+      ],
+      "osm_ref": "node/9452865058",
+      "latitude": "34.3810219",
+      "longitude": "108.9341245"
     },
     {
       "code": "7910240019",

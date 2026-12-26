@@ -533,7 +533,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 6510080815,桂龙路,Guilong Road,,,651008,8号线,30.7192938,104.1862702,node/12429901412,tripreader-fork
 6510080816,桂林,Guilin,,,651008,8号线,30.7192561,104.1766882,node/12430692221,tripreader-fork
 6510080817,同乐,Tongle,,,651008,8号线,30.7143474,104.1679194,node/12430692220,tripreader-fork
-6510080818,龙潭寺,Longtansi,,,651008,8号线,30.7107405,104.1778688,node/3195094193,tripreader-fork
+6510080818,龙潭寺,Longtan Temple,,,651008,8号线,30.7043565,104.1625087,node/12430692219,tripreader-fork
 6510080819,龙潭立交,Longtan Flyover,,,651008,8号线,30.696697,104.1552108,node/12430692218,tripreader-fork
 6510080820,圣灯公园,Shengdeng Park,,,651008,8号线,30.6899719,104.14888,node/12430692217,tripreader-fork
 6510080821,十里店,Shilidian,,,651008,8号线,30.6815925,104.1414495,node/8256421490,tripreader-fork
@@ -565,7 +565,7 @@ code,name,name_en,name_zh_hans,name_zh_hant,line_code,line,latitude,longitude,os
 65100815,桂龙路,Guilong Road,,,651008,8号线,30.7192938,104.1862702,node/12429901412,cardbal-legacy
 65100816,桂林,Guilin,,,651008,8号线,30.7192561,104.1766882,node/12430692221,cardbal-legacy
 65100817,同乐,Tongle,,,651008,8号线,30.7143474,104.1679194,node/12430692220,cardbal-legacy
-65100818,龙潭寺,Longtansi,,,651008,8号线,30.7107405,104.1778688,node/3195094193,cardbal-legacy
+65100818,龙潭寺,Longtan Temple,,,651008,8号线,30.7043565,104.1625087,node/12430692219,cardbal-legacy
 65100819,龙潭立交,Longtan Flyover,,,651008,8号线,30.696697,104.1552108,node/12430692218,cardbal-legacy
 65100820,圣灯公园,Shengdeng Park,,,651008,8号线,30.6899719,104.14888,node/12430692217,cardbal-legacy
 65100821,十里店,Shilidian,,,651008,8号线,30.6815925,104.1414495,node/8256421490,cardbal-legacy
