@@ -5,3 +5,4 @@ code,name,latitude,longitude,operator_name,data_source
 40017300032B,인천공항1층입국장,,,,molit-observations
 40017640032B,언주역.삼정.베스트웨스턴강남,,,,molit-observations
 40017720032B,을지병원.포포인츠강남.호텔선샤인,37.5201296971,127.0288547701,,molit-observations
+90068000032B,선릉역,,,,molit-observations

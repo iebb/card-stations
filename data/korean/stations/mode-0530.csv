@@ -11,6 +11,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410300300212,송우리터미널,,,37.82975,127.1479167,,korean-stations
 410300400212,송우리터미널,,,,,,molit-observations
 410300700212,원일아파트.송우5리,,,,,,molit-observations
+410301000212,소흘읍사무소앞,,,,,,molit-observations
 410301400212,이동교1리.용상골.충목단입구,,,,,,molit-observations
 410301900212,윗용상골,,,,,,molit-observations
 410302000212,부인터사거리,,,,,,molit-observations

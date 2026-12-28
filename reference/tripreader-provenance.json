@@ -183,6 +183,16 @@
         "M0.s/M0.t/M0.u"
       ],
       "url": "https://support.domosekai.com/download/tripreader-1.7.17-cn.apk"
+    },
+    {
+      "attribution": "Domosekai Limited and Trip Reader data contributors",
+      "license": "CC-BY-4.0",
+      "files": {
+        "Jilin/Changchun/metro-tu.csv": "a05dffe5fe9507bbbd297d5a8be791e8893af24cc41665b7f01bb6ffe4f57bfa"
+      },
+      "url": "https://github.com/HaoTian22/tripreader-data",
+      "revision": "0fccc5d61b4ee60e3cab42e0256777bd2dc17cbf",
+      "notes": "Changchun SFI 18 terminal identities and line memberships are cited individually in tunion-aliases.json."
     }
   ]
 }

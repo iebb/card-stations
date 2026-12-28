@@ -185,6 +185,106 @@
         "https://www.openstreetmap.org/relation/9656335",
         "https://www.openstreetmap.org/relation/9656349"
       ]
+    },
+    {
+      "code": "TU:2410:18:413100407641",
+      "name": "净月潭公园",
+      "line": "3号线",
+      "osm_ref": "node/6514100406",
+      "code_source": "https://github.com/HaoTian22/tripreader-data/blob/0fccc5d61b4ee60e3cab42e0256777bd2dc17cbf/Jilin/Changchun/metro-tu.csv",
+      "record_structure_source": "https://github.com/HaoTian22/TU-Reader/blob/323371b3ee51dcae929629e848251a054ebe039c/TECHNICAL.md",
+      "record_structure_sha256": "63fb6485a0b330b2d8ee22211deded6fa465f14a9a1f6895563c7fe814d04476",
+      "osm_snapshot": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a35%5d%3bnwr%5b%22name%22~%22%5e%28%e9%95%bf%e6%98%a5%e7%ab%99%7c%e5%87%80%e6%9c%88%e6%bd%ad%e5%85%ac%e5%9b%ad%7c%e9%95%bf%e6%98%a5%e7%ab%99%e5%8c%97%29%28%e7%ab%99%29%3f%24%22%5d%2843.74%2c125.27%2c43.96%2c125.52%29%3bout+meta+center%3b",
+        "sha256": "6b46403a67b327b00e62f6c4ed945051c64d97e2362149973b1ab9543527c335"
+      },
+      "route_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/1274495271/relations.json",
+        "sha256": "c91b1821db320eb2e58bc3f7c022d2d1dbf03130447046d28cd2ca753661b551"
+      },
+      "stop_position": 1274495271,
+      "station_sources": [
+        "https://www.openstreetmap.org/node/6514100406/history/1",
+        "https://www.openstreetmap.org/relation/9642789/history/2",
+        "https://www.openstreetmap.org/relation/3066645/history/39",
+        "https://www.metroman.cn/en/cities/changchun/stations/jingyuetan-gongyuan"
+      ],
+      "timetable_sha256": "574444c66315f73f24ca9c7203b5d669b7213170d85777c9302879a9a874c9a0"
+    },
+    {
+      "code": "TU:2410:18:413100607024",
+      "name": "净月潭公园",
+      "line": "3号线",
+      "osm_ref": "node/6514100406",
+      "code_source": "https://github.com/HaoTian22/tripreader-data/blob/0fccc5d61b4ee60e3cab42e0256777bd2dc17cbf/Jilin/Changchun/metro-tu.csv",
+      "record_structure_source": "https://github.com/HaoTian22/TU-Reader/blob/323371b3ee51dcae929629e848251a054ebe039c/TECHNICAL.md",
+      "record_structure_sha256": "63fb6485a0b330b2d8ee22211deded6fa465f14a9a1f6895563c7fe814d04476",
+      "osm_snapshot": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a35%5d%3bnwr%5b%22name%22~%22%5e%28%e9%95%bf%e6%98%a5%e7%ab%99%7c%e5%87%80%e6%9c%88%e6%bd%ad%e5%85%ac%e5%9b%ad%7c%e9%95%bf%e6%98%a5%e7%ab%99%e5%8c%97%29%28%e7%ab%99%29%3f%24%22%5d%2843.74%2c125.27%2c43.96%2c125.52%29%3bout+meta+center%3b",
+        "sha256": "6b46403a67b327b00e62f6c4ed945051c64d97e2362149973b1ab9543527c335"
+      },
+      "route_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/1274495271/relations.json",
+        "sha256": "c91b1821db320eb2e58bc3f7c022d2d1dbf03130447046d28cd2ca753661b551"
+      },
+      "stop_position": 1274495271,
+      "station_sources": [
+        "https://www.openstreetmap.org/node/6514100406/history/1",
+        "https://www.openstreetmap.org/relation/9642789/history/2",
+        "https://www.openstreetmap.org/relation/3066645/history/39",
+        "https://www.metroman.cn/en/cities/changchun/stations/jingyuetan-gongyuan"
+      ],
+      "timetable_sha256": "574444c66315f73f24ca9c7203b5d669b7213170d85777c9302879a9a874c9a0"
+    },
+    {
+      "code": "TU:2410:18:413101296140",
+      "name": "长春站北",
+      "line": "4号线",
+      "osm_ref": "node/6520150622",
+      "code_source": "https://github.com/HaoTian22/tripreader-data/blob/0fccc5d61b4ee60e3cab42e0256777bd2dc17cbf/Jilin/Changchun/metro-tu.csv",
+      "record_structure_source": "https://github.com/HaoTian22/TU-Reader/blob/323371b3ee51dcae929629e848251a054ebe039c/TECHNICAL.md",
+      "record_structure_sha256": "63fb6485a0b330b2d8ee22211deded6fa465f14a9a1f6895563c7fe814d04476",
+      "osm_snapshot": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a35%5d%3bnwr%5b%22name%22~%22%5e%28%e9%95%bf%e6%98%a5%e7%ab%99%7c%e5%87%80%e6%9c%88%e6%bd%ad%e5%85%ac%e5%9b%ad%7c%e9%95%bf%e6%98%a5%e7%ab%99%e5%8c%97%29%28%e7%ab%99%29%3f%24%22%5d%2843.74%2c125.27%2c43.96%2c125.52%29%3bout+meta+center%3b",
+        "sha256": "6b46403a67b327b00e62f6c4ed945051c64d97e2362149973b1ab9543527c335"
+      },
+      "route_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/5344927714/relations.json",
+        "sha256": "f9ac54b970e5f1f212a672fe753b7558016a5404e3c95b7e457692a1b5f533e8"
+      },
+      "stop_position": 5344927714,
+      "station_sources": [
+        "https://www.openstreetmap.org/node/6520150622/history/5",
+        "https://www.openstreetmap.org/relation/7909500/history/2",
+        "https://www.openstreetmap.org/relation/3066646/history/29",
+        "https://www.metroman.cn/en/cities/changchun/stations/changchunzhan-bei"
+      ],
+      "timetable_sha256": "dd7b15421b4eecd48226ad0a8e3268baf74bd72a3656f2504844a772d47a9836"
+    },
+    {
+      "code": "TU:2410:18:413101296247",
+      "name": "长春站",
+      "line": "1号线",
+      "osm_ref": "node/9974877446",
+      "code_source": "https://github.com/HaoTian22/tripreader-data/blob/0fccc5d61b4ee60e3cab42e0256777bd2dc17cbf/Jilin/Changchun/metro-tu.csv",
+      "record_structure_source": "https://github.com/HaoTian22/TU-Reader/blob/323371b3ee51dcae929629e848251a054ebe039c/TECHNICAL.md",
+      "record_structure_sha256": "63fb6485a0b330b2d8ee22211deded6fa465f14a9a1f6895563c7fe814d04476",
+      "osm_snapshot": {
+        "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5bout%3ajson%5d%5btimeout%3a35%5d%3bnwr%5b%22name%22~%22%5e%28%e9%95%bf%e6%98%a5%e7%ab%99%7c%e5%87%80%e6%9c%88%e6%bd%ad%e5%85%ac%e5%9b%ad%7c%e9%95%bf%e6%98%a5%e7%ab%99%e5%8c%97%29%28%e7%ab%99%29%3f%24%22%5d%2843.74%2c125.27%2c43.96%2c125.52%29%3bout+meta+center%3b",
+        "sha256": "6b46403a67b327b00e62f6c4ed945051c64d97e2362149973b1ab9543527c335"
+      },
+      "route_snapshot": {
+        "url": "https://api.openstreetmap.org/api/0.6/node/12180309567/relations.json",
+        "sha256": "9760604c142bdafda5ffeef722432f2c48561b4e6a6f39b099e5af5592b01831"
+      },
+      "stop_position": 12180309567,
+      "station_sources": [
+        "https://www.openstreetmap.org/node/9974877446/history/4",
+        "https://www.openstreetmap.org/relation/7909498/history/4",
+        "https://www.openstreetmap.org/relation/7875901/history/17",
+        "https://www.metroman.cn/en/cities/changchun/stations/changchun-zhan"
+      ],
+      "timetable_sha256": "e64537596060e4c6fd75e148088a369f8c6dde0c18958b02c5a74c5782379119"
     }
   ]
 }

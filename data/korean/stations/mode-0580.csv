@@ -1,4 +1,5 @@
 code,name,name_en,latitude,longitude,osm_ref,data_source
+410002200244,오산역.오산터미널,,,,,molit-observations
 410007500244,범계역(중),,37.3895,126.95175,node/4939723510,korean-stations
 410141600244,효성티앤씨.진영레미콘,,37.3849667,126.9432167,node/357954547,molit-observations
 410348400244,대림대학,,,,,molit-observations
@@ -60,6 +61,8 @@ code,name,name_en,latitude,longitude,osm_ref,data_source
 412383300244,신리사거리,,,,,molit-observations
 412395200244,황새말앞,,,,,molit-observations
 412395300244,황새말앞,,,,,molit-observations
+412447700244,동탄그랑파사쥬,,,,,molit-observations
+412447800244,계룡리슈빌,,,,,molit-observations
 412473200244,중흥S클래스더퍼스트,,,,,molit-observations
 412570200244,대림대학교,,37.4015833,126.93155,,korean-stations
 412574900244,백마역입구,,,,,molit-observations

@@ -5,6 +5,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 007003400083,제기동역.서울약령시,,,,,,,,korean-stations
 800082100083,동묘앞.서울혜화경찰서,,,,,,,,molit-observations
 800082300083,동묘앞.서울혜화경찰서,,,,,,,,molit-observations
+850176300083,웨딩타운,,,,,,,,molit-observations
 850222100083,종로2가,Jongno 2-ga,チョンノ2ガ,钟路2街,鍾路2街,37.5701723774,126.9849902588,,molit-observations
 850222500083,종로6가.동대문종합시장,,,,,,,,molit-observations
 850222600083,동대문역.흥인지문,,,,,,,,molit-observations
@@ -22,6 +23,7 @@ code,name,name_en,name_ja,name_zh_hans,name_zh_hant,latitude,longitude,osm_ref,d
 900317900083,서서울농협홍대역점,Seoseoul NH bank Hongik Univ. station branch,ソソウル農協・ホンデイック駅店,西首尔农协弘益大学站分行,西首爾農協弘益大學站分行,37.556592,126.91971,,molit-observations
 900369100083,염창역.서울도시가스,,,,,,,,molit-observations
 900462000083,동교로사거리,Donggyo-ro Sageori,トンギョロ十字路,东桥路十字路口,東橋路十字路口,37.5558462446,126.9209476216,,molit-observations
+903441800083,서울역버스환승센터,,,,,,,,molit-observations
 903495000083,숙대입구역,,,,,,,,molit-observations
 903495400083,용산우체국,,,,,,,,molit-observations
 903624000083,을지로6가.국립중앙의료원,"Eulji-ro 6(yuk)-ga, National Medical Center",ウルチロ6ガ、国立中央医療院,乙支路6街·国立中央医疗院,乙支路6街·國立中央醫療院,37.5664631128,127.0058434821,,korean-stations

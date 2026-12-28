@@ -7,7 +7,10 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410484800245,파주프리미엄아울렛후문,,,,,,molit-observations
 410490400245,독점말.대방노블랜드2차아파트,,,,,,molit-observations
 410519700245,봉일천시내,,,,,,molit-observations
+410543300245,갓바위.상수2리마을회관,,,,,,molit-observations
 410545000245,서정대학교,,,,,,molit-observations
+410545100245,용암1리,,,,,,molit-observations
+410545200245,용암리,,,,,,molit-observations
 410581300245,장안아파트,,,,,,molit-observations
 410585200245,주내삼거리.파주삼거리,,,,,,molit-observations
 410611200245,덕정역,Deokjeong Station,徳亭 駅,37.8434333,127.0620833,node/357859111,molit-observations
@@ -68,6 +71,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 412446800245,능안2리,,,,,,molit-observations
 412504300245,산내마을10단지정문,,,,,,molit-observations
 412536400245,서울장신대학교(마을),,,,,,molit-observations
+413502700245,판교역북편,,,,,,molit-observations
 413502800245,판교역북편,,,,,,molit-observations
 413503200245,머내기업은행,,,,,,molit-observations
 413503600245,미금역.2001아울렛,,,,,,molit-observations
@@ -92,6 +96,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 417684300245,중앙공원,,,,,,molit-observations
 417827100245,지행역부영9단지,,,,,,molit-observations
 417856200245,송탄시외버스정류장,,,,,,molit-observations
+417918800245,낙생고등학교,,,,,,molit-observations
 417922400245,한국잡월드,,,,,,molit-observations
 419559100245,숲속길마을3.6단지,,,,,,molit-observations
 419604300245,꽃메마을.현대홈타운3단지,,,,,,molit-observations

@@ -32,6 +32,8 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 4104850001FF,신산아트빌라,,,,,,molit-observations
 4105297001FF,한양대입구,,,,,,molit-observations
 4105305001FF,상록수역앞,,,,,,molit-observations
+4105451001FF,용암1리,,,,,,molit-observations
+4105452001FF,용암리,,,,,,molit-observations
 4106043001FF,e편한세상11단지.경기교통공사,,,,,,molit-observations
 4106112001FF,덕정역,Deokjeong Station,徳亭 駅,37.8434333,127.0620833,node/357859111,molit-observations
 4106174001FF,덕정역,,,,,,molit-observations

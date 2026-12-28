@@ -1,6 +1,7 @@
 code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410004200215,오산역환승센터1층(1승강장),,,,,,molit-observations
 410013800215,화서문.장안공원,,,37.2861644,127.0090213,node/4883488023,molit-observations
+410014600215,수원KT위즈파크.행정동우회관.경기도남부자치경찰위원회,,,,,,molit-observations
 410034500215,대치동은마아파트,,,,,,molit-observations
 410034900215,삼성역3번출구,,,,,,molit-observations
 410036000215,청담동주민센터,,,,,,molit-observations
@@ -44,6 +45,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410530600215,상록수역앞,,,,,,molit-observations
 410537200215,대명고등학교,,,37.2950817,126.9422652,node/9379382660,molit-observations
 410591500215,신논현역,,,,,,korean-stations
+410611200215,덕정역,,,,,,molit-observations
 410653800215,도봉면허시험장,,,,,,molit-observations
 410661500215,장암주공5단지.한국.풍림아파트,,,,,,molit-observations
 410661600215,장암주공5단지앞,,,,,,molit-observations
@@ -60,6 +62,8 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410831700215,종로2가사거리(중),,,,,,molit-observations
 410838200215,동대문역.흥인지문(중),,,,,,molit-observations
 410841800215,서울역버스환승센터(6번승강장)(중),,,,,,molit-observations
+410842300215,숭례문,,,,,,molit-observations
+410842700215,남대문시장.신세계앞,,,,,,molit-observations
 410843100215,서울시청,,,,,,molit-observations
 410843400215,명동.롯데영플라자,,,,,,molit-observations
 410843600215,남산3호터널.정화예술대학교,,,,,,molit-observations
@@ -73,6 +77,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 410979600215,관악산입구.관악아트홀·중앙도서관,,,,,,molit-observations
 410982700215,서울대입구역,,,,,,molit-observations
 410983800215,서울대학교,,,,,,molit-observations
+410985600215,고속터미널(중),,,,,,molit-observations
 410988700215,매헌시민의숲(중),,,,,,molit-observations
 411014800215,너더리육교,,,,,,molit-observations
 411015100215,판교원마을1.2단지.판교도서관,,,37.3898909,127.0890291,node/8406008699,molit-observations
@@ -113,6 +118,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 411360200215,신논현역.유화빌딩,,,,,,korean-stations
 411360400215,신논현역.주류성빌딩,,,,,,molit-observations
 411365800215,장안공원,,,,,,molit-observations
+411377500215,소화초등학교,,,,,,molit-observations
 411399200215,시흥대야역,,,,,,molit-observations
 411431400215,한울공원,,,,,,molit-observations
 411431600215,한라비발디1차,,,,,,molit-observations
@@ -180,6 +186,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 412133000215,서초문화예술정보학교,,,,,,molit-observations
 412133400215,사당역(중),,,,,,molit-observations
 412134900215,대항병원.연세사랑병원,,,,,,korean-stations
+412176600215,푸르지오.한미약품,,,,,,molit-observations
 412192700215,홍대입구,,,,,,korean-stations
 412221500215,수원역7번출구.AK플라자,,"水原駅,AKプラザ",37.267347,127.0008422,node/7213601779,molit-observations
 412352300215,태전이편한세상2차후문,,,,,,molit-observations
@@ -210,6 +217,7 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 415035900215,한림대병원후문,,,37.3911073,126.9614217,node/8894280558,molit-observations
 415059500215,숭례문,,,,,,molit-observations
 415158600215,디지털미디어시티역(중),,,,,,molit-observations
+415159900215,연세대앞(중),,,,,,molit-observations
 415162600215,말죽거리공원사거리(중),,,,,,molit-observations
 415162900215,양재역.서초문화예술회관(중),,,,,,korean-stations
 415163100215,양재역.서초문화예술회관(중),,,,,,molit-observations
@@ -293,7 +301,9 @@ code,name,name_en,name_ja,latitude,longitude,osm_ref,data_source
 419976600215,판교역.낙생육교.현대백화점,,,37.391864,127.1111148,node/4355887830,molit-observations
 419976900215,판교역.낙생육교.현대백화점,,,37.3914742,127.1110635,node/4355887829,molit-observations
 419977100215,화랑공원남편,,,37.3952706,127.1067011,node/12101631014,molit-observations
+419977500215,삼평교,,,,,,molit-observations
 419977600215,금토천교,,,37.4012805,127.1055922,node/9024642084,molit-observations
+419982700215,이노밸리.포스코DX,,,,,,molit-observations
 419985600215,갯마을앞(중),,,,,,molit-observations
 419988600215,한양대기숙사앞,,,37.2941596,126.8356462,node/11170284372,molit-observations
 800882000215,수원역10번출구.헌혈의집,"Suwon Station, KRC Blood house","水原駅, 献血の家",37.2663893,127.001495,node/9360442468,molit-observations
